@@ -1,0 +1,22 @@
+# KiCad: lokale Einstellungen, Sperr- und Sicherungsdateien
+*.lck
+*.kicad_prl
+fp-info-cache
+*-backups/
+.history/
+_autosave-*
+*.bak
+*-bak
+
+# Generierte Pruefausgaben im Projektstamm
+can_relay_card_drc_violations.json
+*.dsn
+*.ses
+
+# Lokale Arbeitsordner
+_to_delete/
+backups/
+Claude outputs/
+
+# Herstellerdatenblaetter, Textauszuege und Abbildungen daraus (urheberrechtlich geschuetzt) nicht veroeffentlichen
+docs/reviews/review_3/review3_references/

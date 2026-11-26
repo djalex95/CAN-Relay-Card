@@ -1,0 +1,8227 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\a_hae\\Documents\\CAN_RELAY\\can_relay_card\\can_relay_card.kicad_sch")
+		(date "2026-11-26T22:53:05")
+		(tool "Eeschema 10.0.6")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "CAN-Relaiskarte 4 Kanal")
+				(company "Alexander Haeckelmoser")
+				(rev "0.1")
+				(date "2026-11-26")
+				(source "can_relay_card.kicad_sch")
+				(comment
+					(number "1")
+					(value "STM32C552CET6, TLT9251VLE, 4x G5LE-1 12V, VE.Can RJ45")
+				)
+				(comment
+					(number "2")
+					(value "Entwurf - ERC/DRC und Bauteilwerte vor Fertigung pruefen")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "4.7u/50V")
+			(footprint "can_relay_card:C_1206_CAPC3216X135")
+			(description "MLCC 4,7uF 50V X7R 1206")
+			(fields
+				(field
+					(name "MPN") "CL31B475KBHNNNE")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Footprint") "can_relay_card:C_1206_CAPC3216X135")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "MLCC 4,7uF 50V X7R 1206")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL31B475KBHNNNE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ad1d7bed-8bcb-4ba2-ade1-f58a1611ce91")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "100n/50V")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "MLCC 100nF 50V X7R 0603")
+			(fields
+				(field
+					(name "MPN") "CL10B104KB8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "MLCC 100nF 50V X7R 0603")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B104KB8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8cfb3390-78b2-4367-a893-e662c9c1eeff")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "47u/10V")
+			(footprint "can_relay_card:C_1206_CAPC3216X135")
+			(description "MLCC 47uF 10V X5R 1206 (DC-Bias bei 5V beachten, wirksam ca. 20-25uF)")
+			(fields
+				(field
+					(name "MPN") "CL31A476MPHNNNE")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Footprint") "can_relay_card:C_1206_CAPC3216X135")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "MLCC 47uF 10V X5R 1206 (DC-Bias bei 5V beachten, wirksam ca. 20-25uF)")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL31A476MPHNNNE")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "aa310bfe-e05f-46a4-8070-cff6173f4ed7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "1u/25V")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "MLCC 1uF 25V X5R 0603")
+			(fields
+				(field
+					(name "MPN") "CL10A105KA8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "MLCC 1uF 25V X5R 0603")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A105KA8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b67e62ef-8951-44df-8fe7-e9491f27217f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "1u/25V")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "MLCC 1uF 25V X5R 0603")
+			(fields
+				(field
+					(name "MPN") "CL10A105KA8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "MLCC 1uF 25V X5R 0603")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A105KA8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ebb1faa2-efc4-46eb-a7ea-e5743efe0dd5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "100n")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "VDD-Entkopplung")
+			(fields
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "MPN") "CL10B104KB8NNNC")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "VDD-Entkopplung")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B104KB8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "58b1df95-fefa-4c76-a2ab-dc4e08d2fc4c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "100n")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "VDD-Entkopplung")
+			(fields
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "MPN") "CL10B104KB8NNNC")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "VDD-Entkopplung")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B104KB8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0aa54e07-2964-4501-98ae-a69b0af06da7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "100n")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "VDD-Entkopplung")
+			(fields
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "MPN") "CL10B104KB8NNNC")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "VDD-Entkopplung")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B104KB8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "43da9bc6-bb2f-48de-a817-99f211f17654")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "4.7u")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "VDD-Entkopplung")
+			(fields
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "MPN") "CL10A475KO8NNNC")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "VDD-Entkopplung")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A475KO8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "76fc731f-f653-40a1-88ff-23b94e72a6f5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "100n")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "VREF+-Entkopplung")
+			(fields
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "MPN") "CL10B104KB8NNNC")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "VREF+-Entkopplung")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B104KB8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "42ea2444-f4e6-4cc8-b87b-9fdc926bcc3c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "1u")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "VREF+-Entkopplung")
+			(fields
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "MPN") "CL10A105KA8NNNC")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "VREF+-Entkopplung")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A105KA8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8de9ecdc-f7ea-4f12-a17f-6febd7a5a472")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C12")
+			(value "2.2u/16V")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "VCAP: 2,2uF, ESR < 20mOhm @3MHz, >= 10V (MLCC X5R 16V 0603)")
+			(fields
+				(field
+					(name "MPN") "CL10A225KO8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "VCAP: 2,2uF, ESR < 20mOhm @3MHz, >= 10V (MLCC X5R 16V 0603)")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A225KO8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "158a384c-92a8-428b-8b28-57fd6d18c29f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C13")
+			(value "100n")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "Kondensator")
+			(fields
+				(field
+					(name "MPN") "CL10B104KB8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Kondensator")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B104KB8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bfaaf234-717e-4d64-97ae-925ee7186972")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C14")
+			(value "27p")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "Kondensator")
+			(fields
+				(field
+					(name "MPN") "CL10C270JB8NNNC")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Kondensator")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL10C270JB8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f19fa321-5368-4ae6-a255-15c3d6e5395e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "27p")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "Kondensator")
+			(fields
+				(field
+					(name "MPN") "CL10C270JB8NNNC")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Kondensator")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL10C270JB8NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e15d8be5-89fc-456b-ad6e-8eb80bd13875")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C16")
+			(value "100n")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "Kondensator")
+			(fields
+				(field
+					(name "MPN") "CL10B104KB8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Kondensator")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B104KB8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "603cd06c-e87b-4d44-a807-0d3a4bfb9f30")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C17")
+			(value "100n")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "TLT9251 VCC")
+			(fields
+				(field
+					(name "MPN") "CL10B104KB8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TLT9251 VCC")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B104KB8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2c5a44e3-2ceb-495f-a681-ad8ad63d0fa1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C18")
+			(value "100n")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "TLT9251 VIO")
+			(fields
+				(field
+					(name "MPN") "CL10B104KB8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TLT9251 VIO")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B104KB8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "503e82f1-57ed-4dff-b773-5274f4ca8fa8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C19")
+			(value "4.7n/100V")
+			(footprint "can_relay_card:C_0603_CAPC1608X85")
+			(description "MLCC 4,7nF 100V X7R 0603")
+			(fields
+				(field
+					(name "MPN") "CL10B472KC8NNNC")
+				(field
+					(name "Manufacturer") "Samsung")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "MLCC 4,7nF 100V X7R 0603")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "C")
+				(description "Kondensator")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B472KC8NNNC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f8cc8e91-aee8-400a-8066-43cd8922f765")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "SM6T27CA")
+			(footprint "can_relay_card:SMB_DIONM5436X265N")
+			(description "TVS 600W bidirektional, VRM 23V")
+			(fields
+				(field
+					(name "MPN") "SM6T27CA")
+				(field
+					(name "Manufacturer") "STMicroelectronics")
+				(field
+					(name "Footprint") "can_relay_card:SMB_DIONM5436X265N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TVS 600W bidirektional, VRM 23V")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "D_TVS_Bi")
+				(description "TVS bidirektional")
+			)
+			(property
+				(name "MPN")
+				(value "SM6T27CA")
+			)
+			(property
+				(name "Manufacturer")
+				(value "STMicroelectronics")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f47ca6da-e256-4eb6-badf-e78d68e0221e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "PMEG10020AELP")
+			(footprint "can_relay_card:SOD-128_SODFL4725X110N")
+			(description "Verpolschutz Schottky 100V 2A, SOD128, AEC-Q101")
+			(fields
+				(field
+					(name "MPN") "PMEG10020AELPX")
+				(field
+					(name "Manufacturer") "Nexperia")
+				(field
+					(name "Footprint") "can_relay_card:SOD-128_SODFL4725X110N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Verpolschutz Schottky 100V 2A, SOD128, AEC-Q101")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "D_Schottky")
+				(description "Schottky-Diode")
+			)
+			(property
+				(name "MPN")
+				(value "PMEG10020AELPX")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Nexperia")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3be1a39e-c104-44b7-bc40-29fe8a00fe43")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "PESD2CANFD24V-T")
+			(footprint "can_relay_card:SOT-23_SOT95P237X110-3N")
+			(description "ESD-Schutz CAN-Bus, SOT-23")
+			(fields
+				(field
+					(name "MPN") "PESD2CANFD24V-T")
+				(field
+					(name "Manufacturer") "Nexperia")
+				(field
+					(name "Footprint") "can_relay_card:SOT-23_SOT95P237X110-3N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "ESD-Schutz CAN-Bus, SOT-23")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "ESD_CAN_SOT23")
+				(description "ESD-Schutz CAN-Bus, SOT-23")
+			)
+			(property
+				(name "MPN")
+				(value "PESD2CANFD24V-T")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Nexperia")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "224b1139-cd66-49ed-a93f-de591241564d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D4")
+			(value "gruen HB")
+			(footprint "can_relay_card:LED_0603_LEDC1608X35N")
+			(description "Heartbeat-LED")
+			(fields
+				(field
+					(name "MPN") "KP-1608SGC")
+				(field
+					(name "Manufacturer") "Kingbright")
+				(field
+					(name "Footprint") "can_relay_card:LED_0603_LEDC1608X35N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Heartbeat-LED")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "LED")
+				(description "LED")
+			)
+			(property
+				(name "MPN")
+				(value "KP-1608SGC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Kingbright")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e84ec2fd-b307-4486-b3ef-1f6b877dab4d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D5")
+			(value "gruen")
+			(footprint "can_relay_card:LED_0603_LEDC1608X35N")
+			(description "LED")
+			(fields
+				(field
+					(name "MPN") "KP-1608SGC")
+				(field
+					(name "Manufacturer") "Kingbright")
+				(field
+					(name "Footprint") "can_relay_card:LED_0603_LEDC1608X35N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LED")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "LED")
+				(description "LED")
+			)
+			(property
+				(name "MPN")
+				(value "KP-1608SGC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Kingbright")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1c484597-7ec9-4a5c-9a7e-4a94b51e0794")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D6")
+			(value "gruen")
+			(footprint "can_relay_card:LED_0603_LEDC1608X35N")
+			(description "LED")
+			(fields
+				(field
+					(name "MPN") "KP-1608SGC")
+				(field
+					(name "Manufacturer") "Kingbright")
+				(field
+					(name "Footprint") "can_relay_card:LED_0603_LEDC1608X35N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LED")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "LED")
+				(description "LED")
+			)
+			(property
+				(name "MPN")
+				(value "KP-1608SGC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Kingbright")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2b243d62-2af0-405d-878c-4cfd4404467e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D7")
+			(value "gruen")
+			(footprint "can_relay_card:LED_0603_LEDC1608X35N")
+			(description "LED")
+			(fields
+				(field
+					(name "MPN") "KP-1608SGC")
+				(field
+					(name "Manufacturer") "Kingbright")
+				(field
+					(name "Footprint") "can_relay_card:LED_0603_LEDC1608X35N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LED")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "LED")
+				(description "LED")
+			)
+			(property
+				(name "MPN")
+				(value "KP-1608SGC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Kingbright")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8e59d9ba-043b-48e0-9ab6-c61f3eee8a70")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D8")
+			(value "gruen")
+			(footprint "can_relay_card:LED_0603_LEDC1608X35N")
+			(description "LED")
+			(fields
+				(field
+					(name "MPN") "KP-1608SGC")
+				(field
+					(name "Manufacturer") "Kingbright")
+				(field
+					(name "Footprint") "can_relay_card:LED_0603_LEDC1608X35N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LED")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "LED")
+				(description "LED")
+			)
+			(property
+				(name "MPN")
+				(value "KP-1608SGC")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Kingbright")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6a0a864e-4171-4bd4-8ca0-df8e0626d9c4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D9")
+			(value "1N4148W")
+			(footprint "can_relay_card:D_SOD-123_AC")
+			(description "Freilaufdiode")
+			(fields
+				(field
+					(name "MPN") "1N4148W-7-F")
+				(field
+					(name "Manufacturer") "Diodes Inc.")
+				(field
+					(name "Footprint") "can_relay_card:D_SOD-123_AC")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Freilaufdiode")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "D")
+				(description "Diode")
+			)
+			(property
+				(name "MPN")
+				(value "1N4148W-7-F")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Diodes Inc.")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "31a985bf-ad92-4f24-9724-dc3327d94f57")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D10")
+			(value "1N4148W")
+			(footprint "can_relay_card:D_SOD-123_AC")
+			(description "Freilaufdiode")
+			(fields
+				(field
+					(name "MPN") "1N4148W-7-F")
+				(field
+					(name "Manufacturer") "Diodes Inc.")
+				(field
+					(name "Footprint") "can_relay_card:D_SOD-123_AC")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Freilaufdiode")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "D")
+				(description "Diode")
+			)
+			(property
+				(name "MPN")
+				(value "1N4148W-7-F")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Diodes Inc.")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "df59e2a8-7444-4df7-90c0-d3d14dd6b4e3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D11")
+			(value "1N4148W")
+			(footprint "can_relay_card:D_SOD-123_AC")
+			(description "Freilaufdiode")
+			(fields
+				(field
+					(name "MPN") "1N4148W-7-F")
+				(field
+					(name "Manufacturer") "Diodes Inc.")
+				(field
+					(name "Footprint") "can_relay_card:D_SOD-123_AC")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Freilaufdiode")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "D")
+				(description "Diode")
+			)
+			(property
+				(name "MPN")
+				(value "1N4148W-7-F")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Diodes Inc.")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "378a8208-36ae-4ef4-bca6-8938a6e58a9d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D12")
+			(value "1N4148W")
+			(footprint "can_relay_card:D_SOD-123_AC")
+			(description "Freilaufdiode")
+			(fields
+				(field
+					(name "MPN") "1N4148W-7-F")
+				(field
+					(name "Manufacturer") "Diodes Inc.")
+				(field
+					(name "Footprint") "can_relay_card:D_SOD-123_AC")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Freilaufdiode")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "D")
+				(description "Diode")
+			)
+			(property
+				(name "MPN")
+				(value "1N4148W-7-F")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Diodes Inc.")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5e6b8c84-3450-4153-87c3-17b9539a3608")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D13")
+			(value "rot ERR")
+			(footprint "can_relay_card:LED_0603_LEDC1608X35N")
+			(description "Error-LED")
+			(fields
+				(field
+					(name "MPN") "KP-1608SURCK")
+				(field
+					(name "Manufacturer") "Kingbright")
+				(field
+					(name "Footprint") "can_relay_card:LED_0603_LEDC1608X35N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Error-LED")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "LED")
+				(description "LED")
+			)
+			(property
+				(name "MPN")
+				(value "KP-1608SURCK")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Kingbright")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "749f4058-ec8c-488a-aef6-aadb4aae6ccf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "MINI 2A")
+			(footprint "can_relay_card:Fuseholder_01530008")
+			(description "MINI-Flachsicherungshalter Littelfuse 01530008Z mit MINI-Sicherung 2A flink 32VDC (Littelfuse 0297002.WXNV)")
+			(fields
+				(field
+					(name "MPN") "01530008Z")
+				(field
+					(name "Manufacturer") "Littelfuse")
+				(field
+					(name "Fuse_MPN") "0297002.WXNV")
+				(field
+					(name "Footprint") "can_relay_card:Fuseholder_01530008")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "MINI-Flachsicherungshalter Littelfuse 01530008Z mit MINI-Sicherung 2A flink 32VDC (Littelfuse 0297002.WXNV)")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "Fuse")
+				(description "Sicherung")
+			)
+			(property
+				(name "MPN")
+				(value "01530008Z")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Littelfuse")
+			)
+			(property
+				(name "Fuse_MPN")
+				(value "0297002.WXNV")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e70b58eb-dc15-490d-93fd-db386bdb0822")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "12V IN")
+			(footprint "can_relay_card:PhoenixLPT_1190297_2P")
+			(description "Versorgung 12V: Klemme 1 = +12V, 2 = GND")
+			(fields
+				(field
+					(name "MPN") "1190297")
+				(field
+					(name "Manufacturer") "Phoenix Contact")
+				(field
+					(name "Footprint") "can_relay_card:PhoenixLPT_1190297_2P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Versorgung 12V: Klemme 1 = +12V, 2 = GND")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "CON_2P_1190297")
+				(description "Phoenix LPT Push-In 2-pol. 5mm, 24A")
+			)
+			(property
+				(name "MPN")
+				(value "1190297")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Phoenix Contact")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c9355bb4-c4b6-432d-823c-3c5af96ebf03")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "OUT1")
+			(footprint "can_relay_card:PhoenixLPT_1190298_3P")
+			(description "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			(fields
+				(field
+					(name "MPN") "1190298")
+				(field
+					(name "Manufacturer") "Phoenix Contact")
+				(field
+					(name "Footprint") "can_relay_card:PhoenixLPT_1190298_3P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "CON_3P_1190298")
+				(description "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			)
+			(property
+				(name "MPN")
+				(value "1190298")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Phoenix Contact")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "862d8361-bb83-4f17-8687-e01710a4bd52")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "OUT2")
+			(footprint "can_relay_card:PhoenixLPT_1190298_3P")
+			(description "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			(fields
+				(field
+					(name "MPN") "1190298")
+				(field
+					(name "Manufacturer") "Phoenix Contact")
+				(field
+					(name "Footprint") "can_relay_card:PhoenixLPT_1190298_3P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "CON_3P_1190298")
+				(description "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			)
+			(property
+				(name "MPN")
+				(value "1190298")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Phoenix Contact")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6c2a214e-13f4-4e78-81e9-fe317bfb157d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "OUT3")
+			(footprint "can_relay_card:PhoenixLPT_1190298_3P")
+			(description "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			(fields
+				(field
+					(name "MPN") "1190298")
+				(field
+					(name "Manufacturer") "Phoenix Contact")
+				(field
+					(name "Footprint") "can_relay_card:PhoenixLPT_1190298_3P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "CON_3P_1190298")
+				(description "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			)
+			(property
+				(name "MPN")
+				(value "1190298")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Phoenix Contact")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f3b3be16-51c2-4ef5-b501-104dc48f6e81")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J5")
+			(value "OUT4")
+			(footprint "can_relay_card:PhoenixLPT_1190298_3P")
+			(description "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			(fields
+				(field
+					(name "MPN") "1190298")
+				(field
+					(name "Manufacturer") "Phoenix Contact")
+				(field
+					(name "Footprint") "can_relay_card:PhoenixLPT_1190298_3P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "CON_3P_1190298")
+				(description "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			)
+			(property
+				(name "MPN")
+				(value "1190298")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Phoenix Contact")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "96c1d2fc-5f89-4f77-925f-f1396d3847b3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J6")
+			(value "TC2030-IDC")
+			(footprint "can_relay_card:TC2030-IDC")
+			(description "Tag-Connect 6-Pin SWD (wie LED_Dimmer)")
+			(fields
+				(field
+					(name "Footprint") "can_relay_card:TC2030-IDC")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Tag-Connect 6-Pin SWD (wie LED_Dimmer)")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "TC2030-IDC")
+				(description "Tag-Connect 6-Pin SWD (wie LED_Dimmer)")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c949d792-8f99-4d9e-b760-b0674b672b5a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J7")
+			(value "RJ45 VE.Can")
+			(footprint "can_relay_card:RJ45_Amphenol_RJHSE5380")
+			(description "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=GND)")
+			(fields
+				(field
+					(name "MPN") "RJHSE-5380")
+				(field
+					(name "Manufacturer") "Amphenol")
+				(field
+					(name "Footprint") "can_relay_card:RJ45_Amphenol_RJHSE5380")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=GND)")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "RJ45_8P8C")
+				(description "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=GND)")
+			)
+			(property
+				(name "MPN")
+				(value "RJHSE-5380")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Amphenol")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b1c3bb68-78d2-4439-b289-eba6a7744b49")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "SH")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J8")
+			(value "RJ45 VE.Can")
+			(footprint "can_relay_card:RJ45_Amphenol_RJHSE5380")
+			(description "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=GND)")
+			(fields
+				(field
+					(name "MPN") "RJHSE-5380")
+				(field
+					(name "Manufacturer") "Amphenol")
+				(field
+					(name "Footprint") "can_relay_card:RJ45_Amphenol_RJHSE5380")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=GND)")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "RJ45_8P8C")
+				(description "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=GND)")
+			)
+			(property
+				(name "MPN")
+				(value "RJHSE-5380")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Amphenol")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f6d78387-fba4-45cb-8df9-78ab1ffcba29")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "SH")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "JP1")
+			(value "TERM")
+			(footprint "can_relay_card:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+			(description "Busabschluss 120 Ohm: nur am Bus-Ende schliessen")
+			(fields
+				(field
+					(name "Footprint") "can_relay_card:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Busabschluss 120 Ohm: nur am Bus-Ende schliessen")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "SolderJumper_2_Open")
+				(description "Loetbruecke (offen)")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9b9226c4-fa85-4881-9526-f1b5b1e602ef")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "K1")
+			(value "G5LE-1 DC12")
+			(footprint "can_relay_card:Relay_SPDT_Omron-G5LE-1")
+			(description "Relais SPDT 12V Spule, 10A")
+			(fields
+				(field
+					(name "MPN") "G5LE-1 DC12")
+				(field
+					(name "Manufacturer") "Omron")
+				(field
+					(name "Footprint") "can_relay_card:Relay_SPDT_Omron-G5LE-1")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Relais SPDT 12V Spule, 10A")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "Relay_SPDT_G5LE")
+				(description "Relais SPDT 12V Spule, 10A")
+			)
+			(property
+				(name "MPN")
+				(value "G5LE-1 DC12")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Omron")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ef637bdc-40cf-42af-a9a5-e6ae1daeeb57")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "K2")
+			(value "G5LE-1 DC12")
+			(footprint "can_relay_card:Relay_SPDT_Omron-G5LE-1")
+			(description "Relais SPDT 12V Spule, 10A")
+			(fields
+				(field
+					(name "MPN") "G5LE-1 DC12")
+				(field
+					(name "Manufacturer") "Omron")
+				(field
+					(name "Footprint") "can_relay_card:Relay_SPDT_Omron-G5LE-1")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Relais SPDT 12V Spule, 10A")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "Relay_SPDT_G5LE")
+				(description "Relais SPDT 12V Spule, 10A")
+			)
+			(property
+				(name "MPN")
+				(value "G5LE-1 DC12")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Omron")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5de1a4d0-0bb4-4fc1-b939-9cee0693445d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "K3")
+			(value "G5LE-1 DC12")
+			(footprint "can_relay_card:Relay_SPDT_Omron-G5LE-1")
+			(description "Relais SPDT 12V Spule, 10A")
+			(fields
+				(field
+					(name "MPN") "G5LE-1 DC12")
+				(field
+					(name "Manufacturer") "Omron")
+				(field
+					(name "Footprint") "can_relay_card:Relay_SPDT_Omron-G5LE-1")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Relais SPDT 12V Spule, 10A")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "Relay_SPDT_G5LE")
+				(description "Relais SPDT 12V Spule, 10A")
+			)
+			(property
+				(name "MPN")
+				(value "G5LE-1 DC12")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Omron")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "72050661-306b-4b7d-84c5-9e5095e4d584")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "K4")
+			(value "G5LE-1 DC12")
+			(footprint "can_relay_card:Relay_SPDT_Omron-G5LE-1")
+			(description "Relais SPDT 12V Spule, 10A")
+			(fields
+				(field
+					(name "MPN") "G5LE-1 DC12")
+				(field
+					(name "Manufacturer") "Omron")
+				(field
+					(name "Footprint") "can_relay_card:Relay_SPDT_Omron-G5LE-1")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Relais SPDT 12V Spule, 10A")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "Relay_SPDT_G5LE")
+				(description "Relais SPDT 12V Spule, 10A")
+			)
+			(property
+				(name "MPN")
+				(value "G5LE-1 DC12")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Omron")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "416a9235-9036-4a03-8340-6540aa27bab1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L1")
+			(value "22uH")
+			(footprint "can_relay_card:SMMS0630-220M")
+			(description "Induktivitaet")
+			(fields
+				(field
+					(name "MPN") "SMMS0630-220M")
+				(field
+					(name "Footprint") "can_relay_card:SMMS0630-220M")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Induktivitaet")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "L")
+				(description "Induktivitaet")
+			)
+			(property
+				(name "MPN")
+				(value "SMMS0630-220M")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2b2e8fa4-3ffb-4e6e-8fd9-f2425cf9ba76")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L2")
+			(value "ACT45B-510-2P")
+			(footprint "can_relay_card:CMC_ACT45B_SRF0504_Universal")
+			(description "CAN-Gleichtaktdrossel 51uH")
+			(fields
+				(field
+					(name "MPN") "ACT45B-510-2P-TL003")
+				(field
+					(name "Manufacturer") "TDK")
+				(field
+					(name "Footprint") "can_relay_card:CMC_ACT45B_SRF0504_Universal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "CAN-Gleichtaktdrossel 51uH")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "CMC_ACT45B")
+				(description "CAN-Gleichtaktdrossel 51uH")
+			)
+			(property
+				(name "MPN")
+				(value "ACT45B-510-2P-TL003")
+			)
+			(property
+				(name "Manufacturer")
+				(value "TDK")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f53a3e2e-60db-477a-b004-34c5273d0220")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "DMN62D0U")
+			(footprint "can_relay_card:SOT-23_SOT95P237X110-3N")
+			(description "N-MOSFET 60V SOT-23, RDS(on) max 2,5 Ohm @ VGS 2,5V")
+			(fields
+				(field
+					(name "MPN") "DMN62D0U-7")
+				(field
+					(name "Manufacturer") "Diodes Inc.")
+				(field
+					(name "Footprint") "can_relay_card:SOT-23_SOT95P237X110-3N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "N-MOSFET 60V SOT-23, RDS(on) max 2,5 Ohm @ VGS 2,5V")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "NMOS_GSD")
+				(description "N-MOSFET SOT-23 (1=G, 2=S, 3=D)")
+			)
+			(property
+				(name "MPN")
+				(value "DMN62D0U-7")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Diodes Inc.")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6b7004e0-ee7a-45b5-8a79-794bb438b949")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q2")
+			(value "DMN62D0U")
+			(footprint "can_relay_card:SOT-23_SOT95P237X110-3N")
+			(description "N-MOSFET 60V SOT-23, RDS(on) max 2,5 Ohm @ VGS 2,5V")
+			(fields
+				(field
+					(name "MPN") "DMN62D0U-7")
+				(field
+					(name "Manufacturer") "Diodes Inc.")
+				(field
+					(name "Footprint") "can_relay_card:SOT-23_SOT95P237X110-3N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "N-MOSFET 60V SOT-23, RDS(on) max 2,5 Ohm @ VGS 2,5V")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "NMOS_GSD")
+				(description "N-MOSFET SOT-23 (1=G, 2=S, 3=D)")
+			)
+			(property
+				(name "MPN")
+				(value "DMN62D0U-7")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Diodes Inc.")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5470b1c1-d67a-4f7f-aca2-7d44f12f4379")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q3")
+			(value "DMN62D0U")
+			(footprint "can_relay_card:SOT-23_SOT95P237X110-3N")
+			(description "N-MOSFET 60V SOT-23, RDS(on) max 2,5 Ohm @ VGS 2,5V")
+			(fields
+				(field
+					(name "MPN") "DMN62D0U-7")
+				(field
+					(name "Manufacturer") "Diodes Inc.")
+				(field
+					(name "Footprint") "can_relay_card:SOT-23_SOT95P237X110-3N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "N-MOSFET 60V SOT-23, RDS(on) max 2,5 Ohm @ VGS 2,5V")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "NMOS_GSD")
+				(description "N-MOSFET SOT-23 (1=G, 2=S, 3=D)")
+			)
+			(property
+				(name "MPN")
+				(value "DMN62D0U-7")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Diodes Inc.")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3c82e0a4-cb28-4830-b7d8-edf73f77857d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q4")
+			(value "DMN62D0U")
+			(footprint "can_relay_card:SOT-23_SOT95P237X110-3N")
+			(description "N-MOSFET 60V SOT-23, RDS(on) max 2,5 Ohm @ VGS 2,5V")
+			(fields
+				(field
+					(name "MPN") "DMN62D0U-7")
+				(field
+					(name "Manufacturer") "Diodes Inc.")
+				(field
+					(name "Footprint") "can_relay_card:SOT-23_SOT95P237X110-3N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "N-MOSFET 60V SOT-23, RDS(on) max 2,5 Ohm @ VGS 2,5V")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "NMOS_GSD")
+				(description "N-MOSFET SOT-23 (1=G, 2=S, 3=D)")
+			)
+			(property
+				(name "MPN")
+				(value "DMN62D0U-7")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Diodes Inc.")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4af82472-caf5-4371-a992-fe61c246baf7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "56k2")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "LM5166 Strombegrenzung (wie LED_Dimmer)")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0756K2L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LM5166 Strombegrenzung (wie LED_Dimmer)")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0756K2L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5966abb0-70be-4d88-82dd-84a447767409")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "10k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "BOOT0 Pull-Down")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "BOOT0 Pull-Down")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b623cc86-3bd5-46b5-8f19-a33d6361e4f9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "100k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d8be2a67-a3bc-44d3-9bad-56751f241ee3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "10k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9f15c6eb-c965-4439-8503-9ddb5fa1997a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "1k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-071KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-071KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ba37b1f2-4ff9-480f-994c-da777fdf612d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "10k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "STB Pull-Up: Transceiver Standby bis MCU initialisiert")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "STB Pull-Up: Transceiver Standby bis MCU initialisiert")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b3490fc5-5fed-47ff-83e1-f4989b64bd0f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "120")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07120RL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07120RL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "de2e12f5-1c8d-4da7-92b4-6e4d56175f9d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "1M")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Schirm hochohmig auf GND")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-071ML")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Schirm hochohmig auf GND")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-071ML")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d1aad279-87bd-4378-988d-80558e468b5b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "100")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100RL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100RL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d68ecd48-d80f-4100-bae5-b9106fc0c9f1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "100")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100RL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100RL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "56fd5cdc-ed6c-47f2-9aa0-c637529a8a75")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "100")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100RL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100RL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d02e546c-826f-479c-aeef-e34d5e9b852d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "100")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100RL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100RL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b1aa62fe-a3ee-4102-9875-eac041d5a9f4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "100k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "20421161-accd-47ea-bf98-534766c55e67")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "100k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d28f83f8-6f85-4201-a5cd-1fbda2c95a55")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R15")
+			(value "100k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e1ff9ffd-a871-4175-b94d-a81bb623a9a4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R16")
+			(value "100k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f181891b-a760-4f34-9499-0db37709a923")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R17")
+			(value "4.7k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-074K7L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-074K7L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b24f83d2-fda8-41c9-91ce-44ab6a47a0e7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R18")
+			(value "4.7k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-074K7L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-074K7L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f0a6cd2d-415e-4739-b378-072602a690a0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R19")
+			(value "4.7k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-074K7L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-074K7L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a679cc19-2df7-4c91-8535-42d51c9565e0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R20")
+			(value "4.7k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-074K7L")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-074K7L")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "17ecb64b-c07c-4fb8-a88c-b7f7799459b9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R21")
+			(value "1k")
+			(footprint "can_relay_card:R_0603_RESC1608X60")
+			(description "Widerstand 0603 1%")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-071KL")
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand 0603 1%")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "R")
+				(description "Widerstand")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-071KL")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0a49a818-c6ce-4979-928e-535270874444")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "LM5166XDRCR")
+			(footprint "can_relay_card:VSON-10-EP_LM5166")
+			(description "Buck-Regler 3-65V 500mA, fest 5V")
+			(fields
+				(field
+					(name "MPN") "LM5166XDRCR")
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "Footprint") "can_relay_card:VSON-10-EP_LM5166")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Buck-Regler 3-65V 500mA, fest 5V")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "LM5166X")
+				(description "Buck-Regler 3-65V 500mA, fest 5V")
+			)
+			(property
+				(name "MPN")
+				(value "LM5166XDRCR")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "44e58bc9-9ce9-497e-922c-ba1881043146")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "NCP730BMT330TBG")
+			(footprint "can_relay_card:SON65P200X200X80-7N")
+			(description "LDO 3,3V 150mA, WDFN6")
+			(fields
+				(field
+					(name "MPN") "NCP730BMT330TBG")
+				(field
+					(name "Manufacturer") "onsemi")
+				(field
+					(name "Footprint") "can_relay_card:SON65P200X200X80-7N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LDO 3,3V 150mA, WDFN6")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "NCP730BMT330")
+				(description "LDO 3,3V 150mA, WDFN6")
+			)
+			(property
+				(name "MPN")
+				(value "NCP730BMT330TBG")
+			)
+			(property
+				(name "Manufacturer")
+				(value "onsemi")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "08770b30-6c42-4e94-84f5-884e201587f4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "STM32C552CET6")
+			(footprint "can_relay_card:LQFP-48_7x7mm_P0.5mm")
+			(description "STM32C5 Cortex-M33 144MHz, 512KB Flash, FDCAN, LQFP48")
+			(fields
+				(field
+					(name "MPN") "STM32C552CET6")
+				(field
+					(name "Manufacturer") "STMicroelectronics")
+				(field
+					(name "Footprint") "can_relay_card:LQFP-48_7x7mm_P0.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "STM32C5 Cortex-M33 144MHz, 512KB Flash, FDCAN, LQFP48")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "STM32C552CET6")
+				(description "STM32C5 Cortex-M33 144MHz, 512KB Flash, FDCAN, LQFP48")
+			)
+			(property
+				(name "MPN")
+				(value "STM32C552CET6")
+			)
+			(property
+				(name "Manufacturer")
+				(value "STMicroelectronics")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6b962706-6761-4a97-b466-34ea7f78ffc2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "28")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U4")
+			(value "TLT9251VLE")
+			(footprint "can_relay_card:SON65P300X300X110-9N")
+			(description "CAN-FD Transceiver mit VIO, TSON-8")
+			(fields
+				(field
+					(name "MPN") "TLT9251VLEXUMA1")
+				(field
+					(name "Manufacturer") "Infineon")
+				(field
+					(name "Footprint") "can_relay_card:SON65P300X300X110-9N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "CAN-FD Transceiver mit VIO, TSON-8")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "TLT9251VLE")
+				(description "CAN-FD Transceiver mit VIO, TSON-8")
+			)
+			(property
+				(name "MPN")
+				(value "TLT9251VLEXUMA1")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Infineon")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9df9824b-4988-4e7f-90c8-8ad007ea67c8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Y1")
+			(value "8MHz")
+			(footprint "can_relay_card:OSCCC720X520X130N_7X5X1.3")
+			(description "Quarz 8 MHz, 7x5 mm, 4 Pads")
+			(fields
+				(field
+					(name "MPN") "0175M4-8.000F18DTNJL")
+				(field
+					(name "Footprint") "can_relay_card:OSCCC720X520X130N_7X5X1.3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Quarz 8 MHz, 7x5 mm, 4 Pads")
+			)
+			(libsource
+				(lib "can_relay_card")
+				(part "Crystal_4pin")
+				(description "Quarz 8 MHz, 7x5 mm, 4 Pads")
+			)
+			(property
+				(name "MPN")
+				(value "0175M4-8.000F18DTNJL")
+			)
+			(property
+				(name "Sheetname")
+				(value "can_relay_card")
+			)
+			(property
+				(name "Sheetfile")
+				(value "can_relay_card.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "706e477d-1851-47d4-9a4b-b8388c484a0c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "can_relay_card")
+			(part "C")
+			(description "Kondensator")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint") "can_relay_card:C_0603_CAPC1608X85")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Kondensator")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "CMC_ACT45B")
+			(description "CAN-Gleichtaktdrossel 51uH")
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "ACT45B-510-2P-TL003")
+				(field
+					(name "Footprint") "can_relay_card:CMC_ACT45B_SRF0504_Universal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "CAN-Gleichtaktdrossel 51uH")
+				(field
+					(name "MPN") "ACT45B-510-2P-TL003")
+				(field
+					(name "Manufacturer") "TDK")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "CON_2P_1190297")
+			(description "Phoenix LPT Push-In 2-pol. 5mm, 24A")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "1190297")
+				(field
+					(name "Footprint") "can_relay_card:PhoenixLPT_1190297_2P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Phoenix LPT Push-In 2-pol. 5mm, 24A")
+				(field
+					(name "MPN") "1190297")
+				(field
+					(name "Manufacturer") "Phoenix Contact")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1.1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "1.2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "2.1")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "2.2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "CON_3P_1190298")
+			(description "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "1190298")
+				(field
+					(name "Footprint") "can_relay_card:PhoenixLPT_1190298_3P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Phoenix LPT Push-In 3-pol. 5mm, 24A")
+				(field
+					(name "MPN") "1190298")
+				(field
+					(name "Manufacturer") "Phoenix Contact")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1.1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "1.2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "2.1")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "2.2")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "3.1")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "3.2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "Crystal_4pin")
+			(description "Quarz 8 MHz, 7x5 mm, 4 Pads")
+			(fields
+				(field
+					(name "Reference") "Y")
+				(field
+					(name "Value") "8MHz")
+				(field
+					(name "Footprint") "can_relay_card:OSCCC720X520X130N_7X5X1.3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Quarz 8 MHz, 7x5 mm, 4 Pads")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "X1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "X2")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "NC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "D")
+			(description "Diode")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D")
+				(field
+					(name "Footprint") "can_relay_card:D_SOD-123_AC")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Diode")
+			)
+			(pins
+				(pin
+					(num "A")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "C")
+					(name "K")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "D_Schottky")
+			(description "Schottky-Diode")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Schottky")
+				(field
+					(name "Footprint") "can_relay_card:SOD-128_SODFL4725X110N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Schottky-Diode")
+			)
+			(pins
+				(pin
+					(num "A")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "C")
+					(name "K")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "D_TVS_Bi")
+			(description "TVS bidirektional")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_TVS_Bi")
+				(field
+					(name "Footprint") "can_relay_card:SMB_DIONM5436X265N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "TVS bidirektional")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "ESD_CAN_SOT23")
+			(description "ESD-Schutz CAN-Bus, SOT-23")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "PESD2CANFD24V-T")
+				(field
+					(name "Footprint") "can_relay_card:SOT-23_SOT95P237X110-3N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "ESD-Schutz CAN-Bus, SOT-23")
+				(field
+					(name "MPN") "PESD2CANFD24V-T")
+				(field
+					(name "Manufacturer") "Nexperia")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "IO1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "IO2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "Fuse")
+			(description "Sicherung")
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "Fuse")
+				(field
+					(name "Footprint") "can_relay_card:Fuseholder_01530008")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Sicherung")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "L")
+			(description "Induktivitaet")
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "L")
+				(field
+					(name "Footprint") "can_relay_card:SMMS0630-220M")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Induktivitaet")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "LED")
+			(description "LED")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint") "can_relay_card:LED_0603_LEDC1608X35N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LED")
+			)
+			(pins
+				(pin
+					(num "A")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "C")
+					(name "K")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "LM5166X")
+			(description "Buck-Regler 3-65V 500mA, fest 5V")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "LM5166XDRCR")
+				(field
+					(name "Footprint") "can_relay_card:VSON-10-EP_LM5166")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Buck-Regler 3-65V 500mA, fest 5V")
+				(field
+					(name "MPN") "LM5166XDRCR")
+				(field
+					(name "Manufacturer") "Texas Instruments")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "SW")
+					(type "power_out")
+				)
+				(pin
+					(num "2")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "ILIM")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "SS")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "RT")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "PGOOD")
+					(type "output")
+				)
+				(pin
+					(num "7")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "VOUT")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "HYS")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "11")
+					(name "EP")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "EP")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "EP")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "EP")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "EP")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "NCP730BMT330")
+			(description "LDO 3,3V 150mA, WDFN6")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "NCP730BMT330TBG")
+				(field
+					(name "Footprint") "can_relay_card:SON65P200X200X80-7N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LDO 3,3V 150mA, WDFN6")
+				(field
+					(name "MPN") "NCP730BMT330TBG")
+				(field
+					(name "Manufacturer") "onsemi")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OUT")
+					(type "power_out")
+				)
+				(pin
+					(num "2")
+					(name "NC/ADJ")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "NC/PG")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "IN")
+					(type "power_in")
+				)
+				(pin
+					(num "7")
+					(name "EP")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "NMOS_GSD")
+			(description "N-MOSFET SOT-23 (1=G, 2=S, 3=D)")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "DMN62D0U")
+				(field
+					(name "Footprint") "can_relay_card:SOT-23_SOT95P237X110-3N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "N-MOSFET SOT-23 (1=G, 2=S, 3=D)")
+				(field
+					(name "MPN") "DMN62D0U-7")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "G")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "D")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "R")
+			(description "Widerstand")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint") "can_relay_card:R_0603_RESC1608X60")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Widerstand")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "RJ45_8P8C")
+			(description "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=GND)")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "RJ45 VE.Can")
+				(field
+					(name "Footprint") "can_relay_card:RJ45_Amphenol_RJHSE5380")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=GND)")
+				(field
+					(name "MPN") "RJHSE-5380")
+				(field
+					(name "Manufacturer") "Amphenol")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "CAN-H")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "CAN-L")
+					(type "passive")
+				)
+				(pin
+					(num "SH")
+					(name "SHIELD")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "Relay_SPDT_G5LE")
+			(description "Relais SPDT 12V Spule, 10A")
+			(fields
+				(field
+					(name "Reference") "K")
+				(field
+					(name "Value") "G5LE-1 DC12")
+				(field
+					(name "Footprint") "can_relay_card:Relay_SPDT_Omron-G5LE-1")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Relais SPDT 12V Spule, 10A")
+				(field
+					(name "MPN") "G5LE-1 DC12")
+				(field
+					(name "Manufacturer") "Omron")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "COM")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A1")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "NO")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "A2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "STM32C552CET6")
+			(description "STM32C5 Cortex-M33 144MHz, 512KB Flash, FDCAN, LQFP48")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "STM32C552CET6")
+				(field
+					(name "Footprint") "can_relay_card:LQFP-48_7x7mm_P0.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "STM32C5 Cortex-M33 144MHz, 512KB Flash, FDCAN, LQFP48")
+				(field
+					(name "MPN") "STM32C552CET6")
+				(field
+					(name "Manufacturer") "STMicroelectronics")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "PE2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "2")
+					(name "PC13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "PC14-OSC32_IN")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "PC15-OSC32_OUT")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "PH0-OSC_IN")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "PH1-OSC_OUT")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "NRST")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "VREF-")
+					(type "power_in")
+				)
+				(pin
+					(num "9")
+					(name "VREF+")
+					(type "power_in")
+				)
+				(pin
+					(num "10")
+					(name "PA0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "PA1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "PA2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "PA3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "PA4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "PA5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "PA6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "PA7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "PB0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "PB1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "PB2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "21")
+					(name "PB10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "VCAP")
+					(type "passive")
+				)
+				(pin
+					(num "23")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "24")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "25")
+					(name "PB12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "PB13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "PB14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "PB15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "29")
+					(name "PA8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "PA9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "PA10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "PA11/FDCAN1_RX")
+					(type "bidirectional")
+				)
+				(pin
+					(num "33")
+					(name "PA12/FDCAN1_TX")
+					(type "bidirectional")
+				)
+				(pin
+					(num "34")
+					(name "PA13/SWDIO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "36")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "37")
+					(name "PA14/SWCLK")
+					(type "bidirectional")
+				)
+				(pin
+					(num "38")
+					(name "PA15/JTDI")
+					(type "bidirectional")
+				)
+				(pin
+					(num "39")
+					(name "PB3/SWO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "40")
+					(name "PB4/NJTRST")
+					(type "bidirectional")
+				)
+				(pin
+					(num "41")
+					(name "PB5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "42")
+					(name "PB6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "43")
+					(name "PB7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "44")
+					(name "PH2-BOOT0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "45")
+					(name "PB8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "46")
+					(name "PB9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "47")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "48")
+					(name "VDD")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "SolderJumper_2_Open")
+			(description "Loetbruecke (offen)")
+			(fields
+				(field
+					(name "Reference") "JP")
+				(field
+					(name "Value") "SolderJumper_2_Open")
+				(field
+					(name "Footprint") "can_relay_card:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Loetbruecke (offen)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "TC2030-IDC")
+			(description "Tag-Connect 6-Pin SWD (wie LED_Dimmer)")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "TC2030-IDC")
+				(field
+					(name "Footprint") "can_relay_card:TC2030-IDC")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Tag-Connect 6-Pin SWD (wie LED_Dimmer)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VCC")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "SWDIO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "NRST")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "SWCLK")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "SWO")
+					(type "bidirectional")
+				)
+			)
+		)
+		(libpart
+			(lib "can_relay_card")
+			(part "TLT9251VLE")
+			(description "CAN-FD Transceiver mit VIO, TSON-8")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TLT9251VLE")
+				(field
+					(name "Footprint") "can_relay_card:SON65P300X300X110-9N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "CAN-FD Transceiver mit VIO, TSON-8")
+				(field
+					(name "MPN") "TLT9251VLEXUMA1")
+				(field
+					(name "Manufacturer") "Infineon")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "TXD")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "RXD")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VIO")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "CANL")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "CANH")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "STB")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "EP")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "can_relay_card")
+			(uri "${KIPRJMOD}/can_relay_card.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "1")
+				(pinfunction "VCC_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "OUT_1")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U3")
+				(pin "24")
+				(pinfunction "VDD_24")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "36")
+				(pinfunction "VDD_36")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "48")
+				(pinfunction "VDD_48")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "9")
+				(pinfunction "VREF+_9")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "5")
+				(pinfunction "VIO_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "C17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "VOUT_8")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "EN_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "IN_6")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "3")
+				(pinfunction "VCC_3")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "+12V")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D10")
+				(pin "C")
+				(pinfunction "K_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "D11")
+				(pin "C")
+				(pinfunction "K_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "D12")
+				(pin "C")
+				(pinfunction "K_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "C")
+				(pinfunction "K_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "C")
+				(pinfunction "K_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "2")
+				(pinfunction "A1_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "K2")
+				(pin "2")
+				(pinfunction "A1_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "K3")
+				(pin "2")
+				(pinfunction "A1_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "K4")
+				(pin "2")
+				(pinfunction "A1_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "VIN_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "EN_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "4")
+			(name "/BOOT0")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "44")
+				(pinfunction "PH2-BOOT0_44")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "5")
+			(name "/CANH")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "IO1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J7")
+				(pin "7")
+				(pinfunction "CAN-H_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J8")
+				(pin "7")
+				(pinfunction "CAN-H_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "JP1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/CANH_T")
+			(class "Default")
+			(node
+				(ref "L2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "7")
+				(pinfunction "CANH_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "7")
+			(name "/CANL")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "IO2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J7")
+				(pin "8")
+				(pinfunction "CAN-L_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "J8")
+				(pin "8")
+				(pinfunction "CAN-L_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/CANL_T")
+			(class "Default")
+			(node
+				(ref "L2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "6")
+				(pinfunction "CANL_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "/CAN_RX")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "32")
+				(pinfunction "PA11/FDCAN1_RX_32")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U4")
+				(pin "4")
+				(pinfunction "RXD_4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "10")
+			(name "/CAN_SHIELD")
+			(class "Default")
+			(node
+				(ref "C19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J7")
+				(pin "SH")
+				(pinfunction "SHIELD_SH")
+				(pintype "passive")
+			)
+			(node
+				(ref "J8")
+				(pin "SH")
+				(pinfunction "SHIELD_SH")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "/CAN_STB")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "31")
+				(pinfunction "PA10_31")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U4")
+				(pin "8")
+				(pinfunction "STB_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "12")
+			(name "/CAN_TERM")
+			(class "Default")
+			(node
+				(ref "JP1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "/CAN_TX")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "33")
+				(pinfunction "PA12/FDCAN1_TX_33")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U4")
+				(pin "1")
+				(pinfunction "TXD_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "14")
+			(name "/ERR_A")
+			(class "Default")
+			(node
+				(ref "D13")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "R21")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "/G1")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "/G2")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "/G3")
+			(class "Default")
+			(node
+				(ref "Q3")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "/G4")
+			(class "Default")
+			(node
+				(ref "Q4")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "/HB_A")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "/ILIM")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "ILIM_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "/K1_COIL")
+			(class "Supply")
+			(node
+				(ref "D9")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "5")
+				(pinfunction "A2_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "/K1_COM")
+			(class "Relay")
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "2.1_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "2.2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "1")
+				(pinfunction "COM_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "/K1_NC")
+			(class "Relay")
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "3.1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "3.2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "4")
+				(pinfunction "NC_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "/K1_NO")
+			(class "Relay")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "1.1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "1.2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "K1")
+				(pin "3")
+				(pinfunction "NO_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "/K2_COIL")
+			(class "Supply")
+			(node
+				(ref "D10")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "K2")
+				(pin "5")
+				(pinfunction "A2_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "/K2_COM")
+			(class "Relay")
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "2.1_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "4")
+				(pinfunction "2.2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K2")
+				(pin "1")
+				(pinfunction "COM_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "/K2_NC")
+			(class "Relay")
+			(node
+				(ref "J3")
+				(pin "5")
+				(pinfunction "3.1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "6")
+				(pinfunction "3.2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "K2")
+				(pin "4")
+				(pinfunction "NC_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "/K2_NO")
+			(class "Relay")
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "1.1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "1.2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "K2")
+				(pin "3")
+				(pinfunction "NO_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "/K3_COIL")
+			(class "Supply")
+			(node
+				(ref "D11")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "K3")
+				(pin "5")
+				(pinfunction "A2_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "/K3_COM")
+			(class "Relay")
+			(node
+				(ref "J4")
+				(pin "3")
+				(pinfunction "2.1_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "4")
+				(pinfunction "2.2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K3")
+				(pin "1")
+				(pinfunction "COM_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "/K3_NC")
+			(class "Relay")
+			(node
+				(ref "J4")
+				(pin "5")
+				(pinfunction "3.1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "6")
+				(pinfunction "3.2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "K3")
+				(pin "4")
+				(pinfunction "NC_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "/K3_NO")
+			(class "Relay")
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "1.1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "1.2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "K3")
+				(pin "3")
+				(pinfunction "NO_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "/K4_COIL")
+			(class "Supply")
+			(node
+				(ref "D12")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "K4")
+				(pin "5")
+				(pinfunction "A2_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "/K4_COM")
+			(class "Relay")
+			(node
+				(ref "J5")
+				(pin "3")
+				(pinfunction "2.1_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "4")
+				(pinfunction "2.2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "K4")
+				(pin "1")
+				(pinfunction "COM_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "/K4_NC")
+			(class "Relay")
+			(node
+				(ref "J5")
+				(pin "5")
+				(pinfunction "3.1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "6")
+				(pinfunction "3.2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "K4")
+				(pin "4")
+				(pinfunction "NC_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "/K4_NO")
+			(class "Relay")
+			(node
+				(ref "J5")
+				(pin "1")
+				(pinfunction "1.1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "2")
+				(pinfunction "1.2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "K4")
+				(pin "3")
+				(pinfunction "NO_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "37")
+			(name "/LED1_K")
+			(class "Default")
+			(node
+				(ref "D5")
+				(pin "C")
+				(pinfunction "K_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "38")
+			(name "/LED2_K")
+			(class "Default")
+			(node
+				(ref "D6")
+				(pin "C")
+				(pinfunction "K_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "39")
+			(name "/LED3_K")
+			(class "Default")
+			(node
+				(ref "D7")
+				(pin "C")
+				(pinfunction "K_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
+			(name "/LED4_K")
+			(class "Default")
+			(node
+				(ref "D8")
+				(pin "C")
+				(pinfunction "K_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "/LED_ERR")
+			(class "Default")
+			(node
+				(ref "R21")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "30")
+				(pinfunction "PA9_30")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "42")
+			(name "/LED_HB")
+			(class "Default")
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "29")
+				(pinfunction "PA8_29")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "43")
+			(name "/NRST")
+			(class "Default")
+			(node
+				(ref "C13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "3")
+				(pinfunction "NRST_3")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "7")
+				(pinfunction "NRST_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "44")
+			(name "/OSC_IN")
+			(class "Default")
+			(node
+				(ref "C14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "5")
+				(pinfunction "PH0-OSC_IN_5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "Y1")
+				(pin "1")
+				(pinfunction "X1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "45")
+			(name "/OSC_OUT")
+			(class "Default")
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "6")
+				(pinfunction "PH1-OSC_OUT_6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "Y1")
+				(pin "3")
+				(pinfunction "X2_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "46")
+			(name "/REL1")
+			(class "Default")
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "25")
+				(pinfunction "PB12_25")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "47")
+			(name "/REL2")
+			(class "Default")
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "26")
+				(pinfunction "PB13_26")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "48")
+			(name "/REL3")
+			(class "Default")
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "27")
+				(pinfunction "PB14_27")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "49")
+			(name "/REL4")
+			(class "Default")
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "28")
+				(pinfunction "PB15_28")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "50")
+			(name "/SW")
+			(class "Default")
+			(node
+				(ref "L1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "SW_1")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "51")
+			(name "/SWCLK")
+			(class "Default")
+			(node
+				(ref "J6")
+				(pin "4")
+				(pinfunction "SWCLK_4")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "37")
+				(pinfunction "PA14/SWCLK_37")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "52")
+			(name "/SWDIO")
+			(class "Default")
+			(node
+				(ref "J6")
+				(pin "2")
+				(pinfunction "SWDIO_2")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "34")
+				(pinfunction "PA13/SWDIO_34")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "53")
+			(name "/VCAP")
+			(class "Default")
+			(node
+				(ref "C12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "22")
+				(pinfunction "VCAP_22")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "54")
+			(name "/VIN_F")
+			(class "Power12V")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "55")
+			(name "/VIN_RAW")
+			(class "Power12V")
+			(node
+				(ref "F1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "1.1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "1.2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "56")
+			(name "/VIN_SENSE")
+			(class "Default")
+			(node
+				(ref "C16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "10")
+				(pinfunction "PA0_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "57")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D13")
+				(pin "C")
+				(pinfunction "K_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D4")
+				(pin "C")
+				(pinfunction "K_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "2.1_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "2.2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "5")
+				(pinfunction "GND_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J7")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J8")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "GND_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "EP_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "EP_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "EP_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "EP_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "EP_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "RT_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "HYS_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "EP_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "23")
+				(pinfunction "VSS_23")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "35")
+				(pinfunction "VSS_35")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "47")
+				(pinfunction "VSS_47")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "8")
+				(pinfunction "VREF-_8")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "9")
+				(pinfunction "EP_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "58")
+			(name "unconnected-(J6-SWO-Pad6)")
+			(class "Default")
+			(node
+				(ref "J6")
+				(pin "6")
+				(pinfunction "SWO_6")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(J7-Pad1)")
+			(class "Default")
+			(node
+				(ref "J7")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(J7-Pad2)")
+			(class "Default")
+			(node
+				(ref "J7")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "61")
+			(name "unconnected-(J7-Pad4)")
+			(class "Default")
+			(node
+				(ref "J7")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "62")
+			(name "unconnected-(J7-Pad5)")
+			(class "Default")
+			(node
+				(ref "J7")
+				(pin "5")
+				(pinfunction "5_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "63")
+			(name "unconnected-(J7-Pad6)")
+			(class "Default")
+			(node
+				(ref "J7")
+				(pin "6")
+				(pinfunction "6_6")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "64")
+			(name "unconnected-(J8-Pad1)")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "65")
+			(name "unconnected-(J8-Pad2)")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "66")
+			(name "unconnected-(J8-Pad4)")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(J8-Pad5)")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "5")
+				(pinfunction "5_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(J8-Pad6)")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "6")
+				(pinfunction "6_6")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(U1-PGOOD-Pad6)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "PGOOD_6")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(U1-SS-Pad4)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "SS_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(U2-NC{slash}ADJ-Pad2)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "NC/ADJ_2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(U2-NC{slash}PG-Pad5)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "NC/PG_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(U3-PA1-Pad11)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "11")
+				(pinfunction "PA1_11")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(U3-PA2-Pad12)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "12")
+				(pinfunction "PA2_12")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(U3-PA3-Pad13)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "13")
+				(pinfunction "PA3_13")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "76")
+			(name "unconnected-(U3-PA4-Pad14)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "14")
+				(pinfunction "PA4_14")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "77")
+			(name "unconnected-(U3-PA5-Pad15)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "15")
+				(pinfunction "PA5_15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "78")
+			(name "unconnected-(U3-PA6-Pad16)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "16")
+				(pinfunction "PA6_16")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "79")
+			(name "unconnected-(U3-PA7-Pad17)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "17")
+				(pinfunction "PA7_17")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "80")
+			(name "unconnected-(U3-PA15{slash}JTDI-Pad38)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "38")
+				(pinfunction "PA15/JTDI_38")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "81")
+			(name "unconnected-(U3-PB0-Pad18)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "18")
+				(pinfunction "PB0_18")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "82")
+			(name "unconnected-(U3-PB1-Pad19)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "19")
+				(pinfunction "PB1_19")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "83")
+			(name "unconnected-(U3-PB2-Pad20)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "20")
+				(pinfunction "PB2_20")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "84")
+			(name "unconnected-(U3-PB3{slash}SWO-Pad39)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "39")
+				(pinfunction "PB3/SWO_39")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "85")
+			(name "unconnected-(U3-PB4{slash}NJTRST-Pad40)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "40")
+				(pinfunction "PB4/NJTRST_40")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "86")
+			(name "unconnected-(U3-PB5-Pad41)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "41")
+				(pinfunction "PB5_41")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "87")
+			(name "unconnected-(U3-PB6-Pad42)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "42")
+				(pinfunction "PB6_42")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "88")
+			(name "unconnected-(U3-PB7-Pad43)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "43")
+				(pinfunction "PB7_43")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "89")
+			(name "unconnected-(U3-PB8-Pad45)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "45")
+				(pinfunction "PB8_45")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "90")
+			(name "unconnected-(U3-PB9-Pad46)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "46")
+				(pinfunction "PB9_46")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "91")
+			(name "unconnected-(U3-PB10-Pad21)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "21")
+				(pinfunction "PB10_21")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "92")
+			(name "unconnected-(U3-PC13-Pad2)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "PC13_2")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "93")
+			(name "unconnected-(U3-PC14-OSC32_IN-Pad3)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "PC14-OSC32_IN_3")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "94")
+			(name "unconnected-(U3-PC15-OSC32_OUT-Pad4)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "PC15-OSC32_OUT_4")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "95")
+			(name "unconnected-(U3-PE2-Pad1)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "PE2_1")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "96")
+			(name "unconnected-(Y1-NC-Pad2)")
+			(class "Default")
+			(node
+				(ref "Y1")
+				(pin "2")
+				(pinfunction "NC_2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "97")
+			(name "unconnected-(Y1-NC-Pad4)")
+			(class "Default")
+			(node
+				(ref "Y1")
+				(pin "4")
+				(pinfunction "NC_4")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)

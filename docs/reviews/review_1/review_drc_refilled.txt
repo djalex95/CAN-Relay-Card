@@ -1,0 +1,1073 @@
+** Drc report for can_relay_card.kicad_pcb **
+** Created on 2026-11-26T21:47:15 **
+** Report includes: Errors, Warnings **
+
+** Found 73 DRC violations **
+[starved_thermal]: Verbindung der Wärmefalle zur Zone unvollständig (Lage F.Cu; Zone min. Steganzahl 2; tatsächlich 1)
+    Local override; error
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+    @(147.5500 mm, 114.6750 mm): Pad 2 [GND] of U4 on F.Cu
+[starved_thermal]: Verbindung der Wärmefalle zur Zone unvollständig (Lage F.Cu; Zone min. Steganzahl 2; tatsächlich 1)
+    Local override; error
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+    @(142.3746 mm, 117.6000 mm): Pad 2 [GND] of C8 on F.Cu
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(96.3000 mm, 100.3000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(96.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(126.2000 mm, 100.4000 mm): Reference field of R5
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(166.0000 mm, 130.2000 mm): Reference field of K3
+    @(163.6400 mm, 130.3000 mm): Segment of D11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(163.4000 mm, 118.8000 mm): Reference field of JP1
+    @(164.6000 mm, 118.6000 mm): Reference field of R7
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(184.6400 mm, 130.3000 mm): Segment of D12 on F.Silkscreen
+    @(187.0000 mm, 130.2000 mm): Reference field of K4
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(187.0000 mm, 131.3000 mm): Reference field of D12
+    @(186.0000 mm, 131.0900 mm): Segment of K4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(187.0000 mm, 131.3000 mm): Reference field of D12
+    @(195.3500 mm, 131.3500 mm): Segment of K4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(174.3500 mm, 131.3500 mm): Segment of K3 on F.Silkscreen
+    @(166.0000 mm, 131.3000 mm): Reference field of D11
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(193.7000 mm, 125.9337 mm): Segment of Q4 on F.Silkscreen
+    @(194.8000 mm, 127.6000 mm): Reference field of R16
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(165.0000 mm, 131.0900 mm): Segment of K3 on F.Silkscreen
+    @(166.0000 mm, 131.3000 mm): Reference field of D11
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(172.7000 mm, 125.9337 mm): Segment of Q3 on F.Silkscreen
+    @(173.8000 mm, 127.6000 mm): Reference field of R15
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(145.0000 mm, 131.3000 mm): Reference field of D10
+    @(144.0000 mm, 131.0900 mm): Segment of K2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(145.0000 mm, 131.3000 mm): Reference field of D10
+    @(153.3500 mm, 131.3500 mm): Segment of K2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(145.0000 mm, 130.2000 mm): Reference field of K2
+    @(142.6400 mm, 130.3000 mm): Segment of D10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(118.6901 mm, 103.1699 mm): Segment of D4 on F.Silkscreen
+    @(120.0000 mm, 102.6000 mm): Reference field of D13
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(132.3500 mm, 131.3500 mm): Segment of K1 on F.Silkscreen
+    @(124.0000 mm, 131.3000 mm): Reference field of D9
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(105.4750 mm, 111.8009 mm): Segment of C4 on F.Silkscreen
+    @(104.6000 mm, 111.6000 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(108.0000 mm, 123.2000 mm): Reference field of D2
+    @(108.0000 mm, 123.4000 mm): Reference field of C1
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(110.0000 mm, 123.8500 mm): Segment of D2 on F.Silkscreen
+    @(108.0000 mm, 123.4000 mm): Reference field of C1
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(123.0000 mm, 131.0900 mm): Segment of K1 on F.Silkscreen
+    @(124.0000 mm, 131.3000 mm): Reference field of D9
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(130.7000 mm, 125.9337 mm): Segment of Q1 on F.Silkscreen
+    @(131.8000 mm, 127.6000 mm): Reference field of R13
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(124.0000 mm, 130.2000 mm): Reference field of K1
+    @(121.6400 mm, 130.3000 mm): Segment of D9 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.8000 mm, 127.6000 mm): Reference field of R14
+    @(152.0598 mm, 127.5000 mm): Pad 3 [K2_COIL] of Q2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.8000 mm, 124.0000 mm): Reference field of R10
+    @(150.9250 mm, 123.0500 mm): Pad 2 [CANL_T] of L2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.8000 mm, 124.0000 mm): Reference field of R10
+    @(154.2750 mm, 123.0500 mm): Pad 3 [CANL] of L2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(173.8000 mm, 127.6000 mm): Reference field of R15
+    @(173.0598 mm, 127.5000 mm): Pad 3 [K3_COIL] of Q3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(194.8000 mm, 127.6000 mm): Reference field of R16
+    @(194.0598 mm, 127.5000 mm): Pad 3 [K4_COIL] of Q4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.5000 mm, 118.5000 mm): Reference field of U4
+    @(154.2750 mm, 119.7500 mm): Pad 4 [CANH] of L2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(120.0000 mm, 102.6000 mm): Reference field of D13
+    @(119.2500 mm, 102.4000 mm): Pad C [GND] of D4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(120.0000 mm, 102.6000 mm): Reference field of D13
+    @(120.7500 mm, 102.4000 mm): Pad A [HB_A] of D4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(131.8000 mm, 127.6000 mm): Reference field of R13
+    @(131.0598 mm, 127.5000 mm): Pad 3 [K1_COIL] of Q1 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 268 Footprint errors **
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Kondensator")
+    Local override; warning
+    @(108.0000 mm, 121.4000 mm): Footprint C1
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Kondensator")
+    Local override; warning
+    @(113.0000 mm, 117.6000 mm): Footprint C2
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Kondensator")
+    Local override; warning
+    @(104.6000 mm, 109.6000 mm): Footprint C3
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Kondensator")
+    Local override; warning
+    @(104.6000 mm, 112.6000 mm): Footprint C4
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Kondensator")
+    Local override; warning
+    @(113.4000 mm, 111.6000 mm): Footprint C5
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "VDD-Entkopplung")
+    Local override; warning
+    @(133.6000 mm, 103.0000 mm): Footprint C6
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "VDD-Entkopplung")
+    Local override; warning
+    @(144.4000 mm, 106.2000 mm): Footprint C7
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "VDD-Entkopplung")
+    Local override; warning
+    @(141.6000 mm, 117.6000 mm): Footprint C8
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "VDD-Entkopplung")
+    Local override; warning
+    @(144.4000 mm, 110.4000 mm): Footprint C9
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "VREF+-Entkopplung")
+    Local override; warning
+    @(129.8000 mm, 113.0000 mm): Footprint C10
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "VREF+-Entkopplung")
+    Local override; warning
+    @(133.2000 mm, 117.6000 mm): Footprint C11
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "VCAP, ESR < 20mOhm, >= 10V")
+    Local override; warning
+    @(137.4000 mm, 117.6000 mm): Footprint C12
+[net_conflict]: Das Pad-Netz (VCAP) stimmt nicht mit dem im Schaltplan (/VCAP) angegebenen Netz überein.
+    Local override; warning
+    @(136.6254 mm, 117.6000 mm): Pad 1 [VCAP] of C12 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Kondensator")
+    Local override; warning
+    @(129.8000 mm, 108.6000 mm): Footprint C13
+[net_conflict]: Das Pad-Netz (NRST) stimmt nicht mit dem im Schaltplan (/NRST) angegebenen Netz überein.
+    Local override; warning
+    @(129.8000 mm, 109.3746 mm): Pad 1 [NRST] of C13 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(122.4000 mm, 117.6000 mm): Footprint C14
+[net_conflict]: Das Pad-Netz (OSC_IN) stimmt nicht mit dem im Schaltplan (/OSC_IN) angegebenen Netz überein.
+    Local override; warning
+    @(121.6254 mm, 117.6000 mm): Pad 1 [OSC_IN] of C14 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(126.8000 mm, 117.6000 mm): Footprint C15
+[net_conflict]: Das Pad-Netz (OSC_OUT) stimmt nicht mit dem im Schaltplan (/OSC_OUT) angegebenen Netz überein.
+    Local override; warning
+    @(126.0254 mm, 117.6000 mm): Pad 1 [OSC_OUT] of C15 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Kondensator")
+    Local override; warning
+    @(121.4000 mm, 121.6000 mm): Footprint C16
+[net_conflict]: Das Pad-Netz (VIN_SENSE) stimmt nicht mit dem im Schaltplan (/VIN_SENSE) angegebenen Netz überein.
+    Local override; warning
+    @(121.4000 mm, 122.3746 mm): Pad 1 [VIN_SENSE] of C16 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "TLT9251 VCC")
+    Local override; warning
+    @(146.0000 mm, 119.4000 mm): Footprint C17
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "TLT9251 VIO")
+    Local override; warning
+    @(146.0000 mm, 121.8000 mm): Footprint C18
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Kondensator")
+    Local override; warning
+    @(192.6000 mm, 120.4000 mm): Footprint C19
+[net_conflict]: Das Pad-Netz (CAN_SHIELD) stimmt nicht mit dem im Schaltplan (/CAN_SHIELD) angegebenen Netz überein.
+    Local override; warning
+    @(192.6000 mm, 121.1746 mm): Pad 1 [CAN_SHIELD] of C19 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(108.0000 mm, 130.4000 mm): Footprint D1
+[net_conflict]: Das Pad-Netz (VIN_F) stimmt nicht mit dem im Schaltplan (/VIN_F) angegebenen Netz überein.
+    Local override; warning
+    @(105.8000 mm, 130.4000 mm): Pad 1 [VIN_F] of D1 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(108.0000 mm, 125.2000 mm): Footprint D2
+[net_conflict]: Das Pad-Netz (VIN_F) stimmt nicht mit dem im Schaltplan (/VIN_F) angegebenen Netz überein.
+    Local override; warning
+    @(109.7923 mm, 125.2000 mm): Pad A [VIN_F] of D2 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(159.0000 mm, 120.6000 mm): Footprint D3
+[net_conflict]: Das Pad-Netz (CANH) stimmt nicht mit dem im Schaltplan (/CANH) angegebenen Netz überein.
+    Local override; warning
+    @(157.9402 mm, 119.6500 mm): Pad 1 [CANH] of D3 on F.Cu
+[net_conflict]: Das Pad-Netz (CANL) stimmt nicht mit dem im Schaltplan (/CANL) angegebenen Netz überein.
+    Local override; warning
+    @(157.9402 mm, 121.5500 mm): Pad 2 [CANL] of D3 on F.Cu
+[footprint_symbol_mismatch]: Wert (D4) stimmt nicht mit Symbolwert (gruen) überein.
+    Local override; warning
+    @(120.0000 mm, 102.4000 mm): Footprint D4
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(120.0000 mm, 102.4000 mm): Footprint D4
+[net_conflict]: Das Pad-Netz (HB_A) stimmt nicht mit dem im Schaltplan (/HB_A) angegebenen Netz überein.
+    Local override; warning
+    @(120.7500 mm, 102.4000 mm): Pad A [HB_A] of D4 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(118.5000 mm, 126.3000 mm): Footprint D5
+[net_conflict]: Das Pad-Netz (LED1_K) stimmt nicht mit dem im Schaltplan (/LED1_K) angegebenen Netz überein.
+    Local override; warning
+    @(117.7500 mm, 126.3000 mm): Pad C [LED1_K] of D5 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(139.5000 mm, 126.3000 mm): Footprint D6
+[net_conflict]: Das Pad-Netz (LED2_K) stimmt nicht mit dem im Schaltplan (/LED2_K) angegebenen Netz überein.
+    Local override; warning
+    @(138.7500 mm, 126.3000 mm): Pad C [LED2_K] of D6 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(160.5000 mm, 126.3000 mm): Footprint D7
+[net_conflict]: Das Pad-Netz (LED3_K) stimmt nicht mit dem im Schaltplan (/LED3_K) angegebenen Netz überein.
+    Local override; warning
+    @(159.7500 mm, 126.3000 mm): Pad C [LED3_K] of D7 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(181.5000 mm, 126.3000 mm): Footprint D8
+[net_conflict]: Das Pad-Netz (LED4_K) stimmt nicht mit dem im Schaltplan (/LED4_K) angegebenen Netz überein.
+    Local override; warning
+    @(180.7500 mm, 126.3000 mm): Pad C [LED4_K] of D8 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(124.0000 mm, 129.3000 mm): Footprint D9
+[net_conflict]: Das Pad-Netz (K1_COIL) stimmt nicht mit dem im Schaltplan (/K1_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(125.6500 mm, 129.3000 mm): Pad A [K1_COIL] of D9 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(145.0000 mm, 129.3000 mm): Footprint D10
+[net_conflict]: Das Pad-Netz (K2_COIL) stimmt nicht mit dem im Schaltplan (/K2_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(146.6500 mm, 129.3000 mm): Pad A [K2_COIL] of D10 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(166.0000 mm, 129.3000 mm): Footprint D11
+[net_conflict]: Das Pad-Netz (K3_COIL) stimmt nicht mit dem im Schaltplan (/K3_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(167.6500 mm, 129.3000 mm): Pad A [K3_COIL] of D11 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(187.0000 mm, 129.3000 mm): Footprint D12
+[net_conflict]: Das Pad-Netz (K4_COIL) stimmt nicht mit dem im Schaltplan (/K4_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(188.6500 mm, 129.3000 mm): Pad A [K4_COIL] of D12 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(120.0000 mm, 104.6000 mm): Footprint D13
+[net_conflict]: Das Pad-Netz (ERR_A) stimmt nicht mit dem im Schaltplan (/ERR_A) angegebenen Netz überein.
+    Local override; warning
+    @(120.7500 mm, 104.6000 mm): Pad A [ERR_A] of D13 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(107.0000 mm, 143.6000 mm): Footprint F1
+[net_conflict]: Das Pad-Netz (VIN_RAW) stimmt nicht mit dem im Schaltplan (/VIN_RAW) angegebenen Netz überein.
+    Local override; warning
+    @(108.7272 mm, 139.7900 mm): PTH pad 1 [VIN_RAW] of F1
+[net_conflict]: Das Pad-Netz (VIN_F) stimmt nicht mit dem im Schaltplan (/VIN_F) angegebenen Netz überein.
+    Local override; warning
+    @(105.2728 mm, 147.4100 mm): PTH pad 2 [VIN_F] of F1
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(104.4000 mm, 159.0000 mm): Footprint J1
+[net_conflict]: Das Pad-Netz (VIN_RAW) stimmt nicht mit dem im Schaltplan (/VIN_RAW) angegebenen Netz überein.
+    Local override; warning
+    @(104.4000 mm, 159.0000 mm): PTH pad 1 [VIN_RAW] of J1
+[net_conflict]: Das Pad-Netz (VIN_RAW) stimmt nicht mit dem im Schaltplan (/VIN_RAW) angegebenen Netz überein.
+    Local override; warning
+    @(104.4000 mm, 167.2000 mm): PTH pad 2 [VIN_RAW] of J1
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(119.0000 mm, 159.0000 mm): Footprint J2
+[net_conflict]: Das Pad-Netz (K1_NO) stimmt nicht mit dem im Schaltplan (/K1_NO) angegebenen Netz überein.
+    Local override; warning
+    @(119.0000 mm, 159.0000 mm): PTH pad 1 [K1_NO] of J2
+[net_conflict]: Das Pad-Netz (K1_NO) stimmt nicht mit dem im Schaltplan (/K1_NO) angegebenen Netz überein.
+    Local override; warning
+    @(119.0000 mm, 167.2000 mm): PTH pad 2 [K1_NO] of J2
+[net_conflict]: Das Pad-Netz (K1_COM) stimmt nicht mit dem im Schaltplan (/K1_COM) angegebenen Netz überein.
+    Local override; warning
+    @(124.0000 mm, 159.0000 mm): PTH pad 3 [K1_COM] of J2
+[net_conflict]: Das Pad-Netz (K1_COM) stimmt nicht mit dem im Schaltplan (/K1_COM) angegebenen Netz überein.
+    Local override; warning
+    @(124.0000 mm, 167.2000 mm): PTH pad 4 [K1_COM] of J2
+[net_conflict]: Das Pad-Netz (K1_NC) stimmt nicht mit dem im Schaltplan (/K1_NC) angegebenen Netz überein.
+    Local override; warning
+    @(129.0000 mm, 159.0000 mm): PTH pad 5 [K1_NC] of J2
+[net_conflict]: Das Pad-Netz (K1_NC) stimmt nicht mit dem im Schaltplan (/K1_NC) angegebenen Netz überein.
+    Local override; warning
+    @(129.0000 mm, 167.2000 mm): PTH pad 6 [K1_NC] of J2
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(140.0000 mm, 159.0000 mm): Footprint J3
+[net_conflict]: Das Pad-Netz (K2_NO) stimmt nicht mit dem im Schaltplan (/K2_NO) angegebenen Netz überein.
+    Local override; warning
+    @(140.0000 mm, 159.0000 mm): PTH pad 1 [K2_NO] of J3
+[net_conflict]: Das Pad-Netz (K2_NO) stimmt nicht mit dem im Schaltplan (/K2_NO) angegebenen Netz überein.
+    Local override; warning
+    @(140.0000 mm, 167.2000 mm): PTH pad 2 [K2_NO] of J3
+[net_conflict]: Das Pad-Netz (K2_COM) stimmt nicht mit dem im Schaltplan (/K2_COM) angegebenen Netz überein.
+    Local override; warning
+    @(145.0000 mm, 159.0000 mm): PTH pad 3 [K2_COM] of J3
+[net_conflict]: Das Pad-Netz (K2_COM) stimmt nicht mit dem im Schaltplan (/K2_COM) angegebenen Netz überein.
+    Local override; warning
+    @(145.0000 mm, 167.2000 mm): PTH pad 4 [K2_COM] of J3
+[net_conflict]: Das Pad-Netz (K2_NC) stimmt nicht mit dem im Schaltplan (/K2_NC) angegebenen Netz überein.
+    Local override; warning
+    @(150.0000 mm, 159.0000 mm): PTH pad 5 [K2_NC] of J3
+[net_conflict]: Das Pad-Netz (K2_NC) stimmt nicht mit dem im Schaltplan (/K2_NC) angegebenen Netz überein.
+    Local override; warning
+    @(150.0000 mm, 167.2000 mm): PTH pad 6 [K2_NC] of J3
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(161.0000 mm, 159.0000 mm): Footprint J4
+[net_conflict]: Das Pad-Netz (K3_NO) stimmt nicht mit dem im Schaltplan (/K3_NO) angegebenen Netz überein.
+    Local override; warning
+    @(161.0000 mm, 159.0000 mm): PTH pad 1 [K3_NO] of J4
+[net_conflict]: Das Pad-Netz (K3_NO) stimmt nicht mit dem im Schaltplan (/K3_NO) angegebenen Netz überein.
+    Local override; warning
+    @(161.0000 mm, 167.2000 mm): PTH pad 2 [K3_NO] of J4
+[net_conflict]: Das Pad-Netz (K3_COM) stimmt nicht mit dem im Schaltplan (/K3_COM) angegebenen Netz überein.
+    Local override; warning
+    @(166.0000 mm, 159.0000 mm): PTH pad 3 [K3_COM] of J4
+[net_conflict]: Das Pad-Netz (K3_COM) stimmt nicht mit dem im Schaltplan (/K3_COM) angegebenen Netz überein.
+    Local override; warning
+    @(166.0000 mm, 167.2000 mm): PTH pad 4 [K3_COM] of J4
+[net_conflict]: Das Pad-Netz (K3_NC) stimmt nicht mit dem im Schaltplan (/K3_NC) angegebenen Netz überein.
+    Local override; warning
+    @(171.0000 mm, 159.0000 mm): PTH pad 5 [K3_NC] of J4
+[net_conflict]: Das Pad-Netz (K3_NC) stimmt nicht mit dem im Schaltplan (/K3_NC) angegebenen Netz überein.
+    Local override; warning
+    @(171.0000 mm, 167.2000 mm): PTH pad 6 [K3_NC] of J4
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(182.0000 mm, 159.0000 mm): Footprint J5
+[net_conflict]: Das Pad-Netz (K4_NO) stimmt nicht mit dem im Schaltplan (/K4_NO) angegebenen Netz überein.
+    Local override; warning
+    @(182.0000 mm, 159.0000 mm): PTH pad 1 [K4_NO] of J5
+[net_conflict]: Das Pad-Netz (K4_NO) stimmt nicht mit dem im Schaltplan (/K4_NO) angegebenen Netz überein.
+    Local override; warning
+    @(182.0000 mm, 167.2000 mm): PTH pad 2 [K4_NO] of J5
+[net_conflict]: Das Pad-Netz (K4_COM) stimmt nicht mit dem im Schaltplan (/K4_COM) angegebenen Netz überein.
+    Local override; warning
+    @(187.0000 mm, 159.0000 mm): PTH pad 3 [K4_COM] of J5
+[net_conflict]: Das Pad-Netz (K4_COM) stimmt nicht mit dem im Schaltplan (/K4_COM) angegebenen Netz überein.
+    Local override; warning
+    @(187.0000 mm, 167.2000 mm): PTH pad 4 [K4_COM] of J5
+[net_conflict]: Das Pad-Netz (K4_NC) stimmt nicht mit dem im Schaltplan (/K4_NC) angegebenen Netz überein.
+    Local override; warning
+    @(192.0000 mm, 159.0000 mm): PTH pad 5 [K4_NC] of J5
+[net_conflict]: Das Pad-Netz (K4_NC) stimmt nicht mit dem im Schaltplan (/K4_NC) angegebenen Netz überein.
+    Local override; warning
+    @(192.0000 mm, 167.2000 mm): PTH pad 6 [K4_NC] of J5
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Tag-Connect 6-Pin SWD (wie LED_Dimmer)")
+    Local override; warning
+    @(150.6000 mm, 105.0000 mm): Footprint J6
+[net_conflict]: Das Pad-Netz (SWDIO) stimmt nicht mit dem im Schaltplan (/SWDIO) angegebenen Netz überein.
+    Local override; warning
+    @(149.3300 mm, 104.3650 mm): Pad 2 [SWDIO] of J6 on F.Cu
+[net_conflict]: Das Pad-Netz (NRST) stimmt nicht mit dem im Schaltplan (/NRST) angegebenen Netz überein.
+    Local override; warning
+    @(150.6000 mm, 105.6350 mm): Pad 3 [NRST] of J6 on F.Cu
+[net_conflict]: Das Pad-Netz (SWCLK) stimmt nicht mit dem im Schaltplan (/SWCLK) angegebenen Netz überein.
+    Local override; warning
+    @(150.6000 mm, 104.3650 mm): Pad 4 [SWCLK] of J6 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(J6-SWO-Pad6))
+    Local override; warning
+    @(151.8700 mm, 104.3650 mm): Pad 6 [<no net>] of J6 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(163.0000 mm, 108.5000 mm): Footprint J7
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(J7-Pad1))
+    Local override; warning
+    @(163.0000 mm, 108.5000 mm): PTH pad 1 [<no net>] of J7
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(J7-Pad2))
+    Local override; warning
+    @(164.0160 mm, 110.2800 mm): PTH pad 2 [<no net>] of J7
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(J7-Pad4))
+    Local override; warning
+    @(166.0480 mm, 110.2800 mm): PTH pad 4 [<no net>] of J7
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(J7-Pad5))
+    Local override; warning
+    @(167.0640 mm, 108.5000 mm): PTH pad 5 [<no net>] of J7
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(J7-Pad6))
+    Local override; warning
+    @(168.0800 mm, 110.2800 mm): PTH pad 6 [<no net>] of J7
+[net_conflict]: Das Pad-Netz (CANH) stimmt nicht mit dem im Schaltplan (/CANH) angegebenen Netz überein.
+    Local override; warning
+    @(169.0960 mm, 108.5000 mm): PTH pad 7 [CANH] of J7
+[net_conflict]: Das Pad-Netz (CANL) stimmt nicht mit dem im Schaltplan (/CANL) angegebenen Netz überein.
+    Local override; warning
+    @(170.1120 mm, 110.2800 mm): PTH pad 8 [CANL] of J7
+[net_conflict]: Das Pad-Netz (CAN_SHIELD) stimmt nicht mit dem im Schaltplan (/CAN_SHIELD) angegebenen Netz überein.
+    Local override; warning
+    @(158.4300 mm, 109.3900 mm): PTH pad SH [CAN_SHIELD] of J7
+[net_conflict]: Das Pad-Netz (CAN_SHIELD) stimmt nicht mit dem im Schaltplan (/CAN_SHIELD) angegebenen Netz überein.
+    Local override; warning
+    @(174.6900 mm, 109.3900 mm): PTH pad SH [CAN_SHIELD] of J7
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(183.5000 mm, 108.5000 mm): Footprint J8
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(J8-Pad1))
+    Local override; warning
+    @(183.5000 mm, 108.5000 mm): PTH pad 1 [<no net>] of J8
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(J8-Pad2))
+    Local override; warning
+    @(184.5160 mm, 110.2800 mm): PTH pad 2 [<no net>] of J8
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(J8-Pad4))
+    Local override; warning
+    @(186.5480 mm, 110.2800 mm): PTH pad 4 [<no net>] of J8
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(J8-Pad5))
+    Local override; warning
+    @(187.5640 mm, 108.5000 mm): PTH pad 5 [<no net>] of J8
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(J8-Pad6))
+    Local override; warning
+    @(188.5800 mm, 110.2800 mm): PTH pad 6 [<no net>] of J8
+[net_conflict]: Das Pad-Netz (CANH) stimmt nicht mit dem im Schaltplan (/CANH) angegebenen Netz überein.
+    Local override; warning
+    @(189.5960 mm, 108.5000 mm): PTH pad 7 [CANH] of J8
+[net_conflict]: Das Pad-Netz (CANL) stimmt nicht mit dem im Schaltplan (/CANL) angegebenen Netz überein.
+    Local override; warning
+    @(190.6120 mm, 110.2800 mm): PTH pad 8 [CANL] of J8
+[net_conflict]: Das Pad-Netz (CAN_SHIELD) stimmt nicht mit dem im Schaltplan (/CAN_SHIELD) angegebenen Netz überein.
+    Local override; warning
+    @(178.9300 mm, 109.3900 mm): PTH pad SH [CAN_SHIELD] of J8
+[net_conflict]: Das Pad-Netz (CAN_SHIELD) stimmt nicht mit dem im Schaltplan (/CAN_SHIELD) angegebenen Netz überein.
+    Local override; warning
+    @(195.1900 mm, 109.3900 mm): PTH pad SH [CAN_SHIELD] of J8
+[footprint_symbol_mismatch]: Footprintattribute stimmen nicht mit denen des Symbols überein: "Von Stückliste ausschließen" Einstellungen weichen ab.
+    Local override; warning
+    @(163.4000 mm, 120.6000 mm): Footprint JP1
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Busabschluss 120 Ohm: nur am Bus-Ende schliessen")
+    Local override; warning
+    @(163.4000 mm, 120.6000 mm): Footprint JP1
+[net_conflict]: Das Pad-Netz (CANH) stimmt nicht mit dem im Schaltplan (/CANH) angegebenen Netz überein.
+    Local override; warning
+    @(162.7500 mm, 120.6000 mm): Pad 1 [CANH] of JP1 on F.Cu
+[net_conflict]: Das Pad-Netz (CAN_TERM) stimmt nicht mit dem im Schaltplan (/CAN_TERM) angegebenen Netz überein.
+    Local override; warning
+    @(164.0500 mm, 120.6000 mm): Pad 2 [CAN_TERM] of JP1 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(124.0000 mm, 134.0000 mm): Footprint K1
+[net_conflict]: Das Pad-Netz (K1_COM) stimmt nicht mit dem im Schaltplan (/K1_COM) angegebenen Netz überein.
+    Local override; warning
+    @(124.0000 mm, 134.0000 mm): PTH pad 1 [K1_COM] of K1
+[net_conflict]: Das Pad-Netz (K1_NO) stimmt nicht mit dem im Schaltplan (/K1_NO) angegebenen Netz überein.
+    Local override; warning
+    @(118.0000 mm, 148.2000 mm): PTH pad 3 [K1_NO] of K1
+[net_conflict]: Das Pad-Netz (K1_NC) stimmt nicht mit dem im Schaltplan (/K1_NC) angegebenen Netz überein.
+    Local override; warning
+    @(130.0000 mm, 148.2000 mm): PTH pad 4 [K1_NC] of K1
+[net_conflict]: Das Pad-Netz (K1_COIL) stimmt nicht mit dem im Schaltplan (/K1_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(130.0000 mm, 136.0000 mm): PTH pad 5 [K1_COIL] of K1
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(145.0000 mm, 134.0000 mm): Footprint K2
+[net_conflict]: Das Pad-Netz (K2_COM) stimmt nicht mit dem im Schaltplan (/K2_COM) angegebenen Netz überein.
+    Local override; warning
+    @(145.0000 mm, 134.0000 mm): PTH pad 1 [K2_COM] of K2
+[net_conflict]: Das Pad-Netz (K2_NO) stimmt nicht mit dem im Schaltplan (/K2_NO) angegebenen Netz überein.
+    Local override; warning
+    @(139.0000 mm, 148.2000 mm): PTH pad 3 [K2_NO] of K2
+[net_conflict]: Das Pad-Netz (K2_NC) stimmt nicht mit dem im Schaltplan (/K2_NC) angegebenen Netz überein.
+    Local override; warning
+    @(151.0000 mm, 148.2000 mm): PTH pad 4 [K2_NC] of K2
+[net_conflict]: Das Pad-Netz (K2_COIL) stimmt nicht mit dem im Schaltplan (/K2_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(151.0000 mm, 136.0000 mm): PTH pad 5 [K2_COIL] of K2
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(166.0000 mm, 134.0000 mm): Footprint K3
+[net_conflict]: Das Pad-Netz (K3_COM) stimmt nicht mit dem im Schaltplan (/K3_COM) angegebenen Netz überein.
+    Local override; warning
+    @(166.0000 mm, 134.0000 mm): PTH pad 1 [K3_COM] of K3
+[net_conflict]: Das Pad-Netz (K3_NO) stimmt nicht mit dem im Schaltplan (/K3_NO) angegebenen Netz überein.
+    Local override; warning
+    @(160.0000 mm, 148.2000 mm): PTH pad 3 [K3_NO] of K3
+[net_conflict]: Das Pad-Netz (K3_NC) stimmt nicht mit dem im Schaltplan (/K3_NC) angegebenen Netz überein.
+    Local override; warning
+    @(172.0000 mm, 148.2000 mm): PTH pad 4 [K3_NC] of K3
+[net_conflict]: Das Pad-Netz (K3_COIL) stimmt nicht mit dem im Schaltplan (/K3_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(172.0000 mm, 136.0000 mm): PTH pad 5 [K3_COIL] of K3
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(187.0000 mm, 134.0000 mm): Footprint K4
+[net_conflict]: Das Pad-Netz (K4_COM) stimmt nicht mit dem im Schaltplan (/K4_COM) angegebenen Netz überein.
+    Local override; warning
+    @(187.0000 mm, 134.0000 mm): PTH pad 1 [K4_COM] of K4
+[net_conflict]: Das Pad-Netz (K4_NO) stimmt nicht mit dem im Schaltplan (/K4_NO) angegebenen Netz überein.
+    Local override; warning
+    @(181.0000 mm, 148.2000 mm): PTH pad 3 [K4_NO] of K4
+[net_conflict]: Das Pad-Netz (K4_NC) stimmt nicht mit dem im Schaltplan (/K4_NC) angegebenen Netz überein.
+    Local override; warning
+    @(193.0000 mm, 148.2000 mm): PTH pad 4 [K4_NC] of K4
+[net_conflict]: Das Pad-Netz (K4_COIL) stimmt nicht mit dem im Schaltplan (/K4_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(193.0000 mm, 136.0000 mm): PTH pad 5 [K4_COIL] of K4
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(110.5000 mm, 104.6000 mm): Footprint L1
+[net_conflict]: Das Pad-Netz (SW) stimmt nicht mit dem im Schaltplan (/SW) angegebenen Netz überein.
+    Local override; warning
+    @(107.4750 mm, 104.6000 mm): Pad 1 [SW] of L1 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(152.6000 mm, 121.4000 mm): Footprint L2
+[net_conflict]: Das Pad-Netz (CANH_T) stimmt nicht mit dem im Schaltplan (/CANH_T) angegebenen Netz überein.
+    Local override; warning
+    @(150.9250 mm, 119.7500 mm): Pad 1 [CANH_T] of L2 on F.Cu
+[net_conflict]: Das Pad-Netz (CANL_T) stimmt nicht mit dem im Schaltplan (/CANL_T) angegebenen Netz überein.
+    Local override; warning
+    @(150.9250 mm, 123.0500 mm): Pad 2 [CANL_T] of L2 on F.Cu
+[net_conflict]: Das Pad-Netz (CANL) stimmt nicht mit dem im Schaltplan (/CANL) angegebenen Netz überein.
+    Local override; warning
+    @(154.2750 mm, 123.0500 mm): Pad 3 [CANL] of L2 on F.Cu
+[net_conflict]: Das Pad-Netz (CANH) stimmt nicht mit dem im Schaltplan (/CANH) angegebenen Netz überein.
+    Local override; warning
+    @(154.2750 mm, 119.7500 mm): Pad 4 [CANH] of L2 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(130.0000 mm, 127.5000 mm): Footprint Q1
+[net_conflict]: Das Pad-Netz (G1) stimmt nicht mit dem im Schaltplan (/G1) angegebenen Netz überein.
+    Local override; warning
+    @(128.9402 mm, 126.5500 mm): Pad 1 [G1] of Q1 on F.Cu
+[net_conflict]: Das Pad-Netz (K1_COIL) stimmt nicht mit dem im Schaltplan (/K1_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(131.0598 mm, 127.5000 mm): Pad 3 [K1_COIL] of Q1 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(151.0000 mm, 127.5000 mm): Footprint Q2
+[net_conflict]: Das Pad-Netz (G2) stimmt nicht mit dem im Schaltplan (/G2) angegebenen Netz überein.
+    Local override; warning
+    @(149.9402 mm, 126.5500 mm): Pad 1 [G2] of Q2 on F.Cu
+[net_conflict]: Das Pad-Netz (K2_COIL) stimmt nicht mit dem im Schaltplan (/K2_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(152.0598 mm, 127.5000 mm): Pad 3 [K2_COIL] of Q2 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(172.0000 mm, 127.5000 mm): Footprint Q3
+[net_conflict]: Das Pad-Netz (G3) stimmt nicht mit dem im Schaltplan (/G3) angegebenen Netz überein.
+    Local override; warning
+    @(170.9402 mm, 126.5500 mm): Pad 1 [G3] of Q3 on F.Cu
+[net_conflict]: Das Pad-Netz (K3_COIL) stimmt nicht mit dem im Schaltplan (/K3_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(173.0598 mm, 127.5000 mm): Pad 3 [K3_COIL] of Q3 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(193.0000 mm, 127.5000 mm): Footprint Q4
+[net_conflict]: Das Pad-Netz (G4) stimmt nicht mit dem im Schaltplan (/G4) angegebenen Netz überein.
+    Local override; warning
+    @(191.9402 mm, 126.5500 mm): Pad 1 [G4] of Q4 on F.Cu
+[net_conflict]: Das Pad-Netz (K4_COIL) stimmt nicht mit dem im Schaltplan (/K4_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(194.0598 mm, 127.5000 mm): Pad 3 [K4_COIL] of Q4 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "LM5166 Strombegrenzung (wie LED_Dimmer)")
+    Local override; warning
+    @(105.0000 mm, 117.0000 mm): Footprint R1
+[net_conflict]: Das Pad-Netz (ILIM) stimmt nicht mit dem im Schaltplan (/ILIM) angegebenen Netz überein.
+    Local override; warning
+    @(105.0000 mm, 117.8152 mm): Pad 1 [ILIM] of R1 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "BOOT0 Pull-Down")
+    Local override; warning
+    @(138.0000 mm, 103.0000 mm): Footprint R2
+[net_conflict]: Das Pad-Netz (BOOT0) stimmt nicht mit dem im Schaltplan (/BOOT0) angegebenen Netz überein.
+    Local override; warning
+    @(137.1848 mm, 103.0000 mm): Pad 1 [BOOT0] of R2 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(117.6000 mm, 120.6000 mm): Footprint R3
+[net_conflict]: Das Pad-Netz (VIN_SENSE) stimmt nicht mit dem im Schaltplan (/VIN_SENSE) angegebenen Netz überein.
+    Local override; warning
+    @(118.4152 mm, 120.6000 mm): Pad 2 [VIN_SENSE] of R3 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(117.6000 mm, 122.6000 mm): Footprint R4
+[net_conflict]: Das Pad-Netz (VIN_SENSE) stimmt nicht mit dem im Schaltplan (/VIN_SENSE) angegebenen Netz überein.
+    Local override; warning
+    @(116.7848 mm, 122.6000 mm): Pad 1 [VIN_SENSE] of R4 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(124.2000 mm, 102.4000 mm): Footprint R5
+[net_conflict]: Das Pad-Netz (LED_HB) stimmt nicht mit dem im Schaltplan (/LED_HB) angegebenen Netz überein.
+    Local override; warning
+    @(123.3848 mm, 102.4000 mm): Pad 1 [LED_HB] of R5 on F.Cu
+[net_conflict]: Das Pad-Netz (HB_A) stimmt nicht mit dem im Schaltplan (/HB_A) angegebenen Netz überein.
+    Local override; warning
+    @(125.0152 mm, 102.4000 mm): Pad 2 [HB_A] of R5 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "STB Pull-Up: Transceiver Standby bis MCU initialisiert")
+    Local override; warning
+    @(149.0000 mm, 111.4000 mm): Footprint R6
+[net_conflict]: Das Pad-Netz (CAN_STB) stimmt nicht mit dem im Schaltplan (/CAN_STB) angegebenen Netz überein.
+    Local override; warning
+    @(149.8152 mm, 111.4000 mm): Pad 2 [CAN_STB] of R6 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(166.6000 mm, 120.6000 mm): Footprint R7
+[net_conflict]: Das Pad-Netz (CAN_TERM) stimmt nicht mit dem im Schaltplan (/CAN_TERM) angegebenen Netz überein.
+    Local override; warning
+    @(166.6000 mm, 121.4152 mm): Pad 1 [CAN_TERM] of R7 on F.Cu
+[net_conflict]: Das Pad-Netz (CANL) stimmt nicht mit dem im Schaltplan (/CANL) angegebenen Netz überein.
+    Local override; warning
+    @(166.6000 mm, 119.7848 mm): Pad 2 [CANL] of R7 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Schirm hochohmig auf GND")
+    Local override; warning
+    @(190.0000 mm, 120.4000 mm): Footprint R8
+[net_conflict]: Das Pad-Netz (CAN_SHIELD) stimmt nicht mit dem im Schaltplan (/CAN_SHIELD) angegebenen Netz überein.
+    Local override; warning
+    @(190.0000 mm, 121.2152 mm): Pad 1 [CAN_SHIELD] of R8 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(133.8000 mm, 126.0000 mm): Footprint R9
+[net_conflict]: Das Pad-Netz (REL1) stimmt nicht mit dem im Schaltplan (/REL1) angegebenen Netz überein.
+    Local override; warning
+    @(133.8000 mm, 126.8152 mm): Pad 1 [REL1] of R9 on F.Cu
+[net_conflict]: Das Pad-Netz (G1) stimmt nicht mit dem im Schaltplan (/G1) angegebenen Netz überein.
+    Local override; warning
+    @(133.8000 mm, 125.1848 mm): Pad 2 [G1] of R9 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(154.8000 mm, 126.0000 mm): Footprint R10
+[net_conflict]: Das Pad-Netz (REL2) stimmt nicht mit dem im Schaltplan (/REL2) angegebenen Netz überein.
+    Local override; warning
+    @(154.8000 mm, 126.8152 mm): Pad 1 [REL2] of R10 on F.Cu
+[net_conflict]: Das Pad-Netz (G2) stimmt nicht mit dem im Schaltplan (/G2) angegebenen Netz überein.
+    Local override; warning
+    @(154.8000 mm, 125.1848 mm): Pad 2 [G2] of R10 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(175.8000 mm, 126.0000 mm): Footprint R11
+[net_conflict]: Das Pad-Netz (REL3) stimmt nicht mit dem im Schaltplan (/REL3) angegebenen Netz überein.
+    Local override; warning
+    @(175.8000 mm, 126.8152 mm): Pad 1 [REL3] of R11 on F.Cu
+[net_conflict]: Das Pad-Netz (G3) stimmt nicht mit dem im Schaltplan (/G3) angegebenen Netz überein.
+    Local override; warning
+    @(175.8000 mm, 125.1848 mm): Pad 2 [G3] of R11 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(196.8000 mm, 126.0000 mm): Footprint R12
+[net_conflict]: Das Pad-Netz (REL4) stimmt nicht mit dem im Schaltplan (/REL4) angegebenen Netz überein.
+    Local override; warning
+    @(196.8000 mm, 126.8152 mm): Pad 1 [REL4] of R12 on F.Cu
+[net_conflict]: Das Pad-Netz (G4) stimmt nicht mit dem im Schaltplan (/G4) angegebenen Netz überein.
+    Local override; warning
+    @(196.8000 mm, 125.1848 mm): Pad 2 [G4] of R12 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(133.8000 mm, 129.6000 mm): Footprint R13
+[net_conflict]: Das Pad-Netz (G1) stimmt nicht mit dem im Schaltplan (/G1) angegebenen Netz überein.
+    Local override; warning
+    @(133.8000 mm, 130.4152 mm): Pad 1 [G1] of R13 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(154.8000 mm, 129.6000 mm): Footprint R14
+[net_conflict]: Das Pad-Netz (G2) stimmt nicht mit dem im Schaltplan (/G2) angegebenen Netz überein.
+    Local override; warning
+    @(154.8000 mm, 130.4152 mm): Pad 1 [G2] of R14 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(175.8000 mm, 129.6000 mm): Footprint R15
+[net_conflict]: Das Pad-Netz (G3) stimmt nicht mit dem im Schaltplan (/G3) angegebenen Netz überein.
+    Local override; warning
+    @(175.8000 mm, 130.4152 mm): Pad 1 [G3] of R15 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(196.8000 mm, 129.6000 mm): Footprint R16
+[net_conflict]: Das Pad-Netz (G4) stimmt nicht mit dem im Schaltplan (/G4) angegebenen Netz überein.
+    Local override; warning
+    @(196.8000 mm, 130.4152 mm): Pad 1 [G4] of R16 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(118.5000 mm, 129.4000 mm): Footprint R17
+[net_conflict]: Das Pad-Netz (LED1_K) stimmt nicht mit dem im Schaltplan (/LED1_K) angegebenen Netz überein.
+    Local override; warning
+    @(117.6848 mm, 129.4000 mm): Pad 1 [LED1_K] of R17 on F.Cu
+[net_conflict]: Das Pad-Netz (K1_COIL) stimmt nicht mit dem im Schaltplan (/K1_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(119.3152 mm, 129.4000 mm): Pad 2 [K1_COIL] of R17 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(139.5000 mm, 129.4000 mm): Footprint R18
+[net_conflict]: Das Pad-Netz (LED2_K) stimmt nicht mit dem im Schaltplan (/LED2_K) angegebenen Netz überein.
+    Local override; warning
+    @(138.6848 mm, 129.4000 mm): Pad 1 [LED2_K] of R18 on F.Cu
+[net_conflict]: Das Pad-Netz (K2_COIL) stimmt nicht mit dem im Schaltplan (/K2_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(140.3152 mm, 129.4000 mm): Pad 2 [K2_COIL] of R18 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(160.5000 mm, 129.4000 mm): Footprint R19
+[net_conflict]: Das Pad-Netz (LED3_K) stimmt nicht mit dem im Schaltplan (/LED3_K) angegebenen Netz überein.
+    Local override; warning
+    @(159.6848 mm, 129.4000 mm): Pad 1 [LED3_K] of R19 on F.Cu
+[net_conflict]: Das Pad-Netz (K3_COIL) stimmt nicht mit dem im Schaltplan (/K3_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(161.3152 mm, 129.4000 mm): Pad 2 [K3_COIL] of R19 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(181.5000 mm, 129.4000 mm): Footprint R20
+[net_conflict]: Das Pad-Netz (LED4_K) stimmt nicht mit dem im Schaltplan (/LED4_K) angegebenen Netz überein.
+    Local override; warning
+    @(180.6848 mm, 129.4000 mm): Pad 1 [LED4_K] of R20 on F.Cu
+[net_conflict]: Das Pad-Netz (K4_COIL) stimmt nicht mit dem im Schaltplan (/K4_COIL) angegebenen Netz überein.
+    Local override; warning
+    @(182.3152 mm, 129.4000 mm): Pad 2 [K4_COIL] of R20 on F.Cu
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "Widerstand")
+    Local override; warning
+    @(124.2000 mm, 104.6000 mm): Footprint R21
+[net_conflict]: Das Pad-Netz (LED_ERR) stimmt nicht mit dem im Schaltplan (/LED_ERR) angegebenen Netz überein.
+    Local override; warning
+    @(123.3848 mm, 104.6000 mm): Pad 1 [LED_ERR] of R21 on F.Cu
+[net_conflict]: Das Pad-Netz (ERR_A) stimmt nicht mit dem im Schaltplan (/ERR_A) angegebenen Netz überein.
+    Local override; warning
+    @(125.0152 mm, 104.6000 mm): Pad 2 [ERR_A] of R21 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(109.0000 mm, 117.0000 mm): Footprint U1
+[net_conflict]: Das Pad-Netz (SW) stimmt nicht mit dem im Schaltplan (/SW) angegebenen Netz überein.
+    Local override; warning
+    @(107.6000 mm, 116.0000 mm): Pad 1 [SW] of U1 on F.Cu
+[net_conflict]: Das Pad-Netz (ILIM) stimmt nicht mit dem im Schaltplan (/ILIM) angegebenen Netz überein.
+    Local override; warning
+    @(107.6000 mm, 117.0000 mm): Pad 3 [ILIM] of U1 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U1-SS-Pad4))
+    Local override; warning
+    @(107.6000 mm, 117.5000 mm): Pad 4 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U1-PGOOD-Pad6))
+    Local override; warning
+    @(110.4000 mm, 118.0000 mm): Pad 6 [<no net>] of U1 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(109.6000 mm, 111.6000 mm): Footprint U2
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U2-NC{slash}ADJ-Pad2))
+    Local override; warning
+    @(109.6000 mm, 112.6500 mm): Pad 2 [<no net>] of U2 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U2-NC{slash}PG-Pad5))
+    Local override; warning
+    @(109.6000 mm, 110.5500 mm): Pad 5 [<no net>] of U2 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(137.0000 mm, 110.5000 mm): Footprint U3
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PE2-Pad1))
+    Local override; warning
+    @(132.8278 mm, 107.7500 mm): Pad 1 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PC13-Pad2))
+    Local override; warning
+    @(132.8278 mm, 108.2500 mm): Pad 2 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PC14-OSC32_IN-Pad3))
+    Local override; warning
+    @(132.8278 mm, 108.7500 mm): Pad 3 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PC15-OSC32_OUT-Pad4))
+    Local override; warning
+    @(132.8278 mm, 109.2500 mm): Pad 4 [<no net>] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (OSC_IN) stimmt nicht mit dem im Schaltplan (/OSC_IN) angegebenen Netz überein.
+    Local override; warning
+    @(132.8278 mm, 109.7500 mm): Pad 5 [OSC_IN] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (OSC_OUT) stimmt nicht mit dem im Schaltplan (/OSC_OUT) angegebenen Netz überein.
+    Local override; warning
+    @(132.8278 mm, 110.2500 mm): Pad 6 [OSC_OUT] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (NRST) stimmt nicht mit dem im Schaltplan (/NRST) angegebenen Netz überein.
+    Local override; warning
+    @(132.8278 mm, 110.7500 mm): Pad 7 [NRST] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (VIN_SENSE) stimmt nicht mit dem im Schaltplan (/VIN_SENSE) angegebenen Netz überein.
+    Local override; warning
+    @(132.8278 mm, 112.2500 mm): Pad 10 [VIN_SENSE] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PA1-Pad11))
+    Local override; warning
+    @(132.8278 mm, 112.7500 mm): Pad 11 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PA2-Pad12))
+    Local override; warning
+    @(132.8278 mm, 113.2500 mm): Pad 12 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PA3-Pad13))
+    Local override; warning
+    @(134.2500 mm, 114.6722 mm): Pad 13 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PA4-Pad14))
+    Local override; warning
+    @(134.7500 mm, 114.6722 mm): Pad 14 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PA5-Pad15))
+    Local override; warning
+    @(135.2500 mm, 114.6722 mm): Pad 15 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PA6-Pad16))
+    Local override; warning
+    @(135.7500 mm, 114.6722 mm): Pad 16 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PA7-Pad17))
+    Local override; warning
+    @(136.2500 mm, 114.6722 mm): Pad 17 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PB0-Pad18))
+    Local override; warning
+    @(136.7500 mm, 114.6722 mm): Pad 18 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PB1-Pad19))
+    Local override; warning
+    @(137.2500 mm, 114.6722 mm): Pad 19 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PB2-Pad20))
+    Local override; warning
+    @(137.7500 mm, 114.6722 mm): Pad 20 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PB10-Pad21))
+    Local override; warning
+    @(138.2500 mm, 114.6722 mm): Pad 21 [<no net>] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (VCAP) stimmt nicht mit dem im Schaltplan (/VCAP) angegebenen Netz überein.
+    Local override; warning
+    @(138.7500 mm, 114.6722 mm): Pad 22 [VCAP] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (REL1) stimmt nicht mit dem im Schaltplan (/REL1) angegebenen Netz überein.
+    Local override; warning
+    @(141.1722 mm, 113.2500 mm): Pad 25 [REL1] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (REL2) stimmt nicht mit dem im Schaltplan (/REL2) angegebenen Netz überein.
+    Local override; warning
+    @(141.1722 mm, 112.7500 mm): Pad 26 [REL2] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (REL3) stimmt nicht mit dem im Schaltplan (/REL3) angegebenen Netz überein.
+    Local override; warning
+    @(141.1722 mm, 112.2500 mm): Pad 27 [REL3] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (REL4) stimmt nicht mit dem im Schaltplan (/REL4) angegebenen Netz überein.
+    Local override; warning
+    @(141.1722 mm, 111.7500 mm): Pad 28 [REL4] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (LED_HB) stimmt nicht mit dem im Schaltplan (/LED_HB) angegebenen Netz überein.
+    Local override; warning
+    @(141.1722 mm, 111.2500 mm): Pad 29 [LED_HB] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (LED_ERR) stimmt nicht mit dem im Schaltplan (/LED_ERR) angegebenen Netz überein.
+    Local override; warning
+    @(141.1722 mm, 110.7500 mm): Pad 30 [LED_ERR] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (CAN_STB) stimmt nicht mit dem im Schaltplan (/CAN_STB) angegebenen Netz überein.
+    Local override; warning
+    @(141.1722 mm, 110.2500 mm): Pad 31 [CAN_STB] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (CAN_RX) stimmt nicht mit dem im Schaltplan (/CAN_RX) angegebenen Netz überein.
+    Local override; warning
+    @(141.1722 mm, 109.7500 mm): Pad 32 [CAN_RX] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (CAN_TX) stimmt nicht mit dem im Schaltplan (/CAN_TX) angegebenen Netz überein.
+    Local override; warning
+    @(141.1722 mm, 109.2500 mm): Pad 33 [CAN_TX] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (SWDIO) stimmt nicht mit dem im Schaltplan (/SWDIO) angegebenen Netz überein.
+    Local override; warning
+    @(141.1722 mm, 108.7500 mm): Pad 34 [SWDIO] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (SWCLK) stimmt nicht mit dem im Schaltplan (/SWCLK) angegebenen Netz überein.
+    Local override; warning
+    @(139.7500 mm, 106.3278 mm): Pad 37 [SWCLK] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PA15{slash}JTDI-Pad38))
+    Local override; warning
+    @(139.2500 mm, 106.3278 mm): Pad 38 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PB3{slash}SWO-Pad39))
+    Local override; warning
+    @(138.7500 mm, 106.3278 mm): Pad 39 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PB4{slash}NJTRST-Pad40))
+    Local override; warning
+    @(138.2500 mm, 106.3278 mm): Pad 40 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PB5-Pad41))
+    Local override; warning
+    @(137.7500 mm, 106.3278 mm): Pad 41 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PB6-Pad42))
+    Local override; warning
+    @(137.2500 mm, 106.3278 mm): Pad 42 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PB7-Pad43))
+    Local override; warning
+    @(136.7500 mm, 106.3278 mm): Pad 43 [<no net>] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (BOOT0) stimmt nicht mit dem im Schaltplan (/BOOT0) angegebenen Netz überein.
+    Local override; warning
+    @(136.2500 mm, 106.3278 mm): Pad 44 [BOOT0] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PB8-Pad45))
+    Local override; warning
+    @(135.7500 mm, 106.3278 mm): Pad 45 [<no net>] of U3 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(U3-PB9-Pad46))
+    Local override; warning
+    @(135.2500 mm, 106.3278 mm): Pad 46 [<no net>] of U3 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(149.0000 mm, 115.0000 mm): Footprint U4
+[net_conflict]: Das Pad-Netz (CAN_TX) stimmt nicht mit dem im Schaltplan (/CAN_TX) angegebenen Netz überein.
+    Local override; warning
+    @(147.5500 mm, 114.0250 mm): Pad 1 [CAN_TX] of U4 on F.Cu
+[net_conflict]: Das Pad-Netz (CAN_RX) stimmt nicht mit dem im Schaltplan (/CAN_RX) angegebenen Netz überein.
+    Local override; warning
+    @(147.5500 mm, 115.9750 mm): Pad 4 [CAN_RX] of U4 on F.Cu
+[net_conflict]: Das Pad-Netz (CANL_T) stimmt nicht mit dem im Schaltplan (/CANL_T) angegebenen Netz überein.
+    Local override; warning
+    @(150.4500 mm, 115.3250 mm): Pad 6 [CANL_T] of U4 on F.Cu
+[net_conflict]: Das Pad-Netz (CANH_T) stimmt nicht mit dem im Schaltplan (/CANH_T) angegebenen Netz überein.
+    Local override; warning
+    @(150.4500 mm, 114.6750 mm): Pad 7 [CANH_T] of U4 on F.Cu
+[net_conflict]: Das Pad-Netz (CAN_STB) stimmt nicht mit dem im Schaltplan (/CAN_STB) angegebenen Netz überein.
+    Local override; warning
+    @(150.4500 mm, 114.0250 mm): Pad 8 [CAN_STB] of U4 on F.Cu
+[footprint_symbol_field_mismatch]: Fehlendes Symbolfeld "MPN" in Footprint
+    Local override; warning
+    @(124.6000 mm, 111.0000 mm): Footprint Y1
+[net_conflict]: Das Pad-Netz (OSC_IN) stimmt nicht mit dem im Schaltplan (/OSC_IN) angegebenen Netz überein.
+    Local override; warning
+    @(126.4100 mm, 114.1250 mm): Pad 1 [OSC_IN] of Y1 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(Y1-NC-Pad2))
+    Local override; warning
+    @(126.4100 mm, 107.8750 mm): Pad 2 [<no net>] of Y1 on F.Cu
+[net_conflict]: Das Pad-Netz (OSC_OUT) stimmt nicht mit dem im Schaltplan (/OSC_OUT) angegebenen Netz überein.
+    Local override; warning
+    @(122.7900 mm, 107.8750 mm): Pad 3 [OSC_OUT] of Y1 on F.Cu
+[net_conflict]: Pad fehlt Netz gemäß Schaltplan (unconnected-(Y1-NC-Pad4))
+    Local override; warning
+    @(122.7900 mm, 114.1250 mm): Pad 4 [<no net>] of Y1 on F.Cu
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

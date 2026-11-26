@@ -1,0 +1,36 @@
+** Drc report for can_relay_card.kicad_pcb **
+** Created on 2026-11-26T22:28:12 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 6 Footprint errors **
+[footprint_symbol_mismatch]: Footprintattribute stimmen nicht mit denen des Symbols überein: "Von Stückliste ausschließen" Einstellungen weichen ab.
+    Local override; warning
+    @(176.4000 mm, 119.2000 mm): Footprint JP1
+[net_conflict]: Das Pad-Netz (unconnected-(U2-NC/ADJ-Pad2)) stimmt nicht mit dem im Schaltplan (unconnected-(U2-NC{slash}ADJ-Pad2)) angegebenen Netz überein.
+    Local override; warning
+    @(118.6000 mm, 107.4500 mm): Pad 2 [unconnected-(U2-NC/ADJ-Pad2)] of U2 on F.Cu
+[net_conflict]: Das Pad-Netz (unconnected-(U2-NC/PG-Pad5)) stimmt nicht mit dem im Schaltplan (unconnected-(U2-NC{slash}PG-Pad5)) angegebenen Netz überein.
+    Local override; warning
+    @(118.6000 mm, 105.3500 mm): Pad 5 [unconnected-(U2-NC/PG-Pad5)] of U2 on F.Cu
+[net_conflict]: Das Pad-Netz (unconnected-(U3-PA15/JTDI-Pad38)) stimmt nicht mit dem im Schaltplan (unconnected-(U3-PA15{slash}JTDI-Pad38)) angegebenen Netz überein.
+    Local override; warning
+    @(139.2500 mm, 106.3278 mm): Pad 38 [unconnected-(U3-PA15/JTDI-Pad38)] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (unconnected-(U3-PB3/SWO-Pad39)) stimmt nicht mit dem im Schaltplan (unconnected-(U3-PB3{slash}SWO-Pad39)) angegebenen Netz überein.
+    Local override; warning
+    @(138.7500 mm, 106.3278 mm): Pad 39 [unconnected-(U3-PB3/SWO-Pad39)] of U3 on F.Cu
+[net_conflict]: Das Pad-Netz (unconnected-(U3-PB4/NJTRST-Pad40)) stimmt nicht mit dem im Schaltplan (unconnected-(U3-PB4{slash}NJTRST-Pad40)) angegebenen Netz überein.
+    Local override; warning
+    @(138.2500 mm, 106.3278 mm): Pad 40 [unconnected-(U3-PB4/NJTRST-Pad40)] of U3 on F.Cu
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

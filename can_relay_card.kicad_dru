@@ -1,0 +1,35 @@
+(version 1)
+
+# Fine-Pitch-Footprints aus CAN_LED_Dimmer: Pad-zu-Pad innerhalb des Bauteils
+(rule "Fine-Pitch DFN/SON Pads (U1 U2 U4)"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U1') && B.memberOfFootprint('U1')) || (A.memberOfFootprint('U2') && B.memberOfFootprint('U2')) || (A.memberOfFootprint('U4') && B.memberOfFootprint('U4')))")
+  (constraint clearance (min 0.15mm))
+)
+
+# Relais-Lastnetze: Abstand und Mindestbreite (nur Kleinspannung, keine Netzspannung!)
+(rule "Relais Abstand"
+  (condition "A.NetClass == 'Relay'")
+  (constraint clearance (min 0.5mm))
+)
+(rule "Relais Mindestbreite"
+  (condition "A.Type == 'Track' && A.NetClass == 'Relay'")
+  (constraint track_width (min 2.5mm))
+)
+
+# Eingang vor dem Verpolschutz und +12V-Schiene
+(rule "Eingang Mindestbreite"
+  (condition "A.Type == 'Track' && (A.NetName == '*VIN_RAW' || A.NetName == '*VIN_F')")
+  (constraint track_width (min 0.6mm))
+)
+
+# Tag-Connect: Via-in-Pad (gefuellt und verschlossen fertigen lassen, VIPPO)
+(rule "TC2030 Via-in-Pad"
+  (condition "A.Type == 'Via' && A.insideCourtyard('J6')")
+  (constraint hole_size (min 0.3mm))
+)
+
+# Neck-down in feine Pins (LQFP48 U3, VSON U1): kurze Stuecke 0,15 mm erlaubt
+(rule "Neck-down U1/U3"
+  (condition "A.Type == 'Track' && (A.insideCourtyard('U3') || A.insideCourtyard('U1'))")
+  (constraint track_width (min 0.15mm))
+)
