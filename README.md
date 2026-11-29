@@ -31,13 +31,13 @@ Vorheriger Stand: Rev 0.7 (Arbeitsstand, nicht separat committet). Pruefprotokol
 | J2-J5 | Phoenix SPT 1,5/3-H-3,5 (Push-in) | **WAGO 2601-1103** (Hebelklemme, 3,5 mm, bis 1,5 mm2, 2 Loetstifte je Pol im Abstand 5 mm) |
 | J1 | Phoenix SPT 1,5/2-H-3,5 | **WAGO 2601-1102** |
 
-- Footprints `WAGO_2601-110x_1x0n_P3.50mm_Horizontal` neu erstellt (Bohrung 1,2 mm, Pads 2 x 2,6 mm); Kabeleinfuehrung zur unteren Platinenkante.
+- Footprints `WAGO_2601-110x_1x0n_P3.50mm_Horizontal` neu erstellt (Bohrung 1,2 mm, Pads 2 x 2,6 mm). Kabeleinfuehrung zur unteren Platinenkante; die Loetstifte sitzen hinten (4,15 mm von der Rueckseite, 7,43 mm von der Einfuehrung), Gehaeuse y = -4,15 ... +12,43 mm. Klemmenreihe dafuer 3,28 mm nach oben verschoben, J1 auf x = 100 mm.
 - 3D-Modelle eingebunden: WAGO 2601-1102/1103, Omron G5Q (Herstellermodell G5Q-1A), Amphenol RJHSE5380. Die Modelle sind in der STEP-Datei ausgerichtet (`3dmodels/*_kicad.step`), im Footprint daher ohne Versatz/Drehung.
 - Klemmenbelegung unveraendert: 1 = NO, 2 = NC, 3 = COM; J1: 1 = +12 V, 2 = GND. Referenzen J2-J5 nur auf F.Fab (Beschriftung OUT1-OUT4 auf B.Silkscreen).
 - Platine 108 x 60 mm.
 - Kontaktbahnen 2,5 mm auf beiden Lagen, VIN 1,0 mm; Leiterbahnregeln wie Rev 0.7 erfuellt (0 Knicke ungleich 45 Grad, 0 aussermittige Enden, 0 Breitenspruenge, 0 spitze Winkel).
 - DRC mit gefuellten Zonen: 0 Fehler, 0 offene Verbindungen.
-- 3D-Modelle korrigiert: RJ45-Modell war um 180 Grad verdreht (Steckoeffnung jetzt zur Platinenkante, Haltezapfen passen zum Footprint); WAGO-Modelle waren beim Ausrichten beschaedigt (Zahlenformat "1." nicht umgerechnet) und sind neu erzeugt.
+- 3D-Modelle korrigiert: RJ45-Modell war um 180 Grad verdreht (Steckoeffnung jetzt zur Platinenkante, Haltezapfen passen zum Footprint); WAGO-Modelle waren beim Ausrichten beschaedigt (Zahlenformat "1." nicht umgerechnet) und zeigten zudem in die falsche Richtung; Modell und Footprint sind neu erzeugt, Klemmenbereich neu geroutet.
 - Hinweis: Das Relaismodell zeigt die 1A-Variante (ohne NC-Pin); bestueckt wird G5Q-1 (SPDT).
 
 ## Rev 0.7 – Federklemmen, 45-Grad-Knicke, mittige Padanbindung (29.11.2026)

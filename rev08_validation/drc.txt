@@ -1,8 +1,14 @@
 ** Drc report for can_relay_card.kicad_pcb **
-** Created on 2026-11-29T21:25:34 **
+** Created on 2026-11-29T22:17:30 **
 ** Report includes: Errors, Warnings **
 
 ** Found 79 DRC violations **
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
+    Local override; warning
+    @(137.0600 mm, 147.1700 mm): Footprint J3
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
+    Local override; warning
+    @(100.0000 mm, 147.1700 mm): Footprint J1
 [lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
     Local override; warning
     @(144.4000 mm, 110.4000 mm): Footprint C9
@@ -24,12 +30,6 @@
 [lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
     Local override; warning
     @(133.2000 mm, 117.6000 mm): Footprint C11
-[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
-    Local override; warning
-    @(180.3600 mm, 150.4500 mm): Footprint J5
-[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
-    Local override; warning
-    @(99.2000 mm, 150.4500 mm): Footprint J1
 [lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
     Local override; warning
     @(138.0000 mm, 103.0000 mm): Footprint R2
@@ -98,7 +98,13 @@
     @(127.4000 mm, 102.2000 mm): Footprint R5
 [lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
     Local override; warning
+    @(115.4100 mm, 147.1700 mm): Footprint J2
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
+    Local override; warning
     @(117.6000 mm, 120.6000 mm): Footprint R3
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
+    Local override; warning
+    @(158.7100 mm, 147.1700 mm): Footprint J4
 [lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
     Local override; warning
     @(110.6000 mm, 113.0000 mm): Footprint U1
@@ -143,13 +149,13 @@
     @(145.8000 mm, 115.0000 mm): Footprint C17
 [lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
     Local override; warning
-    @(115.4100 mm, 150.4500 mm): Footprint J2
-[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
-    Local override; warning
     @(150.6000 mm, 105.0000 mm): Footprint J6
 [lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
     Local override; warning
     @(155.8000 mm, 133.2000 mm): Footprint K2
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
+    Local override; warning
+    @(180.3600 mm, 147.1700 mm): Footprint J5
 [lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
     Local override; warning
     @(170.0000 mm, 119.2000 mm): Footprint D3
@@ -185,16 +191,10 @@
     @(129.8000 mm, 108.6000 mm): Footprint C13
 [lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
     Local override; warning
-    @(158.7100 mm, 150.4500 mm): Footprint J4
-[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
-    Local override; warning
     @(133.8000 mm, 129.6000 mm): Footprint R13
 [lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
     Local override; warning
     @(137.4000 mm, 117.6000 mm): Footprint C12
-[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
-    Local override; warning
-    @(137.0600 mm, 150.4500 mm): Footprint J3
 [lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "can_relay_card" nicht
     Local override; warning
     @(109.7500 mm, 134.0500 mm): Footprint F1
