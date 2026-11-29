@@ -37,7 +37,7 @@ Vorheriger Stand: Rev 0.7 (Arbeitsstand, nicht separat committet). Pruefprotokol
 - Platine 108 x 60 mm.
 - Kontaktbahnen 2,5 mm auf beiden Lagen, VIN 1,0 mm; Leiterbahnregeln wie Rev 0.7 erfuellt (0 Knicke ungleich 45 Grad, 0 aussermittige Enden, 0 Breitenspruenge, 0 spitze Winkel).
 - DRC mit gefuellten Zonen: 0 Fehler, 0 offene Verbindungen.
-- 3D-Modelle korrigiert: RJ45-Modell war um 180 Grad verdreht (Steckoeffnung jetzt zur Platinenkante, Haltezapfen passen zum Footprint); WAGO-Modelle waren beim Ausrichten beschaedigt (Zahlenformat "1." nicht umgerechnet) und zeigten zudem in die falsche Richtung; Modell und Footprint sind neu erzeugt, Klemmenbereich neu geroutet.
+- 3D-Modelle korrigiert: RJ45-Modell lag falsch (Oeffnung nach oben, Pins nach Sueden), weil die Bezugsachse der STEP-Datei mitgedreht worden war; jetzt Oeffnung nach Norden zur Platinenkante, Pins nach unten, Haltezapfen passen zum Footprint; WAGO-Modelle waren beim Ausrichten beschaedigt (Zahlenformat "1." nicht umgerechnet) und zeigten zudem in die falsche Richtung; Modell und Footprint sind neu erzeugt, Klemmenbereich neu geroutet.
 - Hinweis: Das Relaismodell zeigt die 1A-Variante (ohne NC-Pin); bestueckt wird G5Q-1 (SPDT).
 
 ## Rev 0.7 – Federklemmen, 45-Grad-Knicke, mittige Padanbindung (29.11.2026)
