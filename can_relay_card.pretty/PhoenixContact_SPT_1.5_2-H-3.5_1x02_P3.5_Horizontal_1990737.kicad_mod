@@ -1,0 +1,288 @@
+(footprint "PhoenixContact_SPT_1.5_2-H-3.5_1x02_P3.5_Horizontal_1990737"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Connector Phoenix Contact, SPT 1,5/2-H-3,5 Push-in-Federklemme, 1990737 (KiCad-Bibliothek Connector_Phoenix_SPT; Bohrung auf 1,2 mm laut Phoenix-Datenblatt)")
+	(tags "Connector Phoenix Contact SPT 1.5/2-H-3.5 1990737")
+	(property "Reference" "REF**"
+		(at 2.9 -3.73)
+		(layer "F.SilkS")
+		(uuid "8aa30a0f-394e-4182-a7ab-a32b005007ab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PhoenixContact_SPT_1.5_2-H-3.5_1x02_P3.5_Horizontal_1990737"
+		(at 2.9 13.27)
+		(layer "F.Fab")
+		(uuid "ad126ed3-4f99-4d82-8940-49847b2e25b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "%R"
+		(at 2.9 -1.83)
+		(layer "F.Fab")
+		(uuid "c4c39aed-aad5-4f74-93d8-d8f5cba4d2aa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -1.3 -2.53)
+		(end -1.3 11.87)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "603c8535-1bee-4a3b-8159-be781fbabfa4")
+	)
+	(fp_line
+		(start -1.3 11.87)
+		(end 7.1 11.87)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "71e48916-d3ba-45e6-a3cb-cf30bf4b0ebf")
+	)
+	(fp_line
+		(start 7.1 11.87)
+		(end 7.1 -2.53)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d8663ef4-c4f2-46b1-ba01-d7fc4faee83a")
+	)
+	(fp_line
+		(start 7.1 -2.53)
+		(end -1.3 -2.53)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "21cd2198-c1fd-40b0-9c18-b187bc1fdb45")
+	)
+	(fp_line
+		(start -0.95 -2.53)
+		(end 0 -1.03)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "55712d7e-b5c4-49d2-99f9-21fc37fa670b")
+	)
+	(fp_line
+		(start 0.95 -2.53)
+		(end 0 -1.03)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "18706fb7-aa18-4519-8106-3131f661559e")
+	)
+	(fp_line
+		(start -1.41 -2.64)
+		(end 7.21 -2.64)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ed511ba-67c9-4e9f-8a53-810e9b6555f3")
+	)
+	(fp_line
+		(start 7.21 11.98)
+		(end -1.41 11.98)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b7d65ab0-5394-44d5-9bb5-01f052bcb55d")
+	)
+	(fp_line
+		(start 7.21 -2.64)
+		(end 7.21 11.98)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "088bb797-722e-485e-ab63-fa374bab53ec")
+	)
+	(fp_line
+		(start -1.41 11.98)
+		(end -1.41 -2.64)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f9aa1f6-88e9-410a-81ad-264e23954244")
+	)
+	(fp_line
+		(start -0.8 11.98)
+		(end -0.55 10.48)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca6e0b1f-92b7-4633-be8a-354472089e95")
+	)
+	(fp_line
+		(start -0.55 10.48)
+		(end 1.45 10.48)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "17d08bb8-622a-423e-82fc-9d20d7b57321")
+	)
+	(fp_line
+		(start 1.7 11.98)
+		(end 1.45 10.48)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "72650ea7-aa48-494b-8667-ba60eb22d07c")
+	)
+	(fp_line
+		(start 2.7 11.98)
+		(end 2.95 10.48)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5130f668-99d8-4e31-9b28-aa7f4a89b38e")
+	)
+	(fp_line
+		(start 2.95 10.48)
+		(end 4.95 10.48)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "29e49dd7-db60-419c-9ae4-f17ecd52c540")
+	)
+	(fp_line
+		(start 5.2 11.98)
+		(end 4.95 10.48)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9aa4c830-02de-4cc4-bed2-49a6555c3e12")
+	)
+	(fp_line
+		(start -1.8 -3.03)
+		(end -1.8 12.37)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "323cb72a-afb2-47c7-9618-7b19e4fb7acc")
+	)
+	(fp_line
+		(start -1.8 12.37)
+		(end 7.6 12.37)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9e229df5-0543-4179-88bb-3d2d7ca49188")
+	)
+	(fp_line
+		(start 7.6 12.37)
+		(end 7.6 -3.03)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bdc4eb90-2c8f-49a2-88c2-29ae1d61d2b0")
+	)
+	(fp_line
+		(start 7.6 -3.03)
+		(end -1.8 -3.03)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1a9af72e-c4b8-4eb4-bd9d-0e2b9b77190e")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 1.8 3.3)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.138889)
+		(uuid "5216c5ca-9570-481a-8e7f-c5617f1647cf")
+	)
+	(pad "2" thru_hole oval
+		(at 3.5 0)
+		(size 1.8 3.3)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "47fda7e2-b229-4e19-98d2-e58f6bc89553")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 8.2)
+		(size 1.8 3.3)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.138889)
+		(uuid "af9804a9-0109-4f93-bdbc-cd4469d469c6")
+	)
+	(pad "2" thru_hole oval
+		(at 3.5 8.2)
+		(size 1.8 3.3)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b13e0548-a236-4760-97fc-65f05679bab0")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_Phoenix_SPT.3dshapes/PhoenixContact_SPT_1.5_2-H-3.5_1x02_P3.5_Horizontal_1990737.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

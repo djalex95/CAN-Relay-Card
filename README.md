@@ -1,6 +1,6 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-KiCad-10-Projekt, Arbeitsstand Rev 0.6 (kompakte Relais und Klemmen, Leiterbahnregeln, 29.11.2026) – keine Fertigungsfreigabe.
+KiCad-10-Projekt, Arbeitsstand Rev 0.7 (Push-in-Federklemmen, nur 45-Grad-Knicke, Pads mittig angefahren, 29.11.2026) – keine Fertigungsfreigabe.
 
 Die konkreten Regleraenderungen, Herstellerkennlinien und Pruefergebnisse stehen in [REGULATOR_REV04.md](REGULATOR_REV04.md). Der vorherige Stand liegt in `backups/before_rev04/`.
 
@@ -9,7 +9,7 @@ Die konkreten Regleraenderungen, Herstellerkennlinien und Pruefergebnisse stehen
 | Datei / Ordner | Inhalt |
 |---|---|
 | can_relay_card.kicad_sch | Schaltplan (1 Blatt, A2) |
-| can_relay_card.kicad_pcb | Layout 108 x 51,5 mm, 2 Lagen, 4x M3, geroutet, GND-Flaechen F.Cu/B.Cu gefuellt und gespeichert |
+| can_relay_card.kicad_pcb | Layout 108 x 58,2 mm, 2 Lagen, 4x M3, geroutet, GND-Flaechen F.Cu/B.Cu gefuellt und gespeichert |
 | can_relay_card.kicad_pro | Netzklassen mit Zuordnungsmustern (Relay, Power12V, Supply) |
 | can_relay_card.kicad_dru | Zusatzregeln (siehe unten) |
 | can_relay_card_schaltplan.pdf | Schaltplan-Export aus KiCad 10 |
@@ -20,6 +20,26 @@ Die konkreten Regleraenderungen, Herstellerkennlinien und Pruefergebnisse stehen
 | backups/before_rev04/, before_rev05/ | Sicherungen der Staende vor Rev 0.4 bzw. 0.5 (Rev 0.5 zusaetzlich im Git-Verlauf) |
 | rev05_validation/ | DRC Rev 0.5 |
 | rev06_validation/ | DRC und Netzliste Rev 0.6 |
+| rev07_validation/ | DRC und Netzliste Rev 0.7 |
+
+## Rev 0.7 – Federklemmen, 45-Grad-Knicke, mittige Padanbindung (29.11.2026)
+
+Vorheriger Stand: Rev 0.6 (Arbeitsstand vom 29.11.2026 00:40, nicht separat committet). Pruefprotokoll und Netzliste: `rev07_validation/`.
+
+| Bauteil | Rev 0.6 | Rev 0.7 |
+|---|---|---|
+| J2-J5 | Phoenix PT 1,5/3-3,5-H (Schraube) | **Phoenix SPT 1,5/3-H-3,5, 1990740** (Push-in-Feder, 3,5 mm, 0,2-1,5 mm2, 17,5 A, 2 Loetstifte je Pol) |
+| J1 | Phoenix PT 1,5/2-3,5-H (Schraube) | **Phoenix SPT 1,5/2-H-3,5, 1990737** |
+
+- Footprints aus der KiCad-Bibliothek `Connector_Phoenix_SPT` uebernommen; Bohrung 1,2 mm laut Phoenix-Datenblatt (KiCad: 1,1 mm). Pin-1-Dreieck auf dem Bestueckungsdruck entfernt (kollidierte mit dem Relaisumriss), Pin 1 bleibt am eckigen Pad erkennbar.
+- **Klemmenbelegung geaendert: 1 = NO, 2 = NC, 3 = COM** (entspricht der Pinlage am G5Q, dadurch keine Kreuzung der Kontaktbahnen). Beschriftung auf B.Silkscreen.
+- Kontaktbahnen 2,5 mm jetzt auf beiden Lagen fuer alle drei Kontakte; die beiden Loetstifte je Pol sind mit 2,5 mm verbunden.
+- Platine 108 x 58,2 mm (Federklemmen sind 14,4 mm tief statt ca. 8 mm).
+- **Leiterbahnknicke nur noch 45 Grad:** alle 90-Grad-Ecken abgeschraegt; Pruefskript: 0 Knicke ungleich 45 Grad (an Knoten ohne Pad/Via).
+- **Pads mittig angefahren:** Bahnenden liegen in der Padmitte (Pruefskript: 0 aussermittige Enden).
+- Weiterhin: keine Breitenspruenge ausser an Abzweigen/Vias, keine spitzen Winkel, alle Segmente 0/45/90 Grad.
+- DRC mit gefuellten Zonen: 0 Verstoesse, 0 offene Verbindungen, 0 Footprint-Fehler.
+- /NRST vom Tag-Connect laeuft jetzt oberhalb des Controllers (ca. 38 mm, im Engpass zwischen den TC2030-Haltebohrungen).
 
 ## Rev 0.6 – kompakte Relais und Klemmen, Leiterbahnregeln (29.11.2026)
 
@@ -65,7 +85,7 @@ Sicherung des vorherigen Stands: `backups/before_rev05/`. Pruefprotokoll: `rev05
 
 ## Schaltung (Rev 0.4)
 
-- Eingang: J1 (Phoenix PT 1,5/2-3,5-H, 1984617) -> F1 = MINI-Flachsicherungshalter Littelfuse 01530008Z **mit MINI-Sicherung 2 A flink, 32 V DC (Littelfuse 0297002.WXNV)** -> D1 SM6T27CA (TVS) -> **D2 PMEG10020AELPX (100 V / 2 A Schottky, AEC-Q101, SOD128)** -> +12V.
+- Eingang: J1 (Phoenix SPT 1,5/2-H-3,5, 1990737) -> F1 = MINI-Flachsicherungshalter Littelfuse 01530008Z **mit MINI-Sicherung 2 A flink, 32 V DC (Littelfuse 0297002.WXNV)** -> D1 SM6T27CA (TVS) -> **D2 PMEG10020AELPX (100 V / 2 A Schottky, AEC-Q101, SOD128)** -> +12V.
   - Begruendung F1: Last ca. 0,25 A (4 Spulen a 33 mA + Logik); 2 A ist die kleinste gaengige MINI-Groesse, schuetzt die Eingangsbahnen (>= 0,6 mm, Regel) und loest bei dauerhaft leitender TVS aus.
   - Begruendung D2: Bei negativem Puls kann die Sperrspannung ueber D2 die Summe aus TVS-Klemmspannung (bis ca. 48 V bei 8/20 us) und +12V erreichen; 100 V bieten Reserve. Der Schutz ist damit plausibilisiert, aber nicht gegen eine KFZ-Norm nachgewiesen.
 - +12V -> LM5166X (5 V fest, PFM, R1 = 56,2 kOhm -> ca. 300 mA Laststufe laut TI) -> NCP730 (3,3 V, 150 mA).
