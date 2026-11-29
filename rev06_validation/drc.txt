@@ -1,0 +1,703 @@
+** Drc report for can_relay_card.kicad_pcb **
+** Created on 2026-11-29T00:42:31 **
+** Report includes: Errors, Warnings **
+
+** Found 99 DRC violations **
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(111.0000 mm, 113.8000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(110.2000 mm, 112.2000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(181.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(111.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(110.2000 mm, 113.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(97.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(160.5000 mm, 108.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(202.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(115.1500 mm, 117.7500 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(120.5000 mm, 103.3000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(111.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(195.5000 mm, 115.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(97.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(160.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(195.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(112.4000 mm, 116.6000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(195.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(110.2000 mm, 113.8000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(167.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(160.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(202.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(151.9750 mm, 118.9500 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(202.5000 mm, 108.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(111.0000 mm, 112.2000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(97.5000 mm, 115.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(160.5000 mm, 115.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(144.6000 mm, 114.2250 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(106.9000 mm, 115.2000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(104.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(111.0000 mm, 113.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(181.5000 mm, 108.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(188.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(202.5000 mm, 115.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(103.9000 mm, 116.1000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(97.5000 mm, 108.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(151.8700 mm, 105.6350 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(113.4000 mm, 111.7500 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(117.3000 mm, 106.4000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(146.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(114.1000 mm, 112.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(174.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(104.5000 mm, 125.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(139.5000 mm, 125.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(181.5000 mm, 125.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(97.5000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(108.0000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(115.0000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(178.0000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(199.0000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(101.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(118.5000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(150.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(171.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(192.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(202.5000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(97.5000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(104.5000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(129.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(139.5000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(153.5000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(164.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(178.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(185.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(199.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(132.5000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(143.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(150.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(171.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(192.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(202.5000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(97.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(111.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(125.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(146.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(153.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(174.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(195.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(104.5000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(129.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(150.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(171.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(178.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(192.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(199.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(97.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(108.0000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(115.0000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(122.0000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(132.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(139.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(146.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(153.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(160.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(167.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(174.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(181.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(188.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(195.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(202.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+
+** Found 97 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(97.5000 mm, 108.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.5000 mm, 108.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(97.5000 mm, 115.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.5000 mm, 115.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(103.9000 mm, 114.6750 mm): Track [GND] on F.Cu, length 1.4250 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(97.5000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.5000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(101.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.5000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(101.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.5000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(97.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(103.0000 mm, 146.4000 mm): PTH pad 2 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(103.0000 mm, 146.4000 mm): PTH pad 2 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(97.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.5000 mm, 125.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(104.8000 mm, 126.4000 mm): Pad 2 [GND] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.5000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(101.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.5000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(103.0000 mm, 146.4000 mm): PTH pad 2 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.5000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(111.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.8000 mm, 126.4000 mm): Pad 2 [GND] of D1 on F.Cu
+    @(101.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.9000 mm, 113.9750 mm): Track [GND] on F.Cu, length 1.2250 mm
+    @(109.2000 mm, 114.0000 mm): Track [GND] on F.Cu, length 0.8000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.0000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(104.8000 mm, 126.4000 mm): Pad 2 [GND] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.0000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(104.5000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.0000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(115.0000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.8500 mm, 114.4500 mm): Pad 14 [GND] of U1 on F.Cu
+    @(111.4150 mm, 116.6000 mm): Track [GND] on F.Cu, length 0.9850 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(104.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(111.4152 mm, 116.6000 mm): Pad 2 [GND] of R1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(108.0000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.0000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(118.5000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.0000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(117.7142 mm, 122.6000 mm): Track [GND] on F.Cu, length 2.6915 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.0000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(122.0000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(117.7142 mm, 119.9085 mm): Track [GND] on F.Cu, length 0.1376 mm
+    @(115.1500 mm, 116.1500 mm): Track [GND] on F.Cu, length 1.6000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.0424 mm, 105.3164 mm): Track [GND] on F.Cu, length 0.9164 mm
+    @(119.3750 mm, 103.3000 mm): Track [GND] on F.Cu, length 1.1250 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.1746 mm, 117.6000 mm): Track [GND] on F.Cu, length 0.7622 mm
+    @(134.7368 mm, 118.3955 mm): Track [GND] on F.Cu, length 11.6691 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.9402 mm, 128.4500 mm): Pad 2 [GND] of Q1 on F.Cu
+    @(129.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(125.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.5000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(129.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(129.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(139.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.8000 mm, 128.7848 mm): Pad 2 [GND] of R13 on F.Cu
+    @(128.9402 mm, 128.4500 mm): Pad 2 [GND] of Q1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.5000 mm, 125.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(133.8000 mm, 128.7848 mm): Pad 2 [GND] of R13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(146.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.7388 mm, 118.4020 mm): Track [GND] on F.Cu, length 1.1342 mm
+    @(139.5000 mm, 125.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(143.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(139.5000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(144.5997 mm, 118.7684 mm): Track [GND] on F.Cu, length 2.4085 mm
+    @(146.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(143.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(150.5902 mm, 128.4500 mm): Pad 2 [GND] of Q2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(153.5000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(153.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(146.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(146.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.5902 mm, 128.4500 mm): Pad 2 [GND] of Q2 on F.Cu
+    @(155.4500 mm, 128.7848 mm): Pad 2 [GND] of R14 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(153.5000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(150.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(153.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(150.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(153.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(150.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(153.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(160.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 108.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(165.0320 mm, 108.5000 mm): PTH pad 3 [GND] of J7
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 115.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(160.5000 mm, 108.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 115.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(160.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(167.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155.8720 mm, 103.7744 mm): Track [GND] on F.Cu, length 5.2826 mm
+    @(160.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(166.0930 mm, 107.4390 mm): Track [GND] on B.Cu, length 1.5005 mm
+    @(167.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(171.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(174.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(171.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(164.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(174.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(174.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(172.2402 mm, 128.4500 mm): Pad 2 [GND] of Q3 on F.Cu
+    @(171.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(174.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(167.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(177.1000 mm, 128.7848 mm): Pad 2 [GND] of R15 on F.Cu
+    @(172.2402 mm, 128.4500 mm): Pad 2 [GND] of Q3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(177.1000 mm, 128.7848 mm): Pad 2 [GND] of R15 on F.Cu
+    @(178.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(178.0000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(177.1000 mm, 128.7848 mm): Pad 2 [GND] of R15 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(178.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(181.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(178.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(174.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(181.5000 mm, 108.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(174.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.5000 mm, 108.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(185.5320 mm, 108.5000 mm): PTH pad 3 [GND] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.5000 mm, 125.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(178.0000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(188.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(185.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(178.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(192.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.0264 mm, 107.4390 mm): Track [GND] on B.Cu, length 3.4334 mm
+    @(188.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(192.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(195.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.6000 mm, 119.6254 mm): Track [GND] on F.Cu, length 0.7868 mm
+    @(195.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(193.8902 mm, 128.4500 mm): Pad 2 [GND] of Q4 on F.Cu
+    @(192.0000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.5000 mm, 115.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(191.7029 mm, 117.8819 mm): Track [GND] on B.Cu, length 8.7664 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.5000 mm, 115.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(202.5000 mm, 115.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(193.8902 mm, 128.4500 mm): Pad 2 [GND] of Q4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(192.0000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.5000 mm, 142.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(199.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.7500 mm, 128.7848 mm): Pad 2 [GND] of R16 on F.Cu
+    @(193.8902 mm, 128.4500 mm): Pad 2 [GND] of Q4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(202.5000 mm, 139.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(202.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.0000 mm, 146.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(195.5000 mm, 149.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(202.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(195.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(202.5000 mm, 108.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(202.5000 mm, 101.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(202.5000 mm, 115.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(202.5000 mm, 108.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(202.5000 mm, 122.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(199.0000 mm, 128.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(202.5000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(198.7500 mm, 128.7848 mm): Pad 2 [GND] of R16 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(202.5000 mm, 132.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(199.0000 mm, 135.5000 mm): Via [GND] on F.Cu - B.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

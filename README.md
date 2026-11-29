@@ -1,6 +1,6 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-KiCad-10-Projekt, Arbeitsstand Rev 0.5 (Schaltreglerlayout nach TI-Layoutbeispiel, 26.11.2026) – keine Fertigungsfreigabe.
+KiCad-10-Projekt, Arbeitsstand Rev 0.6 (kompakte Relais und Klemmen, Leiterbahnregeln, 29.11.2026) – keine Fertigungsfreigabe.
 
 Die konkreten Regleraenderungen, Herstellerkennlinien und Pruefergebnisse stehen in [REGULATOR_REV04.md](REGULATOR_REV04.md). Der vorherige Stand liegt in `backups/before_rev04/`.
 
@@ -9,7 +9,7 @@ Die konkreten Regleraenderungen, Herstellerkennlinien und Pruefergebnisse stehen
 | Datei / Ordner | Inhalt |
 |---|---|
 | can_relay_card.kicad_sch | Schaltplan (1 Blatt, A2) |
-| can_relay_card.kicad_pcb | Layout 108 x 75 mm, 2 Lagen, 4x M3, geroutet, GND-Flaechen F.Cu/B.Cu gefuellt und gespeichert |
+| can_relay_card.kicad_pcb | Layout 108 x 51,5 mm, 2 Lagen, 4x M3, geroutet, GND-Flaechen F.Cu/B.Cu gefuellt und gespeichert |
 | can_relay_card.kicad_pro | Netzklassen mit Zuordnungsmustern (Relay, Power12V, Supply) |
 | can_relay_card.kicad_dru | Zusatzregeln (siehe unten) |
 | can_relay_card_schaltplan.pdf | Schaltplan-Export aus KiCad 10 |
@@ -17,8 +17,27 @@ Die konkreten Regleraenderungen, Herstellerkennlinien und Pruefergebnisse stehen
 | REGULATOR_REV04.md, rev04_validation/ | Reglerkorrekturen Rev 0.4 mit Nachweisen (DRC/ERC, Kennlinien, Ansichten) |
 | tools/ | Migrationsskripte Rev 0.4 (nicht unbesehen erneut ausfuehren) |
 | docs/reviews/review_1 ... review_3/ | Historische Reviews mit ihren Auswertungen und Referenzen |
-| backups/before_rev04/, before_rev05/ | Sicherungen der Staende vor Rev 0.4 bzw. Rev 0.5 |
+| backups/before_rev04/, before_rev05/ | Sicherungen der Staende vor Rev 0.4 bzw. 0.5 (Rev 0.5 zusaetzlich im Git-Verlauf) |
 | rev05_validation/ | DRC Rev 0.5 |
+| rev06_validation/ | DRC und Netzliste Rev 0.6 |
+
+## Rev 0.6 – kompakte Relais und Klemmen, Leiterbahnregeln (29.11.2026)
+
+Vorheriger Stand (Rev 0.5): Git-Commit `45002d1`. Pruefprotokoll und Netzliste: `rev06_validation/`.
+
+| Bauteil | Vorher | Rev 0.6 |
+|---|---|---|
+| K1-K4 | Omron G5LE-1 DC12 (22,5 x 16,5 mm, 10 A) | **Omron G5Q-1 DC12** (20,3 x 10,3 x 15,8 mm, SPDT, Spule 12 V / 33,3 mA / 360 Ohm, NO 5 A / NC 3 A bei 30 V DC); DigiKey lagernd (Produktseite 355239) |
+| J2-J5 | Phoenix LPT 1190298 (5 mm) | **Phoenix PT 1,5/3-3,5-H, 1984620** (3,5 mm, 0,2-1,5 mm2, Schraube) |
+| J1 | Phoenix LPT 1190297 | **Phoenix PT 1,5/2-3,5-H, 1984617** |
+
+- Footprints `Relay_SPDT_Omron-G5Q-1` und `TerminalBlock_Phoenix_PT-1,5-x-3.5-H` aus der KiCad-Standardbibliothek in `can_relay_card.pretty` uebernommen (3D-Pfad `${KICAD10_3DMODEL_DIR}`).
+- Relaissymbol: Pinnummern an G5Q angepasst (1/5 Spule, 2 COM, 3 NO, 4 NC). Klemmensymbole auf 3 bzw. 2 Pins reduziert (Klemme 1 = NO, 2 = COM, 3 = NC; J1: 1 = +12V, 2 = GND).
+- Relais liegend (180 Grad), Klemmen direkt darunter an der Unterkante; Platine von 75 auf 51,5 mm Hoehe verkleinert. F1 und J1 links daneben, Bohrungen H3/H4 in freie Flaechen verlegt.
+- Kontaktbahnen 2,5 mm: NO auf beiden Lagen, NC auf F.Cu, COM auf B.Cu (eine Kreuzung je Kanal). Netzklasse Relay: 2,5 mm / 0,5 mm Abstand.
+- **Keine Breitenspruenge:** Jeder Bahnzug zwischen zwei Knoten (Pad, Via oder Abzweig) hat durchgehend eine Breite. Pruefskript: 0 Spruenge.
+- **Keine spitzen Winkel:** Alle Ecken und Abzweige >= 90 Grad (Pruefskript: 0 spitze Winkel), alle Segmente in 0/45/90 Grad.
+- Kontaktbelastbarkeit: G5Q-1 nur bis 5 A (NO) bzw. 3 A (NC) bei 30 V DC ohmsch; induktive Lasten und Einschaltstroeme (Lampen, Motoren) vorher pruefen.
 
 ## Schaltreglerlayout Rev 0.5 (Abgleich mit LM5166-Datenblatt, Abschnitt 10 / Abb. 90)
 
@@ -41,12 +60,12 @@ Sicherung des vorherigen Stands: `backups/before_rev05/`. Pruefprotokoll: `rev05
 - Einsatz: 12-V-Bordnetz Wohnmobil, VE.Can am Victron Cerbo GX (250 kbit/s, kurze Patchkabel).
 - Dauerbetrieb 10,5 ... 15 V; Transienten: offen (keine ISO-7637-/16750-Pruefung angenommen).
 - Lasten: nur Kleinspannung (12 V DC). **Keine Netzspannung** – Luft-/Kriechstrecken und GND-Flaechen sind dafuer nicht ausgelegt.
-- Laststrom je Kanal: offen. G5LE-1: DC-Kontaktbelastbarkeit je nach Variante/Zulassung deutlich unter dem AC-Wert (u. a. UL-Angabe 5 A bei 30 V DC ohmsch) – vor Festlegung der Lasten im Omron-Datenblatt pruefen. Kupfer 35 um angenommen; Relaisbahnen 3 mm auf beiden Lagen – Erwaermung im Test pruefen.
+- Laststrom je Kanal: offen. G5Q-1: NO 5 A / NC 3 A bei 30 V DC ohmsch – vor Festlegung der Lasten im Omron-Datenblatt pruefen. Kupfer 35 um angenommen; Relaisbahnen 2,5 mm (NO beide Lagen, NC/COM je eine Lage) – Erwaermung im Test pruefen.
 - Umgebungstemperatur, Gehaeuse, EMV: offen.
 
 ## Schaltung (Rev 0.4)
 
-- Eingang: J1 (Phoenix LPT 1190297) -> F1 = MINI-Flachsicherungshalter Littelfuse 01530008Z **mit MINI-Sicherung 2 A flink, 32 V DC (Littelfuse 0297002.WXNV)** -> D1 SM6T27CA (TVS) -> **D2 PMEG10020AELPX (100 V / 2 A Schottky, AEC-Q101, SOD128)** -> +12V.
+- Eingang: J1 (Phoenix PT 1,5/2-3,5-H, 1984617) -> F1 = MINI-Flachsicherungshalter Littelfuse 01530008Z **mit MINI-Sicherung 2 A flink, 32 V DC (Littelfuse 0297002.WXNV)** -> D1 SM6T27CA (TVS) -> **D2 PMEG10020AELPX (100 V / 2 A Schottky, AEC-Q101, SOD128)** -> +12V.
   - Begruendung F1: Last ca. 0,25 A (4 Spulen a 33 mA + Logik); 2 A ist die kleinste gaengige MINI-Groesse, schuetzt die Eingangsbahnen (>= 0,6 mm, Regel) und loest bei dauerhaft leitender TVS aus.
   - Begruendung D2: Bei negativem Puls kann die Sperrspannung ueber D2 die Summe aus TVS-Klemmspannung (bis ca. 48 V bei 8/20 us) und +12V erreichen; 100 V bieten Reserve. Der Schutz ist damit plausibilisiert, aber nicht gegen eine KFZ-Norm nachgewiesen.
 - +12V -> LM5166X (5 V fest, PFM, R1 = 56,2 kOhm -> ca. 300 mA Laststufe laut TI) -> NCP730 (3,3 V, 150 mA).
@@ -54,7 +73,7 @@ Sicherung des vorherigen Stands: `backups/before_rev05/`. Pruefprotokoll: `rev05
 - MCU STM32C552CET6 (LQFP48), HSE 8 MHz, SWD ueber TC2030-IDC (J6), Pin 6 frei.
 - CAN: TLT9251VLE (VCC 5 V, VIO 3,3 V, STB-Pull-Up), CMC ACT45B, ESD PESD2CANFD24V-T direkt am RJ45-Eintritt, 120 Ohm ueber Loetbruecke JP1 (offen).
 - 2x RJ45 RJHSE-5380 parallel: Pin 7 = CAN-H, Pin 8 = CAN-L, Pin 3 = GND.
-- Relais: 4x Omron G5LE-1 DC12, **Treiber DMN62D0U-7 (Diodes, 60 V, RDS(on) max. 2,5 Ohm bei VGS = 2,5 V)**, 100 Ohm Gate, 100 kOhm Pulldown, 1N4148W Freilauf, gruene LED + 4,7 k parallel zur Spule.
+- Relais: 4x Omron G5Q-1 DC12, **Treiber DMN62D0U-7 (Diodes, 60 V, RDS(on) max. 2,5 Ohm bei VGS = 2,5 V)**, 100 Ohm Gate, 100 kOhm Pulldown, 1N4148W Freilauf, gruene LED + 4,7 k parallel zur Spule.
 - Heartbeat-LED (gruen, PA8), Error-LED (rot, PA9).
 - Alle Bauteile mit Hersteller-MPN (Kondensatoren Samsung/TDK, Widerstaende Yageo RC0603FR, LEDs Kingbright).
 
@@ -119,6 +138,6 @@ Weiterhin enthaltene Aenderungen aus Review 2:
 3. Quarz Y1 (0175M4-8.000F18DTNJL): Lastkapazitaet/ESR gegen C14/C15 = 27 pF pruefen.
 4. Kondensatorauslegung ist anhand der TDK-Kennlinien mit Reserve dokumentiert. Typische Kurven sind keine garantierten Grenzwerte; Bestueckungsalternativen gegen die dokumentierten Anforderungen pruefen. Einschaltrampe nach Erhoehung der Ausgangskapazitaet messen.
 5. Versorgungsbudget messen (U1 PFM-Stufe ca. 300 mA, NCP730 150 mA).
-6. RJ45-Steckrichtung, alle Projekt-Footprints gegen Herstellerzeichnungen; 3D-Modell 1190298 fehlt.
+6. RJ45-Steckrichtung, alle Projekt-Footprints gegen Herstellerzeichnungen; 3D-Modelle fuer G5Q-1 und PT 1,5 ueber KiCad-Standardbibliothek pruefen.
 7. Erprobung: Anlauf, gleichzeitiges Schalten aller Relais, CAN mit Cerbo, Temperatur unter Last, Transienten/EMV.
 # CAN-Relay-Card
