@@ -381,15 +381,15 @@
 		(uuid "ca5cb387-eb40-4fcb-9ef1-ee5ad50b893b")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Relay_THT.3dshapes/Relay_SPDT_Omron-G5Q-1.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
+	(model "${KIPRJMOD}/3dmodels/RELAY_OMRON_G5Q-1A_Series.STEP"
+	(offset
+		(xyz 8.82 3.81 0)
 	)
+	(scale
+		(xyz 1 1 1)
+	)
+	(rotate
+		(xyz 0 0 0)
+	)
+)
 )

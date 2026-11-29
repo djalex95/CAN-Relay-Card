@@ -22,6 +22,23 @@ Die konkreten Regleraenderungen, Herstellerkennlinien und Pruefergebnisse stehen
 | rev06_validation/ | DRC und Netzliste Rev 0.6 |
 | rev07_validation/ | DRC und Netzliste Rev 0.7 |
 
+## Rev 0.8 – WAGO-Hebelklemmen, 3D-Modelle (29.11.2026)
+
+Vorheriger Stand: Rev 0.7 (Arbeitsstand, nicht separat committet). Pruefprotokoll und Netzliste: `rev08_validation/`.
+
+| Bauteil | Rev 0.7 | Rev 0.8 |
+|---|---|---|
+| J2-J5 | Phoenix SPT 1,5/3-H-3,5 (Push-in) | **WAGO 2601-1103** (Hebelklemme, 3,5 mm, bis 1,5 mm2, 2 Loetstifte je Pol im Abstand 5 mm) |
+| J1 | Phoenix SPT 1,5/2-H-3,5 | **WAGO 2601-1102** |
+
+- Footprints `WAGO_2601-110x_1x0n_P3.50mm_Horizontal` neu erstellt (Bohrung 1,2 mm, Pads 2 x 2,6 mm); Kabeleinfuehrung zur unteren Platinenkante.
+- 3D-Modelle eingebunden: WAGO 2601-1102/1103, Omron G5Q (Herstellermodell G5Q-1A), Amphenol RJHSE5380. Die Modelle sind in der STEP-Datei ausgerichtet (`3dmodels/*_kicad.step`), im Footprint daher ohne Versatz/Drehung.
+- Klemmenbelegung unveraendert: 1 = NO, 2 = NC, 3 = COM; J1: 1 = +12 V, 2 = GND. Referenzen J2-J5 nur auf F.Fab (Beschriftung OUT1-OUT4 auf B.Silkscreen).
+- Platine 108 x 60 mm.
+- Kontaktbahnen 2,5 mm auf beiden Lagen, VIN 1,0 mm; Leiterbahnregeln wie Rev 0.7 erfuellt (0 Knicke ungleich 45 Grad, 0 aussermittige Enden, 0 Breitenspruenge, 0 spitze Winkel).
+- DRC mit gefuellten Zonen: 0 Fehler, 0 offene Verbindungen.
+- Offen: Am RJ45-Herstellermodell sitzen die Haltezapfen hinter den Pinreihen, im KiCad-Footprint davor – gegen die Amphenol-Zeichnung pruefen. Das Relaismodell zeigt die 1A-Variante (ohne NC-Pin); bestueckt wird G5Q-1 (SPDT).
+
 ## Rev 0.7 – Federklemmen, 45-Grad-Knicke, mittige Padanbindung (29.11.2026)
 
 Vorheriger Stand: Rev 0.6 (Arbeitsstand vom 29.11.2026 00:40, nicht separat committet). Pruefprotokoll und Netzliste: `rev07_validation/`.
