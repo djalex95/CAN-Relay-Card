@@ -1,26 +1,80 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-KiCad-10-Projekt, Arbeitsstand Rev 0.7 (Push-in-Federklemmen, nur 45-Grad-Knicke, Pads mittig angefahren, 29.11.2026) – keine Fertigungsfreigabe.
+KiCad-10-Projekt, **Arbeitsstand Rev 0.10 (30.11.2026)** – keine Fertigungsfreigabe. Grundlage der letzten Aenderungen: `LAYOUT_REVIEW_REV09_2026-11-29.md` (thermische Punkte bewusst noch offen).
 
-Die konkreten Regleraenderungen, Herstellerkennlinien und Pruefergebnisse stehen in [REGULATOR_REV04.md](REGULATOR_REV04.md). Der vorherige Stand liegt in `backups/before_rev04/`.
+Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gueltige Spezifikation. Gueltig sind dieser Abschnitt, Schaltplan und Layout.
 
-## Inhalt
+## Aktuelle Spezifikation (Rev 0.10)
+
+### Platine
+
+| Merkmal | Wert |
+|---|---|
+| Abmessung | 99,75 x 60 mm, 2 Lagen, GND-Flaechen auf F.Cu und B.Cu |
+| Befestigung | 4x M3: H1 (103,6/103,6), H2 (196,2/120,6), H3 (103,75/129,5), H4 (194,5/151) |
+| Leiterbahnregeln | nur 0/45/90 Grad, keine Breitenspruenge ausser an Abzweig/Via, keine spitzen Winkel, Bahnenden mittig im Pad |
+| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen (`rev10_validation/`) |
+
+### Wichtige Bauteile
+
+| Ref | Bauteil | Bemerkung |
+|---|---|---|
+| U3 | STM32C552CET6 (LQFP48) | HSE 8 MHz (Y1), SWD ueber J6 |
+| U1 / U2 | LM5166X (5 V) / NCP730 (3,3 V) | Reglerlayout seit Rev 0.5 unveraendert |
+| U4 | TLT9251VLE | CAN-FD-Transceiver, VIO 3,3 V |
+| U5 | M24C04-FMC6TG | I2C-EEPROM (Adresse 0x50, /WC = GND), I2C1 PB6/PB7, Pull-ups R22/R23 4,7 kOhm |
+| K1-K4 | Omron G5Q-1 DC12 | SPDT; Kontakt NO 5 A / NC 3 A bei 30 V DC (Herstellerangabe, kein Kartennachweis) |
+| F1 | Littelfuse 1812L075/33DR | PPTC 0,75 A hold / 1,5 A trip, 33 V, max. Fehlerstrom 20 A |
+| D1 | SM6T27CA | TVS am Eingang hinter F1 |
+| D2 | PMEG10020AELP | Verpolschutz |
+| D3 | PESD2CANFD24V-T | CAN-ESD |
+| L2 | ACT45B-510-2P | CAN-Gleichtaktdrossel |
+| J1 | WAGO 2601-1102 | Versorgung: 1 = +12 V, 2 = GND |
+| J2-J5 | WAGO 2601-1103 | je Kanal: 1 = NO, 2 = NC, 3 = COM |
+| J7/J8 | Amphenol RJHSE5380 | VE.Can: Pin 7 = CAN-H, Pin 8 = CAN-L, Pin 3 = GND |
+| JP1 + R7 | Loetbruecke + 120 Ohm | CAN-Terminierung, Werkseinstellung offen |
+
+### Voraussetzungen an die Versorgung (offen, vom Anwender festzulegen)
+
+- F1 ist fuer hoechstens 33 V und 20 A Fehlerstrom spezifiziert. Eine niederohmige Batterie kann im Kurzschluss deutlich mehr liefern. **Die Karte muss deshalb extern abgesichert oder strombegrenzt versorgt werden** (z. B. Flachsicherung 1-2 A in der Zuleitung), sodass der Fehlerstrom an F1 unter 20 A bleibt.
+- Spannungen ueber 33 V an F1 (z. B. Load-Dump ohne zentrale Begrenzung) sind nicht abgedeckt; D1 begrenzt nur kurze Transienten.
+- Dauerfehler "D1 leitend": F1 loest aus und begrenzt; das Verhalten bei hoher Umgebungstemperatur ist am Muster zu pruefen.
+
+### Pinbelegung MCU
+
+Die Tabelle "Pinbelegung MCU" in der Historie ist weiterhin gueltig (inkl. I2C1 PB6/PB7 fuer U5).
+
+### Fertigungsanforderungen (in die Bestellung uebernehmen)
+
+- **J6 (Tag-Connect TC2030):** Vias in den Pads 1-4 gefuellt und metallisch verschlossen (VIPPO, IPC-4761 Typ VII). Ohne ebene Pads keine sichere Pogo-Kontaktierung.
+- **U1 (LM5166, Thermalpad):** 6 Vias 0,3 mm im Pad; mit dem Bestuecker Lotabfluss/Pastenfenster klaeren, bevorzugt gefuellt/verschlossen (Typ VII) oder Tenting auf der Unterseite.
+- Unter Y1 sind Leiterbahnen und Vias per Sperrflaechen (Y1_keepout_F/B) ausgeschlossen; Massefuellung ist erlaubt.
+
+### Inhalt
 
 | Datei / Ordner | Inhalt |
 |---|---|
-| can_relay_card.kicad_sch | Schaltplan (1 Blatt, A2) |
-| can_relay_card.kicad_pcb | Layout 108 x 58,2 mm, 2 Lagen, 4x M3, geroutet, GND-Flaechen F.Cu/B.Cu gefuellt und gespeichert |
-| can_relay_card.kicad_pro | Netzklassen mit Zuordnungsmustern (Relay, Power12V, Supply) |
-| can_relay_card.kicad_dru | Zusatzregeln (siehe unten) |
-| can_relay_card_schaltplan.pdf | Schaltplan-Export aus KiCad 10 |
-| can_relay_card.kicad_sym / .pretty / 3dmodels | Projektbibliotheken (Footprints z. T. aus CAN_LED_Dimmer) |
-| REGULATOR_REV04.md, rev04_validation/ | Reglerkorrekturen Rev 0.4 mit Nachweisen (DRC/ERC, Kennlinien, Ansichten) |
-| tools/ | Migrationsskripte Rev 0.4 (nicht unbesehen erneut ausfuehren) |
-| docs/reviews/review_1 ... review_3/ | Historische Reviews mit ihren Auswertungen und Referenzen |
-| backups/before_rev04/, before_rev05/ | Sicherungen der Staende vor Rev 0.4 bzw. 0.5 (Rev 0.5 zusaetzlich im Git-Verlauf) |
-| rev05_validation/ | DRC Rev 0.5 |
-| rev06_validation/ | DRC und Netzliste Rev 0.6 |
-| rev07_validation/ | DRC und Netzliste Rev 0.7 |
+| can_relay_card.kicad_sch / .kicad_pcb / .kicad_pro / .kicad_dru | Schaltplan, Layout, Projekt- und Zusatzregeln |
+| can_relay_card.kicad_sym / .pretty / 3dmodels | Projektbibliotheken |
+| LAYOUT_REVIEW_REV09_2026-11-29.md, layout_review_2026-11-29/ | Review zu Rev 0.9 |
+| REGULATOR_REV04.md, rev04_validation/ | Reglerauslegung mit Nachweisen |
+| revNN_validation/ | DRC/ERC/Netzlisten der jeweiligen Staende |
+| docs/reviews/ | Fruehere Reviews |
+
+## Rev 0.10 – Umsetzung Layoutreview Rev 0.9 (30.11.2026)
+
+Vorheriger Stand: Rev 0.9 (Commit `0c78b80`). Pruefprotokoll: `rev10_validation/`.
+
+- **Quarz Y1:** 270 Grad gedreht und naeher an U3. OSC_OUT laeuft direkt (ca. 4 mm) von Y1.3 auf PH1, OSC_IN um die Oberseite des Quarzes zu PH0; beide nur auf F.Cu, ohne Vias. C14 direkt neben Y1.1, C15 direkt unter Y1.3, beide mit eigenem GND-Via. Gesamte Oszillatorkupferlaenge 22,4 mm (vorher 44 mm, mit 2 Vias).
+- Unter Y1 keine fremden Bahnen mehr (I2C_SCL und +5V entfernt); Sperrflaechen auf beiden Lagen verhindern erneutes Umrouten. C10 (VREF+) und C13 (NRST) neu platziert, U3-Massepin 8 mit Via unter dem Gehaeuse. HB/ERR-LEDs (D4/D13, R5/R21) in den freien Bereich unter den Quarz verlegt.
+- **CAN:** CANH/CANL als Paar neu geroutet. Hauptstrang auf F.Cu in festem Abstand von L2 ueber D3 bis zur Terminierung JP1/R7 (jetzt am Ende des Strangs). J7 und J8 sind jeweils ueber ein Paar auf B.Cu angebunden; der Lagenwechsel erfolgt fuer beide Adern gemeinsam direkt am Strang. Eine Kreuzung ist unvermeidbar, weil beide Buchsen dieselbe Pinreihenfolge haben – sie liegt damit in den Lagenwechseln. CANH_T/CANL_T von U4 zu L2 als kurzes Paar auf F.Cu (6,9 / 9,7 mm). R8/C19 (Schirm-RC) neben J8, C18 links von U4.
+- **Eingang:** D1 sitzt jetzt direkt zwischen F1 und J1 (VIN_F: F1 -> D1 -> D2). D1-GND ueber zwei Vias (0,6-mm-Anschluss) ca. 8 mm vom GND-Pin von J1 entfernt (vorher ca. 18 mm). H3 an die frei gewordene Stelle verlegt.
+- I2C-Wege kuerzer (SCL ca. 32 mm, SDA ca. 26 mm; vorher ca. 51/47 mm).
+- Schaltplan/PCB-Felder synchronisiert (F1 Datasheet, U5 Description).
+- Unveraendert: Reglerblock, Relais, Kontaktbahnen, Klemmen.
+- Offen (bewusst nicht umgesetzt): thermische Punkte aus dem Review; F1-Abstimmung auf die reale Versorgung (siehe oben).
+
+# Historie (fruehere Staende, nicht mehr gueltig)
 
 ## Rev 0.9 – Polyfuse, Breite 100 mm, Konfigurations-EEPROM (29.11.2026)
 
@@ -109,7 +163,7 @@ Sicherung des vorherigen Stands: `backups/before_rev05/`. Pruefprotokoll: `rev05
 - Masse von C2 geht direkt in die unteren EP-Laschen; RT (Pin 5, PFM) hat nur noch seinen eigenen kurzen Stich zum EP.
 - C1 0,7 mm naeher an U1. C4 ueber U2 (Eingang direkt an U2-IN).
 - Rueckweg auf F.Cu von den Ausgangskondensatoren zum EP (Rasterweg durch Kupfer): C20 41,6 -> 5,4 mm, C3 29,1 -> 8,8 mm.
-- SW-Leitung ca. 3,1 mm (vorher 2,7 mm), bedingt durch die gedrehte Spule.
+- SW-Leitung ca. 3,1 mm Luftlinie Pad-Pad (vorher 2,7 mm), bedingt durch die gedrehte Spule. Summe der vier SW-Segmente laut Review Rev 0.9: 4,76 mm.
 - DRC mit gefuellten Zonen: 0 Verstoesse, 0 offene Verbindungen. Alle Segmente in 0/45/90 Grad.
 
 ## Einsatzannahmen (aus Projektkontext; offen = nicht festgelegt)

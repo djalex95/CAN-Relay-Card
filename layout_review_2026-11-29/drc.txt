@@ -1,0 +1,24 @@
+** Drc report for can_relay_card.kicad_pcb **
+** Created on 2026-11-29T23:38:40 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 2 Footprint errors **
+[footprint_symbol_field_mismatch]: Feld "Datasheet" weicht ab (PCB: "https://www.littelfuse.com/products/fuses-overcurrent-protection/polyswitch-resettable-pptc-devices/surface-mount-polyswitch-resettable-pptc-devices/1812l", Schaltplan: "")
+    Local override; warning
+    @(110.8000 mm, 138.0000 mm): Footprint F1
+[footprint_symbol_field_mismatch]: Feld "Description" weicht ab (PCB: "", Schaltplan: "I2C-EEPROM 4 kbit fuer Konfigurationsdaten (wie CAN LED Dimmer), Adresse 0x50")
+    Local override; warning
+    @(140.0000 mm, 121.5000 mm): Footprint U5
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,2444 @@
+DATA SHEET
+www.onsemi.com
+©  Semiconductor Components Industries, LLC, 2018
+December, 2025 − Rev. 7
+1 Publication Order Number:
+NCP730/D
+LDO Regulator, 150 mA,
+38/C8201V, 1 /C0109A IQ, with PG
+NCP730
+The NCP730 device is based on unique combination of features −
+very low quiescent current, fast transient response and high input and
+output voltage ranges. The NCP730 is CMOS LDO regulator designed
+for up to 38 V input voltage and 150 mA output current. Quiescent
+current of only 1 /C0109A makes this device ideal solution for battery −
+powered, always-on systems. Several fixed output voltage versions
+are available as well as the adjustable version.
+The device (version B) implements power good circuit (PG) which
+indicates that output voltage is in regulation. This signal could be used
+for power sequencing or as a microcontroller reset.
+Internal short circuit and over temperature protections saves the
+device against overload conditions.
+Features
+• Operating Input V oltage Range: 2.7 V to 38 V
+• Output V oltage:
+♦ 1.2 V to 24 V (FIX)
+♦ 1.2 V to 37 V (ADJ)
+• Capable of Sourcing 200 mA Peak Output Current
+• Very Low Quiescent Current: 1 /C0109A typ.
+• Low Dropout: 290 mV typ. at 150 mA, 3.3 V Version
+• Output V oltage Accuracy ±1%
+• Power Good Output (Version B)
+• Stable with Small 1 /C0109F Ceramic Capacitors
+• Built-in Soft Start Circuit to Suppress Inrush Current
+• Over-Current and Thermal Shutdown Protections
+• Available in Small TSOP-5 and WDFN6 (2x2) Packages
+• These Devices are Pb-Free and are RoHS Compliant
+Typical Applications
+• Battery Power Tools and Equipment
+• Home Automation
+• RF Devices
+• Metering
+• Remote Control Devices
+• White Goods
+TSOP-5
+SN SUFFIX
+CASE 483
+MARKING DIAGRAMS
+PIN ASSIGNMENTS
+See detailed ordering and shipping information on page 29 of
+this data sheet.
+ORDERING INFORMATION
+1
+5
+WDFN6 (2x2)
+MT SUFFIX
+CASE 511BR
+1
+5
+XXXAYW/C0071
+/C0071
+XXX = Specific Device Code
+A = Assembly Location
+Y = Year
+W = Work Week
+/C0071 = Pb-Free Package
+XX = Specific Device Code
+M = Date Code
+XX M
+1
+(Note: Microdot may be in either location)
+WDFN6 (2x2)
+6   IN
+5   NC/PG
+4   EN
+OUT   1
+NC/ADJ   2
+GND   3
+EP
+CASE511BR
+(Top Views)
+1
+TSOP-5
+NC/ADJ/PG
+GND
+IN
+EN
+OUT5
+4
+1
+2
+3
+CASE 483
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+2
+TYPICAL APPLICATION SCHEMATICS
+VOUT /C0043 VADJ /C0064 /C04661 /C0041 R1R2/C0467/C0041 IADJ /C0064 R1
+Figure 1. Fixed Output Voltage Application (No PG) Figure 2. Adjustable Output Voltage Application (No PG)
+Figure 3. Fixed Output Voltage Application with PG Figure 4. Adjustable Output Voltage Application with PG
+NCP730B 5.0V
+NCP730A 5.0V
+TSOP-5 / WDFN-6
+IN
+EN
+OUT
+NCGND
+COUT
+1/C0109F
+CIN
+1/C0109F
+OFF
+ON
+VIN=6−38V VOUT=5.0V
+NCP730A ADJ
+OUT
+ADJGND
+COUT
+1/C0109F
+CIN
+1/C0109F
+OFF
+ON
+VOUT=5V
+R1
+2M4
+R2
+750k
+IN
+EN
+OUT
+NC
+GND
+COUT
+1/C0109F
+CIN
+1/C0109F
+OFF
+ON
+PG
+RPG
+100k
+1.2V
+PG
+VOUT=5.0V
+CFF
+1nF
+VIN=6−38V
+VIN=6−38V
+NCP730B ADJ
+Only WDFN-6
+OUT
+ADJ
+GND
+COUT
+1/C0109FCIN1/C0109F
+OFF
+ON
+VOUT=5V
+R1
+2M4
+R2
+750k
+1.2V
+CFF
+1nF
+VIN=6−38V
+PG
+RPG
+100k
+PG
+IN
+EN
+IN
+EN
+TSOP-5 / WDFN-6
+TSOP-5 / WDFN-6
+Figure 5. Internal Block Diagram
+EA
+IN
+EN
+OUT
+GND
+0.9 V THERMALSHUTDOWN
+PG
+93% of VREF
+DEGLITCH
+DELAY TMR
+RADJ2
+RADJ1
+VFB =1.2V
+V−REFERENCE
+IEN−PU = 300nA
+AND SOFT−START
+VCCEN
+1.95 V
+Enable
+UVLO
+UVLO Comparator
+EN Comparator
+PG Comparator
+VREF
+1.2V
+ADJ
+Note: Blue objects are valid for ADJ version
+Green objects are valid for FIX version
+Brown objects are valid for B version (with PG)
+Current limit
+NC
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+3
+PIN DESCRIPTION − TSOP-5 package
+Pin No. Pin Name Description
+1 IN Power supply input pin.
+2 GND Ground pin.
+3 EN Enable input pin (high − enabled, low − disabled). If this pin is connected to IN pin or if it is left 
+unconnected (pull-up resistor is not required) the device is enabled.
+4 ADJ/PG/NC ADJ (ADJ device version only):
+  • Adjust input pin. Could be connected to the output resistor divider or to the output pin directly.
+PG (FIX device versions with PG functionality):
+  • Power good output pin. High level for power ok, low level for fail. If not used, could be left 
+unconnected or shorted to GND.
+NC (FIX device versions without PG functionality):
+  • Not internally connected. This pin can be tied to the ground plane to improve thermal dissipation.
+5 OUT Output pin.
+PIN DESCRIPTION − WDFN-6 package
+Pin No. Pin Name Description
+1 OUT Output pin.
+2 NC/ADJ ADJ (ADJ device version only):
+  • Adjust input pin. Could be connected to the output resistor divider or to the output pin directly.
+NC (all FIX device versions):
+  • Not internally connected. This pin can be tied to the ground plane to improve thermal dissipation.
+3 GND Ground pin.
+4 EN Enable input pin (high − enabled, low − disabled). If this pin is connected to IN pin or if it is left 
+unconnected (pull-up resistor is not required) the device is enabled.
+5 NC/PG PG (ADJ/FIX device versions with PG functionality):
+  • Power good output pin. High level for power ok, low level for fail. If not used, could be left 
+unconnected or shorted to GND.
+NC (ADJ/FIX device versions without PG functionality):
+  • Not internally connected. This pin can be tied to the ground plane to improve thermal dissipation.
+6 IN Power supply input pin.
+EP EPAD Exposed pad pin. Should be connected to the GND plane.
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+4
+MAXIMUM RATINGS
+Rating Symbol Value Unit
+VIN Voltage (Note 1) VIN −0.3 to 40 V
+VOUT Voltage VOUT ADJ version & FIX versions VOUT-NOM > 5.0 V:
+−0.3 to [(VIN + 0.3) or 40 V; whichever is lower]
+FIX versions VOUT-NOM ≤ 5.0 V:
+−0.3 to [(VIN + 0.3) or 6.0 V; whichever is lower]
+V
+EN Voltage VEN −0.3 to (VIN + 0.3) V
+ADJ Voltage VFB/ADJ −0.3 to 5.5 V
+PG Voltage VPG −0.3 to (VIN + 0.3) V
+Output Current IOUT Internally limited mA
+PG Current IPG 3 mA
+Maximum Junction Temperature TJ(MAX) 150 °C
+Storage Temperature TSTG −55 to 150 °C
+ESD Capability, Human Body Model (Note 2) ESDHBM 2000 V
+ESD Capability, Charged Device Model (Note 2) ESDCDM 1000 V
+Stresses exceeding those listed in the Maximum Ratings table may damage the device. If any of these limits are exceeded, device functionality
+should not be assumed, damage may occur and reliability may be affected. Operating the device outside its recommended conditions, but still
+within its maximum rated limits may not cause immediate damage. However, doing so can lead to reduced performance, unpredictable behavior,
+and potentially shorten the device’s lifespan or reliability.
+1. Refer to ELECTRICAL CHARACTERISTICS and APPLICA TION INFORMATION for Safe Operating Area.
+2. This device series incorporates ESD protection and is tested by the following methods:
+ESD Human Body Model tested per ANSI/ESDA/JEDEC JS-001, EIA/JESD22-A114
+ESD Charged Device Model tested per ANSI/ESDA/JEDEC JS-002, EIA/JESD22-C101
+THERMAL CHARACTERISTICS (Note 3)
+Characteristic Symbol WDFN6 2x2 TSOP-5 Unit
+Thermal Resistance, Junction-to-Air RthJA 67 178 °C/W
+Thermal Resistance, Junction-to-Case (top) RthJCt 89 93 °C/W
+Thermal Resistance, Junction-to-Case (bottom) RthJCb 11 N/A °C/W
+Thermal Resistance, Junction-to-Board (top) RthJBt 44 53 °C/W
+Thermal Characterization Parameter, Junction-to-Case (top) PsiJCt 4.6 18 °C/W
+Thermal Characterization Parameter, Junction-to-Board [FEM] PsiJB 44 53 °C/W
+3. Measured according to JEDEC board specification (board 1S2P, Cu layer thickness 1 oz, Cu area 650 mm2, no airflow). Detailed description
+of the board can be found in JESD51-7.
+ELECTRICAL CHARACTERISTICS (VIN = VOUT-NOM + 1 V and VIN ≥ 2.7 V, VEN = 1.2 V, IOUT = 1 mA, CIN = COUT = 1.0 /C0109F (effective
+capacitance – Note 4), TJ = −40 °C to 125 °C, ADJ tied to OUT, unless otherwise specified) (Note 5)  
+Parameter Test Conditions Symbol Min Typ Max Unit
+ Recommended Input Voltage VIN 2.7 − 38 V
+ Output Voltage Accuracy  TJ = −40 °C to +85 °C VOUT −1 − 1 %
+ TJ = −40 °C to +125 °C −1 − 2
+ ADJ Reference Voltage  ADJ version only VADJ − 1.2 − V
+ ADJ Input Current  VADJ = 1.2 V IADJ −0.1 0.01 0.1 /C0109A
+ Line Regulation  VIN = VOUT-NOM + 1 V to 38 V and VIN ≥ 2.7 V /C0068VO(/C0068VI) − − 0.2 %VOUT
+ Load Regulation  IOUT = 0.1 mA to 150 mA /C0068VO(/C0068IO) − − 0.4 %VOUT
+ Quiescent Current (version A)  VIN = VOUT-NOM + 1 V to 38 V, IOUT = 0 mA IQ − 1.3 2.5 /C0109A
+ Quiescent Current (version B)  VIN = VOUT-NOM + 1 V to 38 V, IOUT = 0 mA − 1.8 3.0
+ Ground Current  IOUT = 150 mA IGND − 325 450 /C0109A
+ Shutdown Current (Note 9)  VEN = 0 V, IOUT = 0 mA, VIN = 38 V ISHDN − 0.35 1.5 /C0109A
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+5
+ELECTRICAL CHARACTERISTICS (VIN = VOUT-NOM + 1 V and VIN ≥ 2.7 V, VEN = 1.2 V, IOUT = 1 mA, CIN = COUT = 1.0 /C0109F (effective
+capacitance – Note 4), TJ = −40 °C to 125 °C, ADJ tied to OUT, unless otherwise specified) (Note 5) (continued)
+Parameter UnitMaxTypMinSymbolTest Conditions
+ Output Current Limit  VOUT = VOUT-NOM − 100 mV IOLIM 200 280 450 mA
+ Short Circuit Current  VOUT = 0 V IOSC 200 280 450 mA
+ Dropout Voltage (Note 6)  IOUT = 150 mA VDO − 290 480 mV
+ Power Supply Ripple Rejection  VIN = VOUT-NOM + 2 V
+ IOUT = 10 mA
+ 10 Hz PSRR − 80 − dB
+ 10 kHz − 70 −
+ Power Supply Ripple Rejection  VIN = VOUT-NOM + 2 V
+ IOUT = 10 mA
+ 100 kHz PSRR − 42 − dB
+ 1 MHz − 48 −
+ Output Voltage Noise  f = 10 Hz to 100 kHz  FIX−3.3 V VN − 195 − /C0109VRMS
+ FIX−5.0 V − 240 −
+ FIX−15.0 V − 460 −
+ ADJ set to 5.0 V
+ CFF = 100 pF
+− 132 −
+ ADJ set to 5.0 V
+ CFF = 10 nF
+− 82 −
+ EN Threshold  VEN rising VEN-TH 0.7 0.9 1.05 V
+ EN Hysteresis  VEN falling VEN-HY 0.01 0.1 0.2 V
+ EN Internal Pull-up Current  VEN = 1 V, VIN = 5.5 V IEN-PU 0.01 0.3 1 /C0109A
+ EN Input Leakage Current  VEN = 30 V, VIN = 30 V IEN-LK −1 0.05 1 /C0109A
+ Start-up time (Note 7)  VOUT-NOM ≤ 3.3 V tSTART 100 250 500 /C0109s
+ VOUT-NOM > 3.3 V 300 600 1000
+ Internal UVLO Threshold  Ramp VIN up until output is turned on VIUL-TH 1.6 1.95 2.6 V
+ Internal UVLO Hysteresis  Ramp VIN down until output is turned off VIUL-HY 0.05 0.2 0.3 V
+ PG Threshold (Note 8)  VOUT falling VPG-TH 90 93 96 %
+ PG Hysteresis (Note 8)  VOUT rising VPG-HY 0.1 2 4 %
+ PG Deglitch Time (Note 8) tPG-DG 75 160 270 /C0109s
+ PG Delay Time (Note 8) tPG-DLY 120 320 600 /C0109s
+ PG Output Low Level Voltage (Note 8)  IPG = 1 mA VPG-OL − 0.2 0.4 V
+ PG Output Leakage Current (Note 8)  VPG = 30 V IPG-LK − 0.01 1 /C0109A
+ Thermal Shutdown Temperature  Temperature rising from TJ = +25 °C TSD − 165 − °C
+ Thermal Shutdown Hysteresis  Temperature falling from TSD TSDH − 20 − °C
+Product parametric performance is indicated in the Electrical Characteristics for the listed test conditions, unless otherwise noted. Product
+performance may not be indicated by the Electrical Characteristics if operated under different conditions.
+4. Effective capacitance, including the effect of DC bias, tolerance and temperature. See the Application Information section fo r more
+information.
+5. Performance guaranteed over the indicated operating temperature range by design and/or characterization. Production tested at TA = 25°C.
+Low duty cycle pulse techniques are used during the testing to maintain the junction temperature as close to ambient as possible.
+6. Dropout measured when the output voltage falls 100 mV below the nominal output voltage. Limits are valid for all voltage vers ions with
+nominal output voltage higher than or equal to 2.5 V. For lower output voltage versions the dropout test is not applied because the input voltage
+during the test would fall below the minimum input voltage 2.7 V.
+7. Startup time is the time from EN assertion to point when output voltage is equal to 95% of V OUT-NOM.
+8. Applicable only to version B (device option with power good output). PG threshold and PG hysteresis are expressed in percentage of nominal
+output voltage.
+9. Shutdown current includes EN Internal Pull-up Current.
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+6
+TYPICAL CHARACTERISTICS
+VIN = VOUT-NOM + 1 V and VIN ≥ 2.7 V, VEN = 1.2 V, IOUT = 1 mA, COUT = 1.0 /C0109F, ADJ tied to OUT, TJ = 25 °C, unless otherwise specified
+-2.0%
+-1.5%
+-1.0%
+-0.5%
+0.0%
+0.5%
+1.0%
+1.5%
+2.0%
+-40 -20 0 20 40 60 80 100
+OUTPUT VOLTAGE, V OUT (V)
+JUNCTION TEMPERATURE, TJ (°C)
+120
+High limit
+Low limit
+VIN = (VOUT-NOM + 1 V) to 38 V, VIN ≥ 2.7 V
+IOUT = 1 to 150 mA
+VOUT-NOM = 1.2 V
+VOUT-NOM = 5 VVOUT-NOM = 15 V
+Figure 6. Output Voltage vs. Temperature Figure 7. Ground Current vs. Load 
+(NCP730-5.0V, Version-B)
+Figure 8. Quiescent Current vs. Temperature
+(Version-A)
+Figure 9. Quiescent Current vs. Temperature
+(Version-B)
+0.60
+0.65
+0.70
+0.75
+0.80
+0.85
+0.90
+0.95
+1.00
+1.10
+1.05
+-40 -20 0 20 40 60 80 100
+ENABLE THRESHOLD VOLTAGE, VEN -TH (V)
+JUNCTION TEMPERATURE, TJ (°C)
+120
+High limit
+Low limit
+Figure 10. Shutdown Current vs. Temperature Figure 11. Enable Threshold Voltage vs.
+Temperature
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+1.4
+1.6
+-40 -20 0 20 40 60 80 100
+SHUTDOWN CURRENT, ISHDN ( μA)
+JUNCTION TEMPERATURE, T J (°C)
+120
+VIN = 38 V
+VEN = 0 V
+Note:
+Shutdown current is measured at IN pin
+and includes EN pin pull-up current.
+High limit
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+7
+TYPICAL CHARACTERISTICS
+VIN = VOUT-NOM + 1 V and VIN ≥ 2.7 V, VEN = 1.2 V, IOUT = 1 mA, COUT = 1.0 /C0109F, ADJ tied to OUT, TJ = 25 °C, unless otherwise specified
+Figure 12. Enable Internal Pull-Up Current vs.
+Temperature
+Figure 13. ADJ Input Current vs. Temperature
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+1.4
+1.6
+-40 -20 0 20 40 60 80 100
+ENABLE PULL‐UP CURRENT, I EN‐PU ( μA)
+TEMPERATURE (°C)
+120
+VEN = 1 V
+0.00
+0.02
+0.04
+0.06
+0.08
+0.10
+-40 -20 0 20 40 60 80 100
+ADJ INPUT CURRENT, IADJ (μA)
+TEMPERATURE (°C)
+120
+High limit
+High limit
+0
+50
+100
+150
+200
+250
+300
+350
+400
+450
+500
+-40 -20 0 20 40 60 80 100
+DROPOUT VOLTAGE, VDROP (mV)
+JUNCTION TEMPERATURE, TJ (°C)
+120
+VOUT = VOUT‐NOM - 100 mV
+IOUT = 150 mA
+All output voltage versions
+High limit
+Figure 14. Dropout Voltage vs. Temperature Figure 15. Dropout Voltage vs. Output Current
+(all VOUT device options)
+Figure 16. Dropout Voltage vs. Output Current (log)
+(all VOUT device options)
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+8
+TYPICAL CHARACTERISTICS
+VIN = VOUT-NOM + 1 V and VIN ≥ 2.7 V, VEN = 1.2 V, IOUT = 1 mA, COUT = 1.0 /C0109F, ADJ tied to OUT, TJ = 25 °C, unless otherwise specified
+ 
+ 
+ 
+ 
+C1: VIN 1.0 V/div 20.0 /C0109s/div
+C2: VOUT (ac) 50 mV/div
+C4: IOUT 100 mA/div
+C1: VIN 2.0 V/div 20.0 /C0109s/div
+C2: VOUT (ac) 50 mV/div
+C4: IOUT 100 mA/div
+VIN
+IOUT
+VOUT
+4.3 V
+1 mA
+150 mA
+3.3 V
+-120 mV
++58 mV
+8.3 V
+1 mA
+150 mA
+3.3 V
+-115 mV
++55 mV
+VIN
+IOUT
+VOUT
+C1: VIN 10.0 V/div 20.0 /C0109s/div
+C2: VOUT (ac) 50 mV/div
+C4: IOUT 100 mA/div
+C1: VIN 1.0 V/div 50.0 /C0109s/div
+C2: VOUT (ac) 50 mV/div
+C4: IOUT 100 mA/div
+VIN
+IOUT
+VOUT
+38.0 V
+1 mA
+150 mA
+3.3 V
+-120mV
++58 mV
+4.3 V
+1 mA
+150 mA
+3.3 V
+-60 mV
++37 mV
+VIN
+IOUT
+VOUT
+C1: VIN 1.0 V/div 50.0 /C0109s/div
+C2: VOUT (ac) 50 mV/div
+C4: IOUT 100 mA/div
+C1: VIN 5.0 V/div 20.0 /C0109s/div
+C2: VOUT (ac) 50 mV/div
+C4: IOUT 100 mA/div
+VIN
+IOUT
+VOUT
+4.3 V
+1 mA
+150 mA
+3.3 V
+-50 mV
++30 mV
+6.0 V
+1 mA
+150 mA
+5.0 V
+-115 mV
++55 mV
+VIN
+IOUT
+VOUT
+Figure 17. Load Transient − NCP730−3.3 V,
+COUT = 1 /C0109F
+Figure 18. Load Transient − NCP730−3.3 V,
+COUT = 1 /C0109F
+Figure 19. Load Transient − NCP730−3.3 V,
+COUT = 1 /C0109F
+Figure 20. Load Transient − NCP730−3.3 V,
+COUT = 10 /C0109F
+Figure 21. Load Transient − NCP730−3.3 V,
+COUT = 22 /C0109F
+Figure 22. Load Transient − NCP730−5.0 V,
+COUT = 1 /C0109F
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+9
+TYPICAL CHARACTERISTICS
+VIN = VOUT-NOM + 1 V and VIN ≥ 2.7 V, VEN = 1.2 V, IOUT = 1 mA, COUT = 1.0 /C0109F, ADJ tied to OUT, TJ = 25 °C, unless otherwise specified
+ 
+ 
+C1: VIN 10.0 V/div 20.0 /C0109s/div
+C2: VOUT (ac) 50 mV/div
+C4: IOUT 100 mA/div
+C1: VIN 5.0 V/div 50.0 /C0109s/div
+C2: VOUT (ac) 50 mV/div
+C4: IOUT 100 mA/div
+VIN
+IOUT
+VOUT
+38.0 V
+1 mA
+150 mA
+5.0 V
+-112 mV
++48 mV
+6.0 V
+1 mA
+150 mA
+5.0 V
+-60mV
++36 mV
+VIN
+IOUT
+VOUT
+C1: VIN 5.0 V/div 50.0 /C0109s/div
+C2: VOUT (ac) 50 mV/div
+C4: IOUT 100 mA/div
+C1: VIN 10.0 V/div 20.0 /C0109s/div
+C2: VOUT (ac) 100 mV/div
+C4: IOUT 100 mA/div
+VIN
+IOUT
+VOUT
+6.0 V
+1 mA
+150 mA
+5.0 V
+-53 mV
++34 mV
+15.5 V
+1 mA
+150 mA
+15.0 V
+-120 mV
++55 mV
+VIN
+IOUT
+VOUT
+C1: VIN 10.0 V/div 20.0 /C0109s/div
+C2: VOUT (ac) 100 mV/div
+C4: IOUT 100 mA/div
+C1: VIN 10.0 V/div 50.0 /C0109s/div
+C2: VOUT (ac) 50 mV/div
+C4: IOUT 100 mA/div
+VIN
+IOUT
+VOUT
+38.0 V
+1 mA
+150 mA
+15.0 V
+-110 mV
++50 mV
+15.5 V
+1 mA
+150 mA
+15.0 V
+-105 mV
++40 mV
+VIN
+IOUT
+VOUT
+Figure 23. Load Transient − NCP730−5.0 V,
+COUT = 1 /C0109F
+Figure 24. Load Transient − NCP730−5.0 V,
+COUT = 10 /C0109F
+Figure 25. Load Transient − NCP730−5.0 V,
+COUT = 22 /C0109F
+Figure 26. Load Transient − NCP730−15.0 V,
+COUT = 1 /C0109F
+Figure 27. Load Transient − NCP730−15.0 V,
+COUT = 1 /C0109F
+Figure 28. Load Transient − NCP730−15.0 V,
+COUT = 10 /C0109F
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+10
+TYPICAL CHARACTERISTICS
+VIN = VOUT-NOM + 1 V and VIN ≥ 2.7 V, VEN = 1.2 V, IOUT = 1 mA, COUT = 1.0 /C0109F, ADJ tied to OUT, TJ = 25 °C, unless otherwise specified
+Figure 29. Load Transient − NCP730−15.0 V,
+COUT = 22 /C0109F
+Figure 30. Load Transient − NCP730−15.0 V,
+COUT = 50 /C0109F
+C1: VIN 10.0 V/div 50.0 /C0109s/div
+C2: VOUT (ac) 50 mV/div
+C4: IOUT 100 mA/div
+C1: VIN 10.0 V/div 100.0 /C0109s/div
+C2: VOUT (ac) 20 mV/div
+C4: IOUT 100 mA/div
+VIN
+IOUT
+VOUT
+15.5 V
+1 mA
+150 mA
+15.0 V
+-98 mV
++45 mV
+15.5 V
+1 mA
+150 mA
+15.0 V
+-44 mV
++16 mV
+VIN
+IOUT
+VOUT
+Figure 31. Line Transient − NCP730−3.3 V Figure 32. Line Transient − NCP730−3.3 V
+Figure 33. Line Transient − NCP730−3.3 V Figure 34. Line Transient − NCP730−3.3 V
+C1: V 2.0 V/div 50.0 μs/divIN
+C2: VOUT (ac) 5 mV/div
+VIN
+I= 1 mA
+C
+OUT
+= 1OUT Fμ
+VOUT
+4.3 V
+3.3 V
+-2.5 mV
++3.5  mV
+5.3 V
+-3 mV
++2 mV
+C1: V 2.0 V/div 10.0 μs/divIN
+C2: VOUT (ac) 10 mV/div
+VIN
+I= 1 00mA
+C
+OUT
+= 1OUT Fμ
+VOUT
+4.3 V
+3.3V
+-6 mV
++9.5 mV
+5.3 V
+-8 mV
++7 mV
+C1: V 2.0 V/div 50.0 μs/divIN
+C2: VOUT (ac) 5 mV/div
+VIN
+I= 1 mA
+COUT = 1
+OUT
+Fμ
+VOUT
+8.3 V
+3.3 V
+-1 mV
++1 mV
+9.3 V
+-1 mV
++1 mV
+C1: V 2.0 V/div 10.0 μs/divIN
+C2: VOUT (ac) 10 mV/div
+VIN
+VOUT
+8.3 V
+3.3 V
+-2 mV
++2 mV
+9.3 V
+-2 mV
++2 mV
+I= 1 00mA
+COUT= 1
+OUT
+Fμ
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+11
+TYPICAL CHARACTERISTICS
+VIN = VOUT-NOM + 1 V and VIN ≥ 2.7 V, VEN = 1.2 V, IOUT = 1 mA, COUT = 1.0 /C0109F, ADJ tied to OUT, TJ = 25 °C, unless otherwise specified
+Figure 35. Line Transient − NCP730−3.3 V Figure 36. Line Transient − NCP730−3.3 V
+Figure 37. Line Transient − NCP730−3.3 V Figure 38. Line Transient − NCP730−3.3 V
+Figure 39. Output Short (1 ms) −
+NCP730−ADJ−1.2 V
+Figure 40. Output Short (20 ms) −
+NCP730−ADJ−1.2 V
+C1: V 2.0 V/div 200.0 μs/divIN
+C2: VOUT (ac) 1 mV/div
+C1: V 2.0 V/div 50.0 μs/divIN
+C2: VOUT (ac) 1 mV/div
+VIN
+I= 1 mAOUT
+COUT = 47 μF
+VOUT
+4.3 V
+3.3 V
+-0.2 mV
++0.2 mV
+5.3 V
+-0.2 mV
++0.2 mV
+VIN
+I= 1 00 mAOUT
+COUT = 47 μF
+VOUT
+4.3 V
+3.3 V
+-0.5 mV
++0.7 mV
+5.3 V
+-0.7 mV
++0.6 mV
+C1: V 2.0 V/div 20 0.0 μs/divIN
+C2: VOUT (ac) 1 mV/div
+C1: V 2.0 V/div 50.0 μs/divIN
+C2: VOUT (ac) 1 mV/div
+VIN
+I= 1 mA
+COUT = 47μF
+OUT
+VOUT
+8.3 V
+3.3 V
+-0.1 mV
++0.1 mV
+9.3 V
+-0.1 mV
++0.2 mV
+VIN
+I= 1 00mA
+COUT= 47 μF
+OUT
+VOUT
+8.3 V
+3.3 V
+-0.4 mV
++0.2 mV
+9.3 V
+-0.2 mV
++0.4 mV
+C1: V 5.0 V/div 200.0 μs/divIN
+C2: VOUT 500 mV/div
+C3: VOUT 200 mA/div
+C1: V 5.0 V/div 5.0 ms/divIN
+C2: VOUT 500 mV/div
+C3: VOUT 200 mA/div
+V = 38 V <- worst conditionIN
+IOUT
+VOUT Not shorted
+Shorted => 0 V
+I is limited to IOUT level and slowly goes
+down because TJ rises and IOSCis TJ dependent
+OSC
+IOUT
+VOUT Not shorted
+Shorted => 0 V
+I is limited to IOUT level and turned
+on/off because of thermal shutdown
+OSC
+V = 38 V <- worst conditionIN
+C discharge
+current peak
+OUT
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+12
+TYPICAL CHARACTERISTICS
+VIN = VOUT−NOM + 1 V and VIN ≥ 2.7 V, VEN = 1.2 V, IOUT = 1 mA, COUT = 1.0 /C0109F, ADJ tied to OUT, TJ = 25 °C, unless otherwise specified
+Figure 41. PSRR − NCP730−3.3 V, COUT = 1 /C0109F,
+IOUT = 10 mA
+Figure 42. PSRR − NCP730−3.3 V, COUT = 1 /C0109F,
+IOUT = 100 mA
+Figure 43. PSRR − NCP730−3.3 V, VIN = 4.3 V,
+IOUT = 100 mA
+Figure 44. PSRR − NCP730−3.3 V, VIN = 8.3 V,
+IOUT = 100 mA
+Figure 45. Noise – FIX − 5.0 V, IOUT = 1 mA,
+COUT = 1 /C0109F, Different VIN
+Figure 46. Noise – FIX − 5.0 V, COUT = 1 /C0109F,
+Different IOUT
+Io=1mA Io=10mA Io=150mA
+Rms Noise Value (10Hz - 100kHz) 230.6 240.2 226.3
+Rms Noise Value (10Hz - 1MHz) 231.1 251.9 272.7
+Rms Noise Value (10Hz - 100kHz) 46.1 48.0 45.3
+Rms Noise Value (10Hz - 1MHz) 46.2 50.4 54.5
+Vi=6V Vi=12V Vi=36V
+Rms Noise Value (10Hz - 100kHz) 229.1 230.6 225.2
+R
+Vrms
+ms Noise Value (10Hz - 1MHz) 229.5 231.1 225.7
+Rms Noise Value (10Hz - 100kHz) 45.8 46.1 45.0
+Rms Noise Value (10Hz - 1MHz) 45.9 46.2 45.1
+/C0109
+Vrms/C0109
+Vrms/V/C0109
+Vrms/V/C0109
+Vrms/C0109
+Vrms/C0109
+Vrms/V/C0109
+Vrms/V/C0109
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+13
+TYPICAL CHARACTERISTICS
+VIN = VOUT-NOM + 1 V and VIN ≥ 2.7 V, VEN = 1.2 V, IOUT = 1 mA, COUT = 1.0 /C0109F, ADJ tied to OUT, TJ = 25 °C, unless otherwise specified
+Figure 47. Noise – FIX − 5.0 V, 
+COUT = 1 /C0109F + 10 /C0109F, Different IOUT
+Figure 48. Noise – FIX − 5.0 V, 
+COUT = 1 /C0109F + 50 /C0109F, Different IOUT
+Figure 49. Noise – FIX − 5.0 V, IOUT = 10 mA,
+Different COUT
+Figure 50. Noise – FIX − 5.0 V, IOUT = 150 mA,
+Different COUT
+Io=1mA Io=10mA Io=150mA
+Rms Noise Value (10Hz - 100kHz) 219.8 239.5 259.1
+Rms Noise Value (10Hz - 1MHz) 219.9 239.8 263.9
+Rms Noise Value (10Hz - 100kHz) 44.0 47.9 51.8
+Rms Noise Value (10Hz - 1MHz) 44.0 48.0 52.8
+Io=1mA Io=10mA Io=25mA Io=50mA Io=150mA
+Rms Noise Value (10Hz - 100kHz) 189.2 222.2 229.0 235.1 240.7
+Rms Noise Value (10Hz - 1MHz) 189.3 222.4 229.2 235.3 241.0
+Rms Noise Value (10Hz - 100kHz) 37.8 44.4 45.8 47.0 48.1
+Rms Noise Value (10Hz - 1MHz) 37.9 44.5 45.8 47.1 48.2
+Co=1u Co=1u+10u Co=1u+50u
+Rms Noise Value (10Hz - 100kHz) 240.2 239.5 222.2
+Rms Noise Value (10Hz - 1MHz) 251.9 239.8 222.4
+Rms Noise Value (10Hz - 100kHz) 48.0 47.9 44.4
+Rms Noise Value (10Hz - 1MHz) 50.4 48.0 44.5
+Co=1u Co=1u+10u Co=1u+50u
+Rms Noise Value (10Hz - 100kHz) 226.3 259.1 240.7
+Rms Noise Value (10Hz - 1MHz) 272.7 263.9 241.0
+Rms Noise Value (10Hz - 100kHz) 45.3 51.8 48.1
+Rms Noise Value (10Hz - 1MHz) 54.5 52.8 48.2
+Vrms/C0109
+Vrms/C0109
+Vrms/V/C0109
+Vrms/V/C0109
+Vrms/C0109
+Vrms/C0109
+Vrms/V/C0109
+Vrms/V/C0109
+Vrms/C0109
+Vrms/C0109
+Vrms/V/C0109
+Vrms/V/C0109
+Vrms/C0109
+Vrms/C0109
+Vrms/V/C0109
+Vrms/V/C0109
+Figure 51. Noise – ADJ−set−5.0 V with
+Different CFF and FIX − 5.0 V
+Figure 52. Noise – FIX, IOUT = 10 mA, 
+COUT = 1 /C0109F, Different VOUT
+BMT500
+Cﬀ=10p Cﬀ=100p Cﬀ=1nF Cﬀ=10nF
+R
+Cﬀ=NA
+ms Noise Value (10Hz - 100kHz) 199.3 132.3 99.0 80.5 240.2
+Rms Noise Value (10Hz - 1MHz) 208.9 150.9 124.9 111.2 251.9
+Rms Noise Value (10Hz - 100kHz) 39.9 26.5 19.8 16.1 48.0
+Rms Noise Value (10Hz - 1MHz) 41.8 30.2 25.0 22.2 50.4
+NCP730ASNADJ-5V
+ASN330 BMT500 BMT1500
+Rms Noise Value (10Hz - 100kHz) 203.0 240.2 457.0
+Rms Noise Value (10Hz - 1MHz) 214.2 251.9 463.9
+Rms Noise Value (10Hz - 100kHz) 61.5 48.0 30.5
+Rms Noise Value (10Hz - 1MHz) 64.9 50.4 30.9
+Vrms/C0109
+Vrms/C0109
+Vrms/V/C0109
+Vrms/V/C0109
+Vrms/C0109
+Vrms/C0109
+Vrms/V/C0109
+Vrms/V/C0109
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+14
+APPLICATIONS INFORMATION
+Input Capacitor Selection (CIN)
+Input capacitor connected as close as possible is necessary
+to ensure device stability. The X7R or X5R capacitor should
+be used for reliable performance over temperature range. The
+value of the input capacitor should be 1 /C0109F or greater (max.
+value is not limited). This capacitor will provide a low
+impedance path for unwanted AC signals or noise modulated
+onto the input voltage. There is no requirement for the ESR
+of the input capacitor but it is recommended to use ceramic
+capacitor for its low ESR and ESL. A good input capacitor
+will limit the influence of input trace inductance and source
+resistance during load current changes. When a large load
+transients (like 1 mA to  150 mA) happens in the application
+the input power source of the LDO needs to provide enough
+power and the input voltage must not go below the level
+defined by this equation: VIN = VOUT-NOM + VDO otherwise
+the output voltage drop will be significantly higher (because
+LDO will enter the dropout state). In some cases when
+power supply powering the LDO has a poor load transient
+response or when there is a long connection between LDO
+and its power source then capacitance of input capacitor
+needs to be high enough to cover the LDO’s input voltage
+drop caused by load transient and maintains its value above
+the VIN = V OUT−NOM + V DO level (then C IN could be in
+range of hundreds of /C0109F).
+Output Capacitor Selection (COUT)
+The LDO requires the output capacitor connected as close
+as possible to the output and ground pins. The LDO is
+designed to remain stable with output capacitor’s effective
+capacitance in range from 1 /C0109F to 100 /C0109F and ESR from
+1 m/C0087 to 200 m /C0087. The ceramic X7R or X5R type is
+recommended due to its low capacitance variations over the
+specified temperature range and low ESR. When selecting
+the output capacitor the changes with temperature and DC
+bias voltage needs to be taken into account. Especially for
+small package size capacitors such as 0402 or smaller the
+effective capacitance drops rapidly with the applied DC bias
+voltage (refer the capacitor’s datasheet for details). Larger
+capacitance and lower ESR improves the load transient
+response and PSRR.
+Output Voltage
+NCP730 is available in two version from output voltage
+point of view. One is fixed output voltage version (FIX
+version) and the other one is adjustable output voltage
+version (ADJ version).
+The ADJ version has ADJ pin, which could be connected
+to the OUT pin directly, just to compensate voltage drop
+across the internal bond wiring and PCB traces or could be
+connected to the middle point of the output voltage resistor
+divider for adjustment. When it is connected to the OUT pin
+the output voltage of the circuit is simply the same as the
+nominal output voltage of the LDO. At this case, without
+ADJ resistor divider, the LDO should be loaded by at least
+200 nA (by the application or added pre-load resistor).
+When connected to the resistor divider the output voltage
+could be computed as the ADJ reference voltage (1.2 V)
+multiplied by the resistors divider ratio, see following
+equation.
+VOUT /C0043 VADJ /C0064 /C04661 /C0041 R1R2/C0467/C0041 IADJ /C0064 R1 (eq. 1)
+Where:
+VOUT is output voltage of the circuit with resistor divider.
+VADJ is the LDO’s ADJ reference voltage.
+IADJ is the LDO’s ADJ pin input current.
+R1 and R2 are resistors of output resistor divider.
+At the classical “old style” regulators like LM317 etc. the
+resistors where small (100 /C0087 − 10 k/C0087) to make regulator
+stable at light loads (divider was also a pre-load function).
+On NCP730, which is very low quiescent current LDO
+regulator (1 /C0109A), we need to care about current consumption
+of surrounding circuitry so we need to set the current through
+resistor divider flowing from V OUT through R1 and R2 to
+GND, as low as possible.
+On the other hand, the parasitic leakage current flowing
+into ADJ pin (I ADJ) causes V OUT voltage error (given by
+IADJ ⋅ R 1). The I ADJ is temperature dependent so it is
+changing and we cannot compensate it in application, we
+just can minimize the influence by setting of R1 value low,
+what is in opposite to maximizing its value because of
+current consumption.
+So when selecting the R1 and R2 values we need to find a
+compromise between desired V OUT error (temperature
+dependent) and total circuit quiescent current.
+If we want to simplify this task, we can say the IR2 should
+be 100-times higher than I ADJ at expected T J temperature
+range. If we chose the ratio “IR2 to IADJ” higher (for example
+more than 100 as stated before), the ΔVOUT error caused by
+IADJ change over temperature would be lower and opposite,
+if the ratio “IR2 to IADJ” is smaller, the error would be bigger.
+In limited TJ temperature range −40 °C to +85 °C the IADJ
+is about 10-times smaller than in the full temperature range
+−40 °C to +125 °C (see typical characteristics graph of IADJ
+over temperatures), so we can use bigger R1, R2 values, as
+could be seen at next examples.
+Example 1:
+Desired VOUT voltage is 5.0 V . Computed maximal TJ in
+application (based on max. power dissipation and cooling)
+is 85 °C. Than IADJ at 85 °C is about: IADJ85 = 10 nA.
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+15
+NCP730A ADJ
+OUT
+ADJGND
+COUT
+1/C0109F
+VOUT =5V
+R1
+3.76 M/C0087
+R2
+1.2 M/C0087
+IADJ
+10nA
+IR2
+1uA
+IR1
+1.01uA
+VOUT
+5V
+VR2=VADJ
+1.2V
+Figure 53. ADJ Output Voltage Schematic − Example 1
+We chose:
+IR2 /C0043 100 /C0064 IADJ85 /C0043 100 /C0064 10E−9 /C0043 1 /C0109A
+Then:
+R1 /C0043 VR1IR1 /C0043 VOUT /C0042 VR2IADJ85 /C0041 IR2 /C0043 5 /C0042 1.210E−9 /C0041 1E−6
+R2 /C0043
+VR2
+IR2
+/C0043 1.21E−6 /C0043 1.2 M/C0087
+/C0043 3.81.01E−6 /C0043 3.762 M/C0087
+Verification:
+For low temperature (TJ = 25 °C) the IADJ25 = 1 nA:
+VOUT /C0043 VADJ /C0064 /C04661 /C0041 R1R2/C0467/C0041 IADJ /C0064 R1
+VOUT /C0043 1.2 /C0064 /C04661 /C0041 3.762E61.2E6 /C0467 /C0041 1E−9 /C0064 3.762E6
+/C0043 4.966 V
+For maximal temperature (TJ = 85 °C) the IADJ85 = 10 nA:
+VOUT /C0043 1.2 /C0064 /C04661 /C0041 3.762E61.2E6 /C0467 /C0041 10E−9 /C0064 3.762E6
+/C0043 5.000 V
+Output voltage error for temperatures 85 °C to 25 °C is:
+/C0068VOUT /C0043
+VOUT85 /C0042 VOUT25
+VOUT85
+/C0064 100
+/C0043 5.000 /C0042 4.9665.000 /C0064 100 /C0043 0.68%
+Total circuit quiescent current at TJ = 25 °C is:
+IQ(TOT) /C0043 IQ(LDO) /C0041 IR1 /C0043 1.3E−6 /C0041 1.01E−6 /C0043 2.31 /C0109A
+We can see that current consumption of external resistor
+divider is almost the same as quiescent current of LDO.
+Example 2:
+Desired VOUT voltage is 5.0 V . Computed maximal TJ in
+application (based on max. power dissipation and cooling)
+is in this case higher, 125 °C, to show the difference. Than
+maximal I ADJ at 125 °C is I ADJ125 = 100 nA (based on
+Electrical characteristics table).
+NCP730A ADJ
+OUT
+ADJGND
+COUT
+1/C0109F
+VOUT =5V
+R1
+376 k/C0087
+R2
+120k /C0087
+IADJ
+100nA
+IR2
+10uA
+IR1
+10.1uA
+VOUT
+5V
+VR2=VADJ
+1.2V
+Figure 54. ADJ Output Voltage Schematic − Example 2
+We chose:
+IR2 /C0043 100 /C0064 IADJ125 /C0043 100 /C0064 100E−9 /C0043 10 /C0109A
+Then:
+R1 /C0043 VR1IR1 /C0043 VOUT /C0042 VR2IADJ125 /C0041 IR2 /C0043 5 /C0042 1.2100E−9 /C0041 10E−6
+R2 /C0043
+VR2
+IR2
+/C0043 1.210E−6 /C0043 120 k/C0087
+/C0043 3.810.1E−6 /C0043 376.2 k/C0087
+Verification:
+For low temperature (TJ = 25 °C) the IADJ25 = 1 nA:
+VOUT /C0043 VADJ /C0064 /C04661 /C0041 RADJ1RADJ2/C0467/C0041 IADJ /C0064 RADJ1
+VOUT /C0043 1.2 /C0064 /C04661 /C0041 376.2E3120E3 /C0467 /C0041 1E−9 /C0064 376.2E3
+/C0043 4.962 V
+For maximal temperature (TJ = 125 °C) the IADJ125 = 100 nA:
+VOUT /C0043 1.2 /C0064 /C04661 /C0041 376.2E3120E3 /C0467 /C0041 100E−9 /C0064 376.2E3
+/C0043 5.000 V
+Output voltage error for temperatures 125 °C to 25 °C is:
+/C0068VOUT /C0043
+VOUT125 /C0042 VOUT25
+VOUT125
+/C0064 100
+/C0043 5.000 /C0042 4.9625.000 /C0064 100 /C0043 0.76%
+Total circuit quiescent current at TJ = 25 °C is:
+IQ(TOT) /C0043 IQ(LDO) /C0041 IR1 /C0043 1.3E−6 /C0041 10.1E−6 /C0043 11.4 /C0109A!!!
+We can see that error of VOUT voltage is almost the same as
+in example 1 (because we have used the same “IR2 to IADJ”
+ratio = 100x) but the application quiescent current is almost
+10-times higher (because of 10-times higher divider
+current).
+CFF Capacitor
+Even the NCP730 is very low quiescent current device,
+both the load transients over/under shoots and settling times
+are excellent. See the Typical characteristics graphs.
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+16
+At adjustable application, the external resistor divider
+with input ADJ pin capacity and ADJ pin PCB trace capacity
+to GND makes a low pass filter what negatively affects the
+dynamic behavior of the LDO. On the next picture is shown
+how this unwanted side effect could be compensated by
+adding of feed-forward capacitor CFF across R1 resistor.
+NCP730A ADJ
+OUT
+ADJGND
+COUT
+1/C0109F
+OUT=5V
+R1
+2M4
+R2
+750k
+1.2V
+CFF
+1nF
+V
+Figure 55. ADJ Output Voltage Schematic − CFF
+Capacitor
+The value of the CFF depends on R1 and R2 resistor values.
+When R1, R2 values are in hundreds of kiloohms, proposed
+CFF value is 1 nF, as shown on picture above, for the best
+dynamic performance. Generally, the value could be in
+range from 0 to 10 nF.
+On next three pictures is shown the C FF capacitor
+influence to dynamic parameters.
+Figure 56. Load Transient – Different CFF
+CFF =0pF
+CFF =10pF
+CFF
+FF N=1nF CP730ASN-ADJ 
+set to 3.3V
+IOUT =1−to−150mA – 100mA/div VIN =4.3V – 1V/div
+VOUT =3.3V – 50mV/div
+Time – 10/C0109s/div
+= 100p
+C
+Figure 57. Startup Timing – Different CFF
+CFF =0pF
+CFF
+FF
+N
+=1nF
+CP730ASN-ADJ 
+set to 3.3V
+VIN = 0/C018038V − 5V/div
+Time – 2ms/div
+VOUT =3.3V – 1V/div
+= 100pF
+C
+Figure 58. PSRR – Different CFF
+Figure 59. 
+Startup
+In the NCP730 device there are two main internal signals
+which triggers the startup process, the under-voltage lockout
+(UVLO) signal and enable signal. The first one comes from
+UVLO comparator, which monitors if the IN pin voltages is
+high enough, while the second one comes from EN pin
+comparator. Both comparators have embedded hysteresis to
+be insensitive to input noise.
+Not only the comparator but also the pull-up current
+source is connected to EN pin. Current source is sourcing
+IEN-PU = 300 nA current flowing out of the chip what
+ensures the level on the pin is high enough when it is left
+floating. The comparator compares the EN pin voltage with
+internal reference level 0.9 V (typ.). Hysteresis is 100 mV
+(typ.).
+The UVLO comparator threshold voltage is 1.95 V (typ.)
+and hysteresis is 200 mV (typ.).
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+17
+Figure 60. Internal Block Diagram – EN Pin
+Current limit
+EA
+IN
+EN
+OUT
+GND
+NC
+0.9 V THERMALSHUTDOWN
+RADJ2
+RADJ1
+VFB =1.2V
+V−REFERENCE
+AND SOFT−START
+IEN −PU = 300 nA
+VC CEN
+1.95 V
+Enable
+UVLO
+UVLO Comparator
+EN Comparator
+VR EF
+1.2V
+ADJ
+300 nA
+PG
+93% of VR EF
+DEGLITCH
+DELAY TMR
+PG Comparator
+Startup by IN Pin Voltage
+When the LDO is started by IN pin voltage rise, it is turned
+ON when the voltage is higher than UVLO threshold level.
+This is the case of both following application circuits, the
+first one with EN pin floating and the second one with EN
+pin connected to IN pin.
+When the EN pin is floating (left unconnected) its voltage,
+after the LDO is powered, rises to V CCEN level
+(2.5 V – 4.5 V , VIN dependent) as the internal current source
+pulls the pin voltage up. VCCEN voltage level on EN pin is
+higher than EN comparator threshold so the LDO is turned
+ON.
+Figure 61. Circuit – Floating EN Pin
+NCP730
+IN
+EN GND
+CIN
+1
+VIN
+VEN
+OUT
+COUT
+VOUT
+/C0109F 1/C0109F
+Figure 62. Startup Timing – Floating EN Pin
+VIN
+VOUT
+tSTART
+VEN
+VIUL−TH  – VIUL−HY
+VIUL−TH
+VCCEN
+VOUT−NOM
+VEN−TH
+VEN−TH  – VEN−HY
+VIN−TOP
+95% of VOUT−NOM
+Time
+It is also possible to connect EN pin directly to IN pin in
+the whole input voltage range. The startup sequence is very
+similar to previous case, the only difference is that the EN
+pin voltage is not clamped to VCCEN level but it is the same
+as VIN voltage.
+Figure 63. Circuit – EN Pin Connected to IN Pin
+NCP730
+IN
+EN GND
+CIN
+OUT
+COUT
+VEN
+VIN VOUT
+1 /C0109F1 /C0109F
+Figure 64. Startup Timing – EN Pin Connected to IN
+Pin
+VIN
+VOUT
+tSTART
+VEN = VIN
+VIUL−TH – VIUL−HY
+VIUL−TH
+VIN−TOP
+VOUT−NOM
+VIN−TOP
+VEN−TH
+VEN−TH – VEN−HY
+95% of VOUT−NOM
+Time
+Startup time in both cases above is measured from the
+point where IN pin voltage reaches VIUL-TH value to point
+when OUT pin voltage reaches 95% of its nominal value.
+The reason why the LDO is started by the UVLO signal
+and not by the enable signal is the fact that the UVLO signal
+turns to valid state later then the enable. (EN pin voltage
+reaches the VEN-TH level prior the IN pin voltage reaches the
+VIUL-TH level).
+Startup by EN Pin Voltage
+When VIN voltage in the application is settled above the
+VIUL-TH level and control voltage to the EN pin is applied,
+the level higher than VEN-TH enables the LDO and the level
+lower than (VEN-TH – VEN-HY) disables it.
+Startup time is measured from point where V EN voltage
+reaches VEN-TH value to point when VOUT voltage reaches
+95% of its nominal value.
+Figure 65. Circuit – LDO Controlled by VEN
+NCP730
+IN
+EN GND
+CIN
+VIN
+VEN
+OUT VOUT
+COUT
+1/C0109F 1/C0109F
+Figure 66. Timing – VEN-Startup
+VEN
+VOUT
+VEN−TH
+tSTART
+VEN−TH  – VEN−HY
+VIN VIUL−TH  – VIUL−HY
+VIUL−TH
+VOUT−NOM
+95% of V OUT−NOM
+Time
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+18
+Startup by IN Pin Voltage − Delayed
+The startup time triggered by IN pin voltage rise could be
+delayed by adding of EN pin capacitor (C EN). The startup
+sequence is following − after the VIN voltage is applied, the
+charging of C EN capacitor by internal pull-up current
+(IEN-PU) is started. When the CEN capacitor voltage (VCEN)
+reaches EN comparator’s threshold voltage (V EN-TH) the
+LDO is enabled. Charging of CEN continues up to the VCCEN
+level (2.5 V – 4.5 V , VIN dependent) with no following effect.
+The steepness of the LDO’s output voltage rise (soft-start
+time) is not affected by using of C EN capacitor. The
+additional delay time (tCEN-DELAY) could be computed by:
+tCEN−DELAY /C0043 CEN /C0064
+VEN−TH
+IEN−PU
+/C0043 CEN /C0064 0.9 V300 nA (eq. 2)
+The total startup time (t START-CEN) with connected CEN
+capacitor is a sum of normal startup time (t START) and
+additional delay time caused by C EN capacitor
+(tCEN-DELAY):
+tSTART−CEN /C0043 tSTART /C0041 tCEN−DELAY (eq. 3)
+Value of the CEN capacitor could be in range from 0 to
+several microfarads. Capacitor’s leakage current must be
+negligible to internal pull-up current IEN-PU, otherwise the
+charging will be affected and adding of REN resistor from IN
+to EN pin will be needed.
+Figure 67. Circuit – CEN-Delayed VIN-Startup
+NCP730
+IN
+EN
+OUT
+GND
+C IN
+V IN
+C EN
+COUT
+IEN−PU
+VOUT
+V EN
+1 /C0109F1/C0109F
+Figure 68. Timing – CEN-Delayed VIN-Startup
+VIN
+VOUT
+VEN
+VCCEN
+VOUT−NOM
+VEN−TH
+(without CEN )
+tCEN −DELAY
+tSTART −CEN
+tSTART
+(without CEN)
+(with CEN )
+(with CEN)
+95% of VOUT−NOM
+Time
+Startup by Transistor at EN Pin
+If the LDO needs to be controlled by transistor or
+generally by open collector / open drain circuit as shown at
+the next picture, the control behavior is inverted. High
+control signal makes the EN pin voltage low and low control
+signal makes it high because the transistor is connected as
+signal invertor.
+In this application we need to care about transistor’s
+leakage current which must be negligible compared to the
+internal pull-up current I EN-PU = 300 nA otherwise
+additional pull-up resistor R EN will be needed. The
+maximum value of the EN resistor R EN-MAX is computed
+from maximal external transistor leakage current (over
+desired temperature range) I T-LK-MAX and minimal input
+voltage VIN-MIN:
+REN−MAX /C0043
+VIN−MIN
+IT−LK−MAX
+(eq. 4)
+For safe, select the EN resistor value REN lower enough
+to computed REN-MAX.
+When R EN is used the overall application shutdown
+current is increased because the current through REN resistor
+(IREN) is added to input shutdown current of the LDO
+(ISD(LDO)). The total application shutdown current
+(ISD(TOT)) is:
+ISD(TOT) /C0043 ISD(LDO) /C0041 IREN (eq. 5)
+IREN /C0043
+/C0466VIN /C0042 VT−DS/C0467
+REN
+Where VT-DS is the drain to source voltage of the transistor
+(given by RDSON and IREN).
+The overall application quiescent current when R EN is
+used is influenced only by the transistor’s leakage current
+IT-LK.
+IQ(TOT) /C0043 IQ(LDO) /C0041 IT−LK (eq. 6)
+Figure 69. Circuit – EN Pin Controlled by Transistor
+NCP730
+IN
+EN GND
+CIN
+VIN
+REN
+Opt.
+OUT
+COUT
+VOUT
+IT
+IREN
+IQ(TOT) IQ(LDO)
+VCTRL
+IEN−PU
+VEN
+1/C0109F1 /C0109F
+Figure 70. Startup Timing – EN Pin Controlled by
+Transistor
+VEN
+VOUT
+VEN−TH
+tSTART
+VEN−TH  – VEN−HY
+95% of V OUT−NOM
+VCTRL
+Time
+VOUT−NOM
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+19
+Startup by Transistor at EN Pin − Delayed
+The startup time triggered by EN pin voltage rise, could
+be delayed the same way as IN pin triggered startup, by
+adding of CEN capacitor. The startup sequence is following
+– when the external NMOS control voltage (VCTRL) is high
+the CEN capacitor connected to the EN pin is shorted to GND
+and LDO is disabled. After the V CTRL is turned low the
+charging of C EN capacitor by the internal pull-up current
+source (I EN-PU) starts. When the C EN capacitor voltage
+(VCEN, which is the VEN in fact) reaches EN comparator’s
+threshold voltage (VENTH) the LDO is enabled. Charging of
+CEN then continues up to the V CCEN level (2.5 V – 4.5 V ,
+VIN dependent) with no following effect. The steepness of
+the LDO’s output voltage rise (soft-start time) is not affected
+by using of C EN capacitor. The additional delay time
+(tCEN-DELAY) could be computed by eq. 2 and the total
+delayed startup time with CEN capacitor (tSTART-CEN) by eq.
+3. What has been said about the CEN capacitor selection at
+previous paragraphs is applicable here as well.
+Also in this application we need to care about transistor’s
+leakage current which must be negligible compared to the
+internal pull-up current I EN-PU = 300 nA otherwise
+additional pull-up resistor REN will be needed. Same rules
+and computations as stated in previous paragraph about REN
+are applicable here. Note that REN would influence the speed
+of CEN capacitor charging.
+Figure 71. Circuit – EN Pin with CEN Controlled by
+Transistor
+NCP730
+IN
+EN
+OUT
+GND
+CEN
+VCTRL
+VOUT
+COUTCIN
+VIN
+REN
+Opt.
+IREN
+IEN−PU
+VEN
+IQ(TOT) IQ(LDO)
+1 /C0109F1/C0109F
+Figure 72. Startup Timing – EN Pin with CEN
+Controlled by Transistor
+VCTRL
+VOUT
+VEN
+VCCEN
+VOUT−NOM
+VEN−TH
+(without CEN)
+tCEN−DELAY
+tSTART−CEN
+tSTART
+(without CEN)
+(with CEN)
+(with CEN) 95% of VOUT−NOM
+Time
+Enable Input as Inaccurate IN Pin UVLO
+The EN input pin on NCP730 device is specified by
+threshold voltage and hysteresis both with minimum and
+maximum value, what allows using EN comparator as
+adjustable input voltage UVLO function. To set the V IN
+UVLO threshold value, the external resistor divider from IN
+pin to EN pin, is needed.
+Note that the specification of EN pin threshold voltage
+(0.7 V to 1.05 V over full operating temperature range) is
+not as precise as threshold voltage on dedicated UVLO
+devices. The reason is the EN circuit has to have ultra-low
+current consumption (NCP730 ISHDN is 350 nA typ. even
+while IEN-PU is 300 nA typ. so EN comparator is powered by
+less than 50 nA typ.). We need to count with that when
+thinking about the IN pin UVLO design. Below is the
+application example to show what precision we can get.
+Figure 73. Circuit – IN Voltage UVLO by EN Pin
+NCP730
+IN
+EN GND
+CIN REN1
+OUT
+COUT
+VOUT
+IREN1
+IQ(TOT) IQ(LDO)
+IEN−PU
+VEN
+REN2 IREN2
+VIN
+CEN
+100pF
+Optional
+1/C0109F1 /C0109F
+The two main equations for IN pin threshold computation
+are:
+REN1 /C0043
+VIN−UVLO−TH /C0042 VEN−TH
+IREN1
+(eq. 7)
+REN2 /C0043 VEN−THIREN1 /C0041 IEN−PU
+From that, we can get:
+VIN−UVLO−TH /C0043 VEN−TH /C0064 /C04661 /C0041 REN1REN2/C0467/C0042 REN1 /C0064 IEN−PU(eq. 8)
+We can see that IN pin UVLO threshold is EN pin
+threshold multiplied by the resistor divider ratio as expected
+but it is unwillingly affected by IEN-PU pull-up current. As
+the IEN-PU current could vary up to the 1 /C0109A max., we need
+to choose the IREN1 current several times higher to make the
+IEN-PU influence negligible. The good practice could be to
+choose I REN1 at least 10-times higher than I EN-PU (the
+bigger the better for the accuracy).
+An optional component in this application is CEN capacitor.
+Its main function is filtering out the spurious signals coming
+from IN power supply and the minor function is to delay the
+startup as described in section before. The value of CEN for
+filtering purpose could be in range from 10 pF to 10 nF. The
+time constant of this filter is given by:
+tFILTER /C0043 CEN /C0064 REN1 /C0064 REN2REN1 /C0041 REN2 (eq. 9)
+The side effect of the UVLO divider is increased overall
+power consumption. At no load state, the quiescent current
+IQ(TOT) of the application is:
+IQ(TOT) /C0043 IQ(LDO) /C0041 IREN1 (eq. 10)
+So if we select the I REN1 value at least 10-times higher
+than IEN-PU-MAX (1 /C0109A), then the UVLO divider current is
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+20
+almost 10-times higher than typical LDO’s quiescent
+current (1.3 /C0109A).
+IN voltage UVLO application example:
+Desired VOUT voltage is 5 V , the LDO’s input voltage in
+normal state is 12 V . We want to turn-off the LDO’s output
+voltage when input voltage is below 10 V (max.).
+First, choose the IREN1 current as 10-times the maximum
+IEN-PU current:
+IREN1 /C0043 10 /C0064 IEN−PU /C0043 10 /C0064 1 /C0109A /C0043 10 /C0109A (eq. 11)
+Then, to obtain R EN1 and R EN2 values for maximal
+VIN-UVLO-TH = 10 V , we need to put maximum value of
+VEN-TH (1.05 V) and minimum value of IEN-PU (0 /C0109A) into
+the equations for REN1 and REN2:
+REN1 /C0043
+VIN−UVLO−TH−VEN−TH
+IREN1
+/C0043 10 V−1.05 V10 /C0109A /C0043 895 k/C0087
+(eq. 12)
+REN2 /C0043
+VEN−TH
+IREN1 /C0041 IEN−PU
+/C0043 1.0510 /C0109A /C0041 0 /C0109A /C0043 105 k/C0087
+The resulting VIN-UVLO-TH limits will be:
+VIN−UVLO−TH−MIN /C0043 VEN−TH−MIN /C0064 /C04661 /C0041 REN1REN2/C0467/C0042 REN1 /C0064 IEN−PU−MAX
+(eq. 13)
+VIN−UVLO−TH−MIN /C0043 0.7 /C0064 /C04661 /C0041 895 k/C0087105 k/C0087/C0467/C0042 895 k/C0087 /C0064 1 /C0109A
+VIN−UVLO−TH−MIN /C0043 5.77 V
+VIN−UVLO−TH−MAX /C0043 VEN−TH−MAX /C0064 /C04661 /C0041 REN1REN2/C0467/C0042 REN1 /C0064 IEN−PU−MIN
+VIN−UVLO−TH−MAX /C0043 1.05 /C0064 /C04661 /C0041 895 k/C0087105 k/C0087/C0467−895 k/C0087 /C0064 0 /C0109A
+VIN−UVLO−TH−MAX /C0043 10.0 V
+IQ(TOT) /C0043 IQ(LDO) /C0041 IREN1 /C0043 1.3 /C0109A /C0041 10 /C0109A /C0043 11.3 /C0109A
+When higher I REN1 is selected the V IN-UVLO-TH-MIN
+would be slightly near the target value, the
+VIN-UVLO-TH-MAX would stay the same but the I Q(TOT)
+would be significantly higher:
+IREN1 /C0043 100 /C0064 IEN−PU /C0043 100 /C0064 1 /C0109A /C0043 100 /C0109A (eq. 14)
+We would get:
+REN1 /C0043 89.5 k/C0087 (eq. 15)
+REN2 /C0043 10.5 k/C0087
+VIN−UVLO−TH−MIN /C0043 6.58 V
+IQ(TOT) /C0043 IQ(LDO) /C0041 IREN1 /C0043 1.3 /C0109A /C0041 100 /C0109A /C0043 101.3 /C0109A
+We can see the IN pin UVLO threshold precision
+computed above (5.77 V or 6.58 V min. / 10.0 V max.) is not
+too high because the EN pin threshold and EN pin internal
+pull-up current specifications are not so tight as on dedicated
+UVLO devices but at some applications this precision could
+fit the needs.
+Output Current Limit
+Output current is internally limited to 280 mA typ. The
+LDO will source this current when the output voltage drops
+down from the nominal output voltage (test condition is 90%
+of VOUT-NOM). If the output voltage is shorted to ground, the
+device continues with current limitation at the same current
+level. The current limit and short circuit protection will work
+properly over the whole temperature and input voltage
+ranges. There is no limitation for the short circuit duration.
+Minimal output current limit value is 200 mA what could
+be used to cover current demand peaks, higher than the
+LDO’s nominal output current (150 mA).
+Inrush Current
+At every application, the startup sequence needs a special
+care because during power-up the bypass capacitors
+connected to the power rail are charged from zero to input
+voltage level, what generates a current spike, so called
+inrush current. The size of such current spike depends on the
+voltage transient slope (the faster the bigger spike), on the
+total impedance of the loop from the power source to bypass
+capacitor (traces impedance, power source internal
+impedance and capacitor impedance; the lower the bigger
+spike) and on the capacitor value (the higher the bigger
+spike).
+This inrush current during startup could cause power
+source’s overcurrent event, damage of PCB traces, power
+line fuses blowing or spurious signal generation in
+surrounding application parts.
+For a simplified case when total impedance between input
+power source and bypass capacitor is zero, we can use
+following equation to compute the inrush current, based just
+on voltage transient slope (dV/dt) and the capacitor value:
+iINRUSH /C0043 C /C0064 dVdt (eq. 16)
+Example – when the voltage changes from 0 V to 24 V in
+10 /C0109s and bypass capacitor is 10 /C0109F, the inrush current is:
+iINRUSH /C0043 10 /C0109F /C0064 24 V /C0042 0V10 /C0109s /C0043 24A (eq. 17)
+Of course, this is the worst case when impedances in the
+circuit are zero, but it shows why we need to care about
+startup and what defines the inrush current value. We can see
+the inrush current is lower when capacitance and voltage
+change are smaller or transition time is longer.
+In most cases, the capacitor value and the input voltage
+change are defined by the application so then the only thing
+we can do is to slow down the input voltage transition time.
+We can do it directly by changing input voltage rise time by
+soft-start circuit (related to Equation 16) or indirectly by
+adding a current limit block, which in combination with the
+capacitor will do the same (slower the input voltage rise), see
+the following equation:
+tSTART /C0043 C /C0064 dVILIMIT (eq. 18)
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+21
+We see that voltage transition time (t START) is given by
+bypass capacitor value (C), by the voltage change (dV) and
+by current limit value (ILIMIT) of added current limit block.
+Now back to LDO application. Here we can see two
+different inrush current spikes. The first one is caused by the
+LDO’s input capacitor (CIN) charging from zero to the input
+voltage level. It happens when the previous power block (for
+example DC/DC) starts providing the input voltage to the
+LDO circuit. The maximum level of this inrush current is
+given by Equation 16. It doesn’t matter if LDO is enabled or
+disabled as this inrush current spike is related only to C IN
+and it can’t be suppressed by the LDO, it is matter of
+previous power block. This inrush current spike is shown at
+Figure 75, point (1).
+The second inrush current spike is generated by the LDO’s
+output capacitor (C OUT) charging from zero to nominal
+output voltage level. It happens when the LDO is enabled by
+any way (by driving EN pin or by internal UVLO when EN
+pin is connected to IN pin). This inrush current is limited by
+the LDO’s soft-start and current limit functions.
+Soft-start function limits the speed of the output voltage
+rise to avoid possible latch-up of application circuit caused
+by high dV/dt what naturally suppresses input inrush current
+(related to Equation 16).
+The current limit function, used to guard the LDO and
+application against the overcurrent, is also used during the
+LDO’s startup to limit the input inrush current.
+Now focus onto the NCP730 device. At the next picture
+we can see both, soft-start and current limit functions have
+been implemented, shown in red. At this device, the startup
+current limit level is the same as the normal operation
+current limit level (specified at the parametric table).
+EA
+IN
+EN
+GND
+NC
+0.9 V THERMALSHUTDOWN
+VFB =1.2V
+V−REFERENCE
+AND SOFT−START
+IEN −PU = 300nA
+VCCEN
+1.95 V
+Enable
+UVLO
+UVLO Comparator
+EN Comparator
+VREF
+1.2V
+RADJ2
+RADJ1
+ADJ
+Current limit
+PG
+93 % of V REF
+DEGLITCH
+DELAY TMR
+PG Comparator
+Figure 74. 
+OUT
+A few practical notes. If the LDO’s output capacitor value
+is small (for example 1 /C0109F), then soft-start limited output
+voltage rise is slow enough to suppress the inrush current
+(output capacitor charging current, generated by dVOUT/dt,
+based on Equation 16, is significantly smaller than the
+current limit value). While at the case of big output capacitor
+(for example 47 /C0109F), the soft-start time is not slow enough
+and the input current needs to be limited by the current limit
+function.
+Next picture shows both startup cases – with small (1 /C0109F)
+and big (47 /C0109F) output capacitors. Startup is caused by IN
+voltage rise, EN pin is connected to IN pin and device
+voltage version is 5.0 V .
+C1: V 1.0V/div 200 μs/divIN
+C2: VOUT 1.0V/div
+C4: IIN
+1μF
+VIN
+47μF I
+200mA/div
+VOUT
+1μF
+47μF
+0/C01796V,  tR = 10μs
+(1) (2)
+(3)
+IN
+Figure 75. 
+With the C OUT = 1 /C0109F, the inrush current (seen at I IN
+signal at point-2) is almost zero, its level is defined by
+soft-start time which is about 550 /C0109s (from the picture).
+iINRUSH /C0043 COUT /C0064
+/C0068VOUT
+tSTART (eq. 19)
+iINRUSH−1/C0109F /C0043 1 /C0109F /C0064 5V /C0042 0V550 /C0109s /C0043 9m A
+With the C OUT = 47 /C0109F, the inrush current should be
+47-times higher than in case of 1 /C0109F:
+(eq. 20)iINRUSH−47/C0109F /C0043 47 /C0109F /C0064 5V /C0042 0V500 /C0109s /C0043 470 mA
+Therefore, in this case the current limit is activated and
+limits the COUT charging current to about 280 mA (from the
+picture, point-3). This leads to enlarging of startup time to:
+tSTART /C0043 COUT /C0064
+/C0068VOUT
+ILIMIT (eq. 21)
+tSTART /C0043 47 /C0109F /C0064 5V /C0042 0V270 mA /C0043 870 /C0109s
+One additional thing could be seen at the picture above
+and it is a small current spike highlighted as a point-1 at the
+IIN curve. It is the inrush current caused by input voltage
+transient (from 0 V to 6 V in 10 /C0109s) and input capacitor
+CIN = 100 nF. As stated before, for this current spike is
+responsible the prior power source, not the LDO (in this case
+the test equipment which generates the VIN transient). The
+CIN inrush current amplitude is:
+(eq. 22)iINRUSH_POINT−1 /C0043 100 nF /C0064 6V /C0042 0V10 /C0109s /C0043 60 mA
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+22
+Power Supply Rejection Ratio
+The LDO features high power supply rejection ratio even
+it is very low quiescent current device. See the Typical
+characteristics section for the graphs over different
+conditions.
+The PSRR at higher frequencies (from about 100 kHz) can
+be tuned by the selection of C OUT capacitor, applied input
+voltage and proper PCB layout (minimizing impedance
+from load to COUT).
+PG Output
+Version B of the NCP730 device contains PG circuit for
+the VOUT voltage level monitoring. Internally it is combined
+from PG comparator, deglitch/delay timer and output
+NMOS transistor (highlighted by red color  at picture
+below). At both, ADJ and FIX versions, the PG comparator
+compares internal feedback signal voltage (V FB) with the
+93% of VREF (typ.) what makes the function independent to
+the output voltage absolute value (it always compares set
+VOUT with 93% of its nominal value).
+If PG is used at ADJ device version and CFF capacitor is
+used as well, then C FF must be small enough (10 − 33 pF
+when R1, R2 are in range of hundreds of kilo ohms)
+otherwise the PG output will show ”power ok state” sooner
+than the output voltage reaches the PG threshold value. It is
+because the C FF slows down the output voltage rise time
+while ADJ pin voltage, what is the PG comparator input,
+remains fast. Note that any AC voltage change at OUT pin
+goes into ADJ pin through the CFF (what is the main reason
+of CFF in fact − to speed up regulator reactions), but for PG
+operation it makes this kind of issue that voltage at ADJ pin
+is already on the target level (VREF) while OUT voltage is
+still rising. This issue is a natural behavior for any adjustable
+regulator so it is not an issue just for this particular device.
+Figure 76. Power Good Output Block Diagram
+EA
+IN
+EN
+OUT
+GND
+NC
+0.9 V THERMALSHUTDOWN
+PG
+93% of VR EF
+DEGLITCH
+DELAY TMR
+RADJ2
+RADJ1
+VFB =1.2V
+V−REFERENCE
+AND SOFT−START
+IEN −PU = 300 nA
+VCCEN
+1.95 V
+Enable
+UVLO
+UVLO Comparator
+EN Comparator
+PG Comparator
+VR EF
+1.2V
+ADJ
+Note: Blue objects are valid for ADJ version
+Green objects are valid for FIX version
+Red objects are valid for B version (with PG)
+Current limit
+The PG output turns into high impedance state (Hi-Z) to
+show “power ok state” when the VOUT voltage rises above
+the PG threshold level (VPG-TH + VPG-HY) after delay time
+(tPG-DLY) and turns into short to GND level to show “power
+fail state” when the V OUT falls below the level (V PG-TH)
+after deglitch time (tPG-DG).
+The PG threshold voltage is 93% of VOUT-NOM (typ.) and
+the hysteresis is 2% of VOUT-NOM (typ.).
+Because the PG output is open drain type it needs to be
+connected by external pull resistor to a voltage level, which
+defines the PG pin voltage at time when it is in Hi-Z state.
+It allows connections of PG pin to circuit with the same or
+different power supply voltage to the LDO’s V OUT level.
+Below are the connections examples.
+Figure 77. Circuit Example – PG Connected to LDO’s
+Output
+NCP730B500
+OUT
+GND
+COUT
+1
+PG
+Application
+VCC
+EN
+5.0V
+RPG
+IN
+PGI
+CTRL
+/C0109F
+Figure 78. Circuit Example – PG Connected to
+Application Power Supply
+NCP730B500
+OUT
+GND
+COUT
+1
+PG
+(analog)
+VCCA
+(MCU)
+VCCDEN
+5.0V
+3.3V
+IN
+RPG
+Part 1
+Appl.
+Part 2
+Appl.
+PGI
+CTRL
+/C0109F
+Following timing diagrams show the situation when LDO
+falls out of regulation 3 times (output voltage drops down
+from nominal value) because of (for example) insufficient
+IN pin voltage.
+Note that the VPG voltage at “power ok state” follows the
+voltage where the RPG is connected because the PG output
+is in Hi-Z state and just R PG connection point defines the
+VPG level. In the first example when R PG is connected to
+LDO’s output, the VPG follows the LDO’s VOUT including
+the drops. In the second example the R PG is connected to
+LDO independent power rail (3.3 V) so the V PG is not
+following the LDO’s output voltage.
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+23
+Figure 79. Timing – PG Connected to LDO’s Output
+VOUT
+VPG
+VPG−TH
+VPG−TH – VPG−HY
+21 3
+Time 
+region 4
+tOUT−LOW  < t PG−DG tPG−DG tPG−DLY
+5V
+5V
+Time
+RPG
+RPG~10k/C0087 (/C0116~500ns)
+~100k/C0087 (/C0116~5/C0109s)
+Figure 80. Timing – PG Connected to Application
+Power Supply 3.3 V
+VOUT
+VPG
+Time
+VPG−TH
+VPG−TH – VPG−HY
+21
+Time 
+region
+tOUT−LOW  < t PG−DG tPG−DG tPG−DLY
+5V
+3.3V
+3 4
+RPG
+RPG~10k/C0087 (/C0116~500ns)
+~100k/C0087 (/C0116~5/C0109s)
+The timing diagrams have been divided into 4 time
+regions to show different situations:
+In region-1, the VOUT drop is not deep enough so the PG
+output shows “power ok state”.
+In region-2, the V OUT drop is deeper and crosses the
+VPG-TH threshold level but the duration of the drop is shorter
+then PG deglitch time (t PG-DG = 160 /C0109s typ.) so the PG
+output still shows “power ok state”. Note that the deglitch
+time has been intentionally implemented to filter out
+spurious output voltage drops (caused for example by fast
+load transients etc.).
+In both two first regions the VPG is high and follows the
+voltage level where the R PG resistor is connected to
+(VLDO(OUT) or VCCD).
+In region-3, the V OUT drop is deep enough and the
+duration is longer then tPG-DG deglitch time so the PG output
+is shorted to GND pin and shows power fail state.
+In region-4, the VOUT returns back to its nominal value.
+When it crosses the level (VPG-TH – VPG-HY) the PG output
+turns from short to GND into Hi-Z state, not immediately,
+but after the PG delay time (tPG-DLY = 320 /C0109s typ.). The PG
+delay ensures that low PG pulse, showing “power fail state”,
+is always longer than the t PG-DLY time and then could be
+caught by the application circuit (for example by MCU).
+RPG Value Selection
+As shown on the Figure 79 and Figure 80 in the time
+region-4, the steepness of PG signal return to high level
+depends on the R PG pull-up resistance (with relation to
+capacitance of LDO’s PG output, parasitic capacitance of
+PG signal PCB traces and the application circuit PGI input
+capacitance. The lower RPG resistance the faster PG return
+to high level.
+At the most applications, the PG return speed to high level
+is not a concern, mainly because of the fact that the LDO
+already delays the PG return by the t PG-DLY time (320 /C0109s
+typ.) intentionally so the returning speed itself is negligible.
+The next view to the RPG value is the power consumption
+at “power fail state” when the current from the supply flows
+through the RPG to the grounded PG pin. This is just a case
+of the power fail state so probably not a concern too.
+At the electrical characteristics table we can find the
+parameter “PG Output Low Level V oltage (VPG-OL)” which
+defines the drop across the PG internal transistor when it
+sinks current 1 mA. We can take this current condition
+(1 mA) as a maximal PG current (IPG-MAX) for the RPG-MIN
+computation (as we know the PG drop at this level, 0.4 V
+max.). If the application input current I PGI is negligible to
+IRPG we can compute the RPGI-MIN by:
+RPG−MIN /C0043
+VCC−RPG
+IPG−MAX
+(eq. 23)
+And, for example, when RPG is connected to 3.3 V power
+rail:
+RPG−MIN /C0043
+VCC−RPG
+IPG−MAX
+/C0043 3.3 V1m A /C0043 3.3 k/C0087 (eq. 24)
+Figure 81. Circuit Example for RPG Value Selection
+NCP730B
+GND
+PG
+RPG
+VPG
+VCC−RPG
+Application
+PGI
+IRPG
+IPG
+Note: IPG  = I RPG  when I PGI  = 0mA
+IPGI
+From the opposite side, R PG is limited to its maximum
+value, based on: maximum PG leakage current IPG-LK-MAX,
+maximum threshold voltage of the application input
+VPGI-TH-MAX and maximum application input leakage
+current IPGI-LK-MAX. Then:
+RPG−MAX /C0043
+VCC−RPG /C0042 VPGI−TH−MAX
+IPG−LK−MAX /C0041 IPGI−LK−MAX (eq. 25)
+For example, when RPG is connected to 3.3 V power rail,
+max. threshold voltage of the application input is 1.3 V and
+application input leakage current is 3 /C0109A max.:
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+24
+RPG−MAX /C0043
+VCC−RPG /C0042 VPGI−TH−MAX
+IPG−LK−MAX /C0041 IPGI−LK−MAX (eq. 26)
+/C0043 3.3 V /C0042 1.3 V1 /C0109A /C0041 3 /C0109A /C0043 500 k/C0087
+Based on results above, the RPG value could be selected
+in range from 3.3 k /C0087 to 500 k /C0087 to fit the example
+application.
+PG and OUT Pin Voltages during Startup/Shutdown
+At the picture below an example of NCP730BMT500
+measured startup waveform is shown. EN pin was shorted
+to IN pin, PG output was connected to OUT pin by resistor
+RPG = 10 kOhm, OUT was loaded by R LOAD = 50 Ohm,
+CIN and COUT were 1 /C0109F both. Slow input voltage rise and
+fall times have been used to show LDO’s overall behavior.
+At the point 0 the input voltage starts to rise from 0 to 6 V,
+LDO is in shutdown (because V IN is below its UVLO
+threshold) and output voltage is 0 V . At the point 1 the VIN
+voltage reaches UVLO threshold level and LDO starts
+charging of output capacitor. VOUT rising speed is defined
+by internal soft-start function. At the point 2 the V OUT
+voltage reaches almost the VIN voltage as it rises faster and
+LDO gets into dropout. The difference between V IN and
+VOUT is the dropout voltage VDO as shown in the zoomed
+window.  At the point 3 the VOUT reaches PG threshold plus
+PG hysteresis level (VPG-TH + VPG-HY = 93% + 2% = 95%
+of VOUT-NOM) and from this point LDO counts the power
+good delay time (tPG-DLY). This delay time prolongs the low
+state of PG signal for easier detection of power fault (it
+defines minimum PG low time in fact). After this delay, the
+PG pin rises to high level showing that VOUT is ok. At the
+point 4 the VOUT reaches its nominal value (5.0 V) as the VIN
+starts to be higher than (V OUT-NOM + VDO) and LDO gets
+into regulation where it stays until point 5, where the V IN
+starts to be too low and LDO returns to dropout again. At the
+point 6 the VOUT drops below the PG threshold level (93%
+of V OUT-NOM) and LDO starts counting the power good
+deglitch time (tPG-DG) which filters fast VOUT undershoots
+(caused for example by line/load transient responses). After
+this delay, the PG output is shorted to 0 V level to highlight
+“power fail” state. At the point 7, the V IN voltage is lower
+than input voltage UVLO threshold minus UVLO hysteresis
+level and LDO goes into the shutdown state.
+C1: V 1.0V/div 500.0μs/divIN
+C2: VOUT 1.0V/div
+C3: VPG 1.0V/div
+C4: IIN 100mA/div
+1
+3
+5
+tPG‐DGtPG-DLY
+2
+0
+4
+6
+7
+100 mA
+VOUT
+0V
+VIN
+IIN 0mA
+R = 50 Ohm
+C
+LOAD
+OUT = 1 μF
+RPG = 10 kOhm
+6.0V
+0V
+5.0V
+VPG
+VDOVOUT
+VIN
+Zoom
+Figure 82. Startup/Shutdown Example − NCP730BMT500
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+25
+Thermal Shutdown
+When the LDO’s die temperature exceeds the thermal
+shutdown threshold value the device is internally disabled.
+The IC will remain in this state until the die temperature
+decreases by the thermal shutdown hysteresis value. Once
+the IC temperature falls this way, the LDO is back enabled.
+The thermal shutdown feature provides the protection
+against overheating due to some application failure and it is
+not intended to be used as a normal working function.
+Power Dissipation
+Power dissipation caused by voltage drop across the LDO
+and by the output current flowing through the device needs
+to be dissipated out from the chip. The maximum power
+dissipation is dependent on the PCB layout, number of used
+Cu layers, Cu layers thickness and the ambient temperature.
+The maximum power dissipation can be computed by
+following equation:
+PD(MAX) /C0043
+TJ /C0042 TA
+/C0113JA /C0043
+125 /C0042 TA
+/C0113JA [W] (eq. 27)
+Where: (TJ − TA) is the temperature difference between the
+junction and ambient temperatures and θJA is the thermal
+resistance (dependent on the PCB as mentioned above).
+For reliable operation junction temperature should be less
+than +125 °C.
+The power dissipated by the LDO for given application
+conditions can be calculated by the next equation:
+PD /C0043 VIN /C0064 IGND /C0041 /C0466VIN /C0042 VOUT/C0467 /C0064 IOUT [W] (eq. 28)
+Where: IGND is the LDO’s ground current, dependent on the
+output load current.
+Connecting the exposed pad and NC pin to a large ground
+planes helps to dissipate the heat from the chip.
+The relation of θJA and PD(MAX) to PCB copper area and
+Cu layer thickness could be seen on the Figures 83 and 84.
+Figure 83. /C0113JA and PD(MAX) vs. Copper Area Figure 84. /C0113JA and PD(MAX) vs. Copper Area
+Figure 85. Maximum Output Current vs. Input
+Voltage
+Figure 86. Maximum Output Current vs. Input
+Voltage
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+26
+PCB Layout Recommendations
+To obtain good LDO’s stability, transient performance
+and good regulation characteristics place C IN and C OUT
+capacitors as close as possible to the device pins and make
+the PCB traces wide, short and place capacitors to the same
+layer as the LDO is (to avoid connection through vias). The
+same rules should be applied to the connections between
+COUT and the load – the less parasitic impedance the better
+transients and regulation at the point of load.
+To minimize the solution size, use 0402 or 0201 capacitor
+sizes with appropriate effective capacitance in mind.
+Regarding high impedance ADJ pin, prevent capacitive
+coupling of the trace to any switching signals in the circuitry.
+Adequate input power filtering is always a good practice.
+For load transients the input capacitor value must be high
+enough to cover the current demands especially if the power
+source is connected by long traces/wires with high
+impedance.
+Demo Boards
+Below are the main part of the schematics and top/bottom
+board layout pictures of the NCP730 demo boards for
+various packages. These boards have been used during
+evaluation to capture the data shown in this datasheet like:
+transients, PSRR, startups etc. At some of these pictures are
+shown details of PCB traces surrounding the LDO including
+CIN, COUT, resistor divider R 1/R2, feed forward capacitor
+CFF and IN/OUT-FORCE/SENSE connections.
+Generally, when testing LDOs dynamic performance on
+demo board which is connected to laboratory power supply
+typically by long cables, the device needs additional input
+capacitor. This capacitor covers the voltage drop generated
+by the load current transients at the impedance of long
+connection cables (note this is very different to normal
+application where the distance of the LDO to its power
+source is short).
+Besides the LDO application circuit, each demo board
+includes some supporting staff, the same at all boards:
+• Positions for optional through hole SMB connectors at
+IN, OUT and EN pins (Molex 73100-0258 or compatible)
+mainly for line/load transients, PSRR, noise and startup
+testing the demo board includes.
+• Edge connector where all these signal leads too (the
+appropriate receptacle type is SAMTEC
+MECF-20-01-L-DV-WT).
+• Thermal management circuit (heating transistor and
+diodes as temperature sensors).
+Figure 87. Edge Connector Pinout (All Demo Boards)
+Figure 88. Thermal Circuit (All Demo Boards)
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+27
+NCP730ASN/BSN (TSOP−5 package) Demo Board (2 layer PCB, rev. 1)
+Figure 89. TSOP-5 Demo Board (2 layer, rev. 1) – Schematics (Main Part)
+Figure 90. NCP730 Demo Board (2 layer, rev. 1) –
+PCB Top Layer
+Figure 91. TSOP-5 Demo Board (2 layer, rev. 1) – PCB
+Bottom Layer
+Figure 92. TSOP-5 Demo Board (2 layer, rev. 1) – PCB Top Layer, Zoomed, Added Signal Labels
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+28
+NCP730AMT/BMT (WDFN-6 2x2 package) Demo Board (2 layer PCB, rev. 1)
+Figure 93. WDFN-6 2x2 Demo Board (2 layer, rev. 1) – Schematics (Main Part)
+Figure 94. WDFN-6 2x2 Demo Board (2 layer, rev. 1) –
+PCB Top Layer
+Figure 95. WDFN-6 2x2 Demo Board (2 layer, rev. 1) –
+PCB Bottom Layer
+Figure 96. WDFN-6 2x2 Demo Board (2 layer, rev. 1) – PCB Top Layer, Zoomed, Added Signal Labels
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+29
+ORDERING INFORMATION
+Part Number Marking Voltage Option (VOUT-NOM) Version Package Shipping
+NCP730ASNADJT1G HAA ADJ
+Without PG TSOP-5(Pb-Free) 3000 / Tape & Reel
+NCP730ASN250T1G HAC 2.5 V
+NCP730ASN280T1G HAD 2.8 V
+NCP730ASN300T1G HAF 3.0 V
+NCP730ASN330T1G HAE 3.3 V
+NCP730ASN500T1G HAG 5.0 V
+NCP730BMTADJTBG MA ADJ
+With PG WDFN6 2x2(Pb-Free) 3000 / Tape & Reel
+NCP730BMT250TBG MC 2.5 V
+NCP730BMT280TBG MD 2.8 V
+NCP730BMT300TBG ME 3.0 V
+NCP730BMT330TBG MF 3.3 V
+NCP730BMT500TBG MG 5.0 V
+NCP730BMT1500TBG MH 15.0 V
+* To order other package, voltage version or PG / non PG variant, please contact your onsemi sales representative.
+Share FeedbackYour Opinion Matters
+NCP730
+www.onsemi.com
+30
+REVISION HISTORY  
+Revision Description of Changes Date
+7 Revision to adjusted text alignment and formatting for clarity, including bold emphasis on 
+specified sections and added spacing between pin descriptions. Updated pin-4 description to
+clearly indicate it can be ADJ, PG, or NC depending on the part version (OPN).
+12/09/2025
+This document has undergone updates prior to the inclusion of this revision history table. The changes tracked here only reflect updates made
+on the noted approval dates.
+Share FeedbackYour Opinion Matters
+TSOP−5 3.00x1.50x0.95, 0.95P
+CASE 483
+ISSUE P
+DATE  01 APR 2024
+1
+5
+XXX M/C0071
+/C0071
+GENERIC
+MARKING DIAGRAM*
+XXX = Specific Device Code
+A = Assembly Location
+Y = Year
+W = Work Week
+/C0071 = Pb−Free Package
+1
+5
+XXXAYW/C0071
+/C0071
+Discrete/LogicAnalog
+(Note: Microdot may be in either location)
+XXX = Specific Device Code
+M = Date Code
+/C0071 = Pb−Free Package
+*This information is generic. Please refer to
+device data sheet for actual part marking.
+Pb−Free indicator, “G” or microdot “ /C0071”, may
+or may not be present. Some products may
+not follow the Generic Marking.
+MECHANICAL CASE OUTLINE
+PACKAGE DIMENSIONS
+98ARB18753CDOCUMENT NUMBER:
+DESCRIPTION:
+Electronic versions are uncontrolled except when accessed directly from the Document Repository.
+Printed  versions are uncontrolled  except when stamped  “CONTROLLED COPY” in red.
+PAGE 1 OF 1TSOP−5 3.00x1.50x0.95, 0.95P
+onsemi and                     are trademarks of Semiconductor Components Industries, LLC dba onsemi or its subsidiaries in the United States and/or other countries. onsemi reserves
+the right to make changes without further notice to any products herein. onsemi makes no warranty, representation or guarantee regarding the suitability of its products for any particular
+purpose, nor does onsemi assume any liability arising out of the application or use of any product or circuit, and specifically disclaims any and all liability, including without limitation
+special, consequential or incidental damages. onsemi does not convey any license under its patent rights nor the rights of others.
+©  Semiconductor Components Industries, LLC, 2018 www.onsemi.com
+WDFN6 2x2, 0.65P
+CASE 511BR
+ISSUE C
+DATE 01 DEC 2021
+GENERIC
+MARKING DIAGRAM*
+XX = Specific Device Code
+M = Date Code
+XX M
+1
+*This information is generic. Please refer to
+device data sheet for actual part marking.
+Pb−Free indicator, “G” or microdot “ /C0071”, may
+or may not be present. Some products may
+not follow the Generic Marking.
+MECHANICAL CASE OUTLINE
+PACKAGE DIMENSIONS
+98AON55829EDOCUMENT NUMBER:
+DESCRIPTION:
+Electronic versions are uncontrolled except when accessed directly from the Document Repository.
+Printed  versions are uncontrolled  except when stamped  “CONTROLLED COPY” in red.
+PAGE 1 OF 1WDFN6 2X2, 0.65P
+onsemi and                     are trademarks of Semiconductor Components Industries, LLC dba onsemi or its subsidiaries in the United States and/or other countries. onsemi reserves
+the right to make changes without further notice to any products herein. onsemi makes no warranty, representation or guarantee regarding the suitability of its products for any particular
+purpose, nor does onsemi assume any liability arising out of the application or use of any product or circuit, and specifically disclaims any and all liability, including without limitation
+special, consequential or incidental damages. onsemi does not convey any license under its patent rights nor the rights of others.
+©  Semiconductor Components Industries, LLC, 2011 www.onsemi.com
+onsemi,  , and other names, marks, and brands are registered and/or common law trademarks of Semiconductor Components Industries, LLC  dba “onsemi” or its affiliates
+and/or subsidiaries in the United States and/or other countries. onsemi owns the rights to a number of patents, trademarks, copyrights, trade secrets, and other intellectual property.
+A listing of onsemi’s product/patent coverage may be accessed at www.onsemi.com/site/pdf/Patent−Marking.pdf. onsemi reserves the right to make changes at any time to any
+products or information herein, without notice. The information herein is provided “as−is” and onsemi makes no warranty, representation or guarantee regarding the accuracy of the
+information, product features, availability, functionality, or suitability of its products for any particular purpose, nor does onsemi assume any liability arising out of the application or use
+of any product or circuit, and specifically disclaims any and all liability, including without limitation special, consequential or incidental damages. Buyer is responsible for its products
+and applications using onsemi products, including compliance with all laws, regulations and safety requirements or standards, regardless of any support or applications information
+provided by onsemi. “Typical” parameters which may be provided in onsemi data sheets and/or specifications can and do vary in different applications and actual performance may
+vary over time. All operating parameters, including “Typicals” must be validated for each customer application by customer’s technical experts. onsemi does not convey any license
+under any of its intellectual property rights nor the rights of others. onsemi products are not designed, intended, or authorized for use as a critical component in life support systems
+or any FDA Class 3 medical devices or medical devices with a same or similar classification in a foreign jurisdiction or any devices intended for implantation in the human body. Should
+Buyer purchase or use onsemi products for any such unintended or unauthorized application, Buyer shall indemnify and hold onsemi and its officers, employees, subsidiaries, affiliates,
+and distributors harmless against all claims, costs, damages, and expenses, and reasonable attorney fees arising out of, direct ly or indirectly, any claim of personal injury or death
+associated with such unintended or unauthorized use, even if such claim alleges that onsemi was negligent regarding the design or manufacture of the part. onsemi is an Equal
+Opportunity/Affirmative Action Employer. This literature is subject to all applicable copyright laws and is not for resale in any manner.
+ADDITIONAL INFORMATION
+TECHNICAL PUBLICATIONS:
+Technical Library: www.onsemi.com/design/resources/technical−documentation
+onsemi Website: www.onsemi.com
+ONLINE SUPPORT: www.onsemi.com/support
+For additional information, please contact your local Sales Representative at
+www.onsemi.com/support/sales
+
