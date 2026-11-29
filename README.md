@@ -22,6 +22,25 @@ Die konkreten Regleraenderungen, Herstellerkennlinien und Pruefergebnisse stehen
 | rev06_validation/ | DRC und Netzliste Rev 0.6 |
 | rev07_validation/ | DRC und Netzliste Rev 0.7 |
 
+## Rev 0.9 – Polyfuse, Breite 100 mm, Konfigurations-EEPROM (29.11.2026)
+
+Vorheriger Stand: Rev 0.8 (Commit `afa67bc`). Pruefprotokoll und Netzliste: `rev09_validation/`.
+
+- **F1: SMD-Polyfuse statt MINI-Sicherungshalter.** Littelfuse 1812L075/33DR (1812, I_hold 0,75 A, I_trip 1,5 A, 33 V DC, I_max 20 A). Bei 85 C haelt sie laut Datenblatt noch ca. 0,36 A; die Last liegt bei ca. 0,25 A. Footprint `Fuse_1812_4532Metric` neu im Projekt.
+- **Platine 99,75 x 60 mm** (vorher 108 x 60 mm):
+  - Relaisraster 21,2 mm statt 21,65 mm; Courtyard und Bestueckungsdruck des G5Q-Footprints auf Gehaeuse + 0,25 mm verkleinert.
+  - J1 direkt links neben J2 (x = 104,5 mm); D1 (TVS) und F1 links ueber J1.
+  - Klemmen J2-J5 so versetzt, dass NO/NC/COM-Bahnen (2,5 mm) 0,5 mm Abstand zu den Nachbarpads halten (Regel "Relais Abstand").
+  - Befestigungsloecher: H1 (103,6/103,6), H2 (196,2/120,6, unter J8), H3 (103,75/139), H4 (194,5/151).
+- **I2C-EEPROM U5 M24C04-FMC6TG** (4 kbit, UFDFPN8 2x3 mm, Symbolik und Footprint aus dem Projekt CAN LED Dimmer):
+  - I2C1 an PB6 (SCL, Pin 42) / PB7 (SDA, Pin 43); Pull-ups R22/R23 4,7 kOhm an +3V3; C21 100 nF.
+  - E1/E2 = GND (Adresse 0x50), /WC = GND (immer beschreibbar, wie beim Dimmer).
+  - Platziert unterhalb des Controllers zwischen den Kondensatoren und den Relaistreibern.
+- Komplett neu geroutet (Freerouting) ausser dem Schaltreglerblock aus Rev 0.5; GND-Anbindung der MCU-Massepins ueber eigene Vias. Tag-Connect J6: Pads 1-4 mit Via-in-Pad (gefuellt und verschlossen).
+- Leiterbahnregeln weiterhin erfuellt: 0 Knicke ungleich 45 Grad, 0 Breitenspruenge, 0 spitze Winkel, Bahnenden mittig im Pad.
+- ERC 0, DRC mit gefuellten Zonen: 0 Fehler, 0 offene Verbindungen.
+- Referenz R16 nur auf F.Fab (am Rand kein Platz), R12 oberhalb des Bauteils.
+
 ## Rev 0.8 – WAGO-Hebelklemmen, 3D-Modelle (29.11.2026)
 
 Vorheriger Stand: Rev 0.7 (Arbeitsstand, nicht separat committet). Pruefprotokoll und Netzliste: `rev08_validation/`.
@@ -126,6 +145,7 @@ Sicherung des vorherigen Stands: `backups/before_rev05/`. Pruefprotokoll: `rev05
 | Heartbeat-LED / Error-LED | PA8 / PA9 |
 | SWDIO / SWCLK / NRST | PA13 / PA14 / NRST |
 | HSE 8 MHz | PH0 / PH1 |
+| I2C1 SCL / SDA (EEPROM U5) | PB6 / PB7 |
 
 ## Layout (Rev 0.4)
 

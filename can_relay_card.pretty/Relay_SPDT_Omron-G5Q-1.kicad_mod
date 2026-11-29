@@ -140,8 +140,8 @@
 		(uuid "3ab45322-0ca4-45ff-9cca-fc62ef3ec618")
 	)
 	(fp_line
-		(start -1.95 -9.55)
-		(end 19.7 -9.55)
+		(start -1.43 -9.55)
+		(end 19.21 -9.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -150,8 +150,8 @@
 		(uuid "0f8400da-1bd7-4ff4-b7b2-2f04bf64e7d2")
 	)
 	(fp_line
-		(start 19.7 -9.55)
-		(end 19.7 1.95)
+		(start 19.21 -9.55)
+		(end 19.21 1.95)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -160,8 +160,8 @@
 		(uuid "ed93e3f9-2c7f-4409-b9cb-d3ec55dd7060")
 	)
 	(fp_line
-		(start 19.7 1.95)
-		(end -1.95 1.95)
+		(start 19.21 1.95)
+		(end -1.43 1.95)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -170,8 +170,8 @@
 		(uuid "303a671f-a23e-41ed-b7a1-153cd6f82f71")
 	)
 	(fp_line
-		(start -1.95 1.95)
-		(end -1.95 -9.55)
+		(start -1.43 1.95)
+		(end -1.43 -9.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -290,8 +290,8 @@
 		(uuid "c75db1f1-b19e-478d-8038-d55819df510f")
 	)
 	(fp_line
-		(start -1.68 1.69)
-		(end 19.46 1.69)
+		(start -1.29 1.69)
+		(end 19.07 1.69)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -300,8 +300,8 @@
 		(uuid "262d3762-d1b8-49dc-a976-be2fdd1879b8")
 	)
 	(fp_line
-		(start 19.46 1.69)
-		(end 19.46 -9.31)
+		(start 19.07 1.69)
+		(end 19.07 -9.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -310,8 +310,8 @@
 		(uuid "a2529a34-462a-40c2-a8d9-0b5b19f835cb")
 	)
 	(fp_line
-		(start -1.68 1.69)
-		(end -1.68 -9.31)
+		(start -1.29 1.69)
+		(end -1.29 -9.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -320,8 +320,8 @@
 		(uuid "496147da-75c7-4fba-8695-5c51695c2277")
 	)
 	(fp_line
-		(start -1.68 -9.31)
-		(end 19.46 -9.31)
+		(start -1.29 -9.31)
+		(end 19.07 -9.31)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -381,15 +381,15 @@
 		(uuid "ca5cb387-eb40-4fcb-9ef1-ee5ad50b893b")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3dmodels/RELAY_OMRON_G5Q-1A_Series.STEP"
-	(offset
-		(xyz 8.82 3.81 0)
+	(model "${KICAD10_3DMODEL_DIR}/Relay_THT.3dshapes/Relay_SPDT_Omron-G5Q-1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
 	)
-	(scale
-		(xyz 1 1 1)
-	)
-	(rotate
-		(xyz 0 0 0)
-	)
-)
 )
