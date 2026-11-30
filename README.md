@@ -1,19 +1,19 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-KiCad-10-Projekt, **Arbeitsstand Rev 0.15 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Umsetzung `LAYOUT_REVIEW_REV14_2026-11-30.md` (GND-Insel an U3/35-C7-C9 behoben, U2 direkt an C5, 3,3-V-Verteilung als Baum, Buck-Kapazitaetsnachweis fuer die 500-mA-Stufe). Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
+KiCad-10-Projekt, **Arbeitsstand Rev 0.16 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Klemmleiste zusammengeschoben, Befestigungsbohrungen H3/H4 links und rechts neben der Klemmleiste, Bestueckungsdruck an den Klemmen erweitert. Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
 
 Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gueltige Spezifikation. Gueltig sind dieser Abschnitt, Schaltplan und Layout.
 
-## Aktuelle Spezifikation (Rev 0.15)
+## Aktuelle Spezifikation (Rev 0.16)
 
 ### Platine
 
 | Merkmal | Wert |
 |---|---|
 | Abmessung | 99,75 x 60 mm, 2 Lagen, GND-Flaechen auf F.Cu und B.Cu |
-| Befestigung | 4x M3: H1 (103,6/103,6), H2 (196,2/120,6), H3 (103,75/129,5), H4 (194,5/151) |
+| Befestigung | 4x M3: H1 (103,6/103,6), H2 (196,2/120,6), H3 (103,75/151) links und H4 (194,5/151) rechts der Klemmleiste |
 | Leiterbahnregeln | nur 0/45/90 Grad, keine Breitenspruenge ausser an Abzweig/Via, keine spitzen Winkel, Bahnenden mittig im Pad |
-| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen (`rev12_validation/`) |
+| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (`rev16_validation/`) |
 
 ### Wichtige Bauteile
 
@@ -91,6 +91,19 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 | revNN_validation/ | DRC/ERC/Netzlisten der jeweiligen Staende |
 | docs/reviews/ | Fruehere Reviews |
 
+## Rev 0.16 – Klemmleiste zwischen den Befestigungsbohrungen (30.11.2026)
+
+Grundlage ist der Editorstand des Nutzers (u. a. F1/D1 verschoben, C21/R27, Taster- und CAN-Routing angepasst).
+
+- **Klemmen zusammengeschoben**, Platinenmass unveraendert (99,75 x 60 mm). Neue Positionen Pin 1: J1 111,4 / J2 122,3 / J3 141,36 / J4 160,42 / J5 179,48 mm (vorher 104,5 / 115,88 / 137,08 / 158,28 / 179,48). Abstand zwischen den Relaisklemmen jetzt 5,5 mm (vorher 7,65 mm).
+- **H3 von (103,75/129,5) nach (103,75/151)**: Die Klemmleiste liegt jetzt zwischen H3 (links) und H4 (rechts), beide auf Hoehe der Klemmenmitte. Die Hebelkraefte beim Verdrahten gehen damit direkt in die Verschraubung.
+- Relaisausgaenge K1-K3 neu gefuehrt (2,5 mm, F.Cu und B.Cu parallel wie bisher, 45-Grad-Versatz zur neuen Klemmenposition, Regel "Relais Abstand" 0,5 mm eingehalten); K4/J5 unveraendert. VIN_RAW von J1.1 neu zu F1 (1 mm). 11 GND-Stitching-Vias im Bereich von Bohrung und Kontaktbahnen entfernt.
+- **Bestueckungsdruck oben:** neben jeder Relaisklemme senkrecht "OUTn  NC  NO  COM", an J1 "12V IN" und "+12V / GND". Die Rueckseitenbeschriftung (Pinfunktionen, OUT1-OUT4, +12V/GND) ist an die neuen Pinpositionen verschoben. Rev-Text 0.16.
+- Zusaetzlich behoben: GND-Insel um R2.2 (BOOT0-Pull-down) oberhalb U3 – im Editorstand ohne Verbindung zur Hauptmasse; GND-Via an R2.2 ergaenzt.
+- Pruefung: DRC mit gefuellten Zonen 0 Verstoesse, **0 offene Verbindungen**, 0 Footprint-/Paritaetsfehler (`rev16_validation/drc.txt`); Masseflaechen zusaetzlich per Skript auf Inseln geprueft. Schaltplan unveraendert.
+
+# Historie (fruehere Staende, nicht mehr gueltig)
+
 ## Rev 0.15 – Umsetzung Layoutreview Rev 0.14 (30.11.2026)
 
 Grundlage: `LAYOUT_REVIEW_REV14_2026-11-30.md` (inkl. der Layoutaenderungen aus Commit "layouting" und dem ungespeicherten Stand bis 17:21, auf dem das Review beruht).
@@ -116,8 +129,6 @@ U2.OUT -> C5.1 -> Via -> B.Cu-Stamm -> Via an C11
 - **R14-04 Buck-Kapazitaet:** Neues Ziel fuer den Spannungsschritt eines Energiepakets: **<= 125 mV (2,5 % von 5 V)**. Rechnung nach TI LM5166 Gl. 31 mit 26,4 uH, I_LIM 1,375 A (max. der 500-mA-Stufe), 80 ns, 4,85 V: Ipk = 1,406 A (15 V Eingang) bzw. 1,451 A (30 V). Erforderlich 43,0 uF bzw. 45,9 uF; vorhanden 46,4 uF wirksam (Abschaetzung REGULATOR_REV04). Erwarteter Schritt ca. 116 mV bzw. 124 mV. Das bisherige 1-%-Ziel (48,5 mV) wuerde ca. 111-118 uF wirksam erfordern und wird bewusst nicht mehr verfolgt: Die 5-V-Verbraucher (Relaisspulen, TLT9251 VCC 4,5-5,5 V, LDO-Eingang mit PSRR) tolerieren den Schritt. C3/C20 bleiben unveraendert; Messung am Muster (Ripple an C3/C20 bei 10,5/15/30 V und Last 0-0,5 A, Lastsprung alle Relais) bleibt Pflicht.
 - **R14-05:** Leiterbahnstummel an R22 entfernt (R22/R23 sauber verbunden), drei Winkelabweichungen korrigiert (0 Abweichungen), Feld Description von C22-C25 und R24-R27 im PCB aus dem Schaltplan uebernommen.
 - Nachweise in `rev15_validation/` (DRC-Bericht `drc.txt` inklusive offener Verbindungen und Paritaet, Netzliste, Schaltplan-PDF). Netzliste gegenueber Rev 0.14 unveraendert.
-
-# Historie (fruehere Staende, nicht mehr gueltig)
 
 ## Rev 0.14 – Entkopplung STM32 (30.11.2026)
 
