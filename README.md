@@ -1,10 +1,10 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-KiCad-10-Projekt, **Arbeitsstand Rev 0.16 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Klemmleiste zusammengeschoben, Befestigungsbohrungen H3/H4 links und rechts neben der Klemmleiste, Bestueckungsdruck an den Klemmen erweitert. Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
+KiCad-10-Projekt, **Arbeitsstand Rev 0.17 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Freiraum der GND-Flaechen 0,3 -> 0,2 mm (Masseflaeche schliesst jetzt auch an den LQFP-Ecken), Layoutoptimierungen des Nutzers an C9/U3-GND. Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
 
 Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gueltige Spezifikation. Gueltig sind dieser Abschnitt, Schaltplan und Layout.
 
-## Aktuelle Spezifikation (Rev 0.16)
+## Aktuelle Spezifikation (Rev 0.17)
 
 ### Platine
 
@@ -13,7 +13,7 @@ Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gu
 | Abmessung | 99,75 x 60 mm, 2 Lagen, GND-Flaechen auf F.Cu und B.Cu |
 | Befestigung | 4x M3: H1 (103,6/103,6), H2 (196,2/120,6), H3 (103,75/151) links und H4 (194,5/151) rechts der Klemmleiste |
 | Leiterbahnregeln | nur 0/45/90 Grad, keine Breitenspruenge ausser an Abzweig/Via, keine spitzen Winkel, Bahnenden mittig im Pad |
-| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (`rev16_validation/`) |
+| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (`rev17_validation/`) |
 
 ### Wichtige Bauteile
 
@@ -91,6 +91,15 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 | revNN_validation/ | DRC/ERC/Netzlisten der jeweiligen Staende |
 | docs/reviews/ | Fruehere Reviews |
 
+## Rev 0.17 – GND-Flaechen mit 0,2 mm Freiraum (30.11.2026)
+
+- Freiraum der Zonen GND_F und GND_B von 0,3 auf 0,2 mm gesenkt (Mindestbreite 0,25 mm unveraendert, GND_BUCK hatte bereits 0,2 mm). Vorher blieben z. B. die Ecken von U3 zwischen Pin 12/13 und Pin 24/25 leer: diagonal nur ca. 0,77 mm zwischen den Pads, abzueglich 2 x 0,3 mm blieben 0,17 mm < 0,25 mm. Jetzt ist die Masse unter dem Chip auch dort mit der umgebenden Flaeche verbunden; insgesamt weniger zerschnittene Masseflaechen.
+- Fertigung: 0,2 mm Kupferabstand liegt innerhalb der ueblichen Standardklasse (z. B. JLCPCB/PCBWay 2 Lagen: 0,1-0,127 mm).
+- Enthaelt die Layoutaenderungen des Nutzers (C9 nach 143/103,85, neue GND-Anbindung U3/35 und Vias). Bestueckungsdruck C7/C9 neu platziert. Rev-Text 0.17.
+- DRC mit gefuellten Zonen: 0 Verstoesse, 0 offene Verbindungen, 0 Footprint-/Paritaetsfehler (`rev17_validation/drc.txt`).
+
+# Historie (fruehere Staende, nicht mehr gueltig)
+
 ## Rev 0.16 – Klemmleiste zwischen den Befestigungsbohrungen (30.11.2026)
 
 Grundlage ist der Editorstand des Nutzers (u. a. F1/D1 verschoben, C21/R27, Taster- und CAN-Routing angepasst).
@@ -101,8 +110,6 @@ Grundlage ist der Editorstand des Nutzers (u. a. F1/D1 verschoben, C21/R27, Tast
 - **Bestueckungsdruck oben:** Pinfunktionen im freien Streifen vor den Klemmengehaeusen (J1 "V+ GND", J2-J5 "NC NO COM" je unter dem Pin), "OUT1"-"OUT4" senkrecht neben den Klemmen, "12V IN" ueber H3. Die Rueckseitenbeschriftung (Pinfunktionen, OUT1-OUT4, +12V/GND) ist an die neuen Pinpositionen verschoben. Rev-Text 0.16.
 - Zusaetzlich behoben: GND-Insel um R2.2 (BOOT0-Pull-down) oberhalb U3 – im Editorstand ohne Verbindung zur Hauptmasse; GND-Via an R2.2 ergaenzt.
 - Pruefung: DRC mit gefuellten Zonen 0 Verstoesse, **0 offene Verbindungen**, 0 Footprint-/Paritaetsfehler (`rev16_validation/drc.txt`); Masseflaechen zusaetzlich per Skript auf Inseln geprueft. Schaltplan unveraendert.
-
-# Historie (fruehere Staende, nicht mehr gueltig)
 
 ## Rev 0.15 – Umsetzung Layoutreview Rev 0.14 (30.11.2026)
 
