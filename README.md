@@ -1,10 +1,10 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-KiCad-10-Projekt, **Arbeitsstand Rev 0.13 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Schaltplan blockweise mit Verbindungslinien neu gezeichnet, 5-V-Abgriff am Schaltregler (L1 -> C20 -> C3 -> Verbraucher), OSC_IN unter dem Quarz, Bestueckungsdruck ueberarbeitet. Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
+KiCad-10-Projekt, **Arbeitsstand Rev 0.14 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Entkopplung des STM32 neu (Zuordnung Kondensator -> Pin im Schaltplan, Fuehrung +3V3 -> Kondensatorpad -> MCU-Pin im Layout). Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
 
 Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gueltige Spezifikation. Gueltig sind dieser Abschnitt, Schaltplan und Layout.
 
-## Aktuelle Spezifikation (Rev 0.13)
+## Aktuelle Spezifikation (Rev 0.14)
 
 ### Platine
 
@@ -91,6 +91,28 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 | revNN_validation/ | DRC/ERC/Netzlisten der jeweiligen Staende |
 | docs/reviews/ | Fruehere Reviews |
 
+## Rev 0.14 – Entkopplung STM32 (30.11.2026)
+
+Zuordnung (Schaltplan und Layout identisch):
+
+| Pin U3 | Funktion | Kondensator(en) | Reihenfolge im Layout |
+|---|---|---|---|
+| 9 | VREF+ | C10 100 nF, C11 1 uF | LDO -> C11 -> Knoten -> C10 -> Pin 9 |
+| 24 | VDD | C8 100 nF | Strang -> C8 -> Pin 24 |
+| 36 | VDD | C7 100 nF, C9 4,7 uF | Strang (C9 am Strang) -> C7 -> Pin 36 |
+| 48 | VDD | C6 100 nF | Strang -> C6 -> Pin 48 |
+
+- **Schaltplan:** Jeder Versorgungspin hat einen eigenen Zweig mit eigenem +3V3-Symbol; der Kondensator sitzt im Zweig zwischen +3V3 und Pin. Beschriftung je Zweig (z. B. "VDD (Pin 48): C6"). Netzliste unveraendert (Netze und Bauteile identisch zu Rev 0.13), ERC 0.
+- **Layout:** Jeder Versorgungspin ist nur ueber das Pad seines Kondensators angebunden (per Skript geprueft: ohne das Kondensatorpad ist der Pin vom LDO getrennt). Bisher wurde Pin 48 direkt von der B.Cu-Zuleitung gespeist (C6 lag dahinter), Pin 36 und Pin 24 hingen an einem T-Knoten vor C7/C8 und C11 lag 6 mm vom Pin entfernt.
+  - C6 naeher an Pin 48 (y 103,0 -> 104,2), GND-Via direkt am Pad.
+  - C7 direkt neben Pin 36 (144,4/106,2 senkrecht -> 143,6/106,55 waagerecht); Pin 35 (VSS) ueber C7.2 an Masse.
+  - C8: +3V3-Strang endet am Pad C8.1, getrennt von der Leitung zum Pin.
+  - C11 (1 uF) an den Eingang der MCU-Versorgung neben C10 (129,2/116,4): Die B.Cu-Zuleitung vom LDO endet an C11.1, erst danach verzweigt die Versorgung zu C10/Pin 9, C6/Pin 48, C7/Pin 36 und C8/Pin 24.
+  - +5V-Strang auf B.Cu endet jetzt am Via an C3 (Anpassung an die Aenderung aus Commit "layouting").
+- Bestueckungsdruck fuer C6, C7, C10, C11, C13, C15 neu platziert. DRC 0 (gefuellte Zonen), Nachweise in `rev14_validation/`.
+
+# Historie (fruehere Staende, nicht mehr gueltig)
+
 ## Rev 0.13 – Schaltplan mit Linien, Reglerabgriff, OSC_IN, Bestueckungsdruck (30.11.2026)
 
 - **Schaltplan** blockweise neu gezeichnet: Versorgung, MCU, CAN, Taster/EEPROM/SWD und die vier Relaiskanaele sind innerhalb der Bloecke mit Leitungen verbunden; Netznamen nur noch an den Blockgrenzen (MCU-Pins, Steuersignale). Texte ueberlappen nicht mehr (v. a. Taster SW1-SW4). Netzliste unveraendert gegenueber Rev 0.12 (Netze und Bauteile identisch geprueft), ERC 0.
@@ -98,8 +120,6 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 - **OSC_IN** von Y1 zum STM32 diagonal unter dem Quarz gefuehrt (12,0 mm statt 16,7 mm). Y1_keepout_F laesst dafuer Leiterbahnen zu; eine DRC-Regel erlaubt dort nur OSC_IN/OSC_OUT.
 - **Bestueckungsdruck:** Alle Referenzen kleiner Bauteile neu platziert und waagerecht/senkrecht lesbar; wo neben dem Bauteil kein Platz ist, steht die Referenz versetzt mit Hinweislinie. Erweiterte Beschriftung: D5-D8 "CH1"-"CH4", Relais K1-K4 "CH1"-"CH4", D4 "HB", D13 "ERR", JP1 "TERM", J6 "SWD". Einzige Ausnahme: R26 (zwischen R25 und R27, eingeschlossen von C18 und Q2) nur auf F.Fab. Rueckseiten-Text auf Rev 0.13.
 - DRC 0 (mit gefuellten Zonen), ERC 0, Nachweise in `rev13_validation/`.
-
-# Historie (fruehere Staende, nicht mehr gueltig)
 
 ## Rev 0.12 – Umsetzung Layoutreview Rev 0.11 (30.11.2026)
 
