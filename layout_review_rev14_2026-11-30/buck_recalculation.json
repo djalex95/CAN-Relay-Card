@@ -1,6 +1,0 @@
-{
-  "old_packet_criterion_uF": 41.095281435891486,
-  "new_packet_criterion_uF": 110.89483505476703,
-  "documented_cap_estimate_uF": 46.4,
-  "note": "Same design criterion and assumptions as rev04; not simulated total ripple."
-}

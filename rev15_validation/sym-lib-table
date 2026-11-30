@@ -1,4 +1,0 @@
-(sym_lib_table
-	(version 7)
-	(lib (name "can_relay_card") (type "KiCad") (uri "${KIPRJMOD}/can_relay_card.kicad_sym") (options "") (descr "Projektsymbole CAN-Relaiskarte"))
-)

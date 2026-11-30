@@ -13,6 +13,11 @@ can_relay_card_drc_violations.json
 *.dsn
 *.ses
 
+# Reproduzierbare Ausgaben und Python-Zwischendateien
+/build/
+__pycache__/
+*.py[cod]
+
 # Lokale Arbeitsordner
 _to_delete/
 backups/

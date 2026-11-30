@@ -13,7 +13,7 @@ Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gu
 | Abmessung | 99,75 x 60 mm, 2 Lagen, GND-Flaechen auf F.Cu und B.Cu |
 | Befestigung | 4x M3: H1 (103,6/103,6), H2 (196,2/120,6), H3 (103,75/151) links und H4 (194,5/151) rechts der Klemmleiste |
 | Leiterbahnregeln | nur 0/45/90 Grad, keine Breitenspruenge ausser an Abzweig/Via, keine spitzen Winkel, Bahnenden mittig im Pad |
-| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (`rev17_validation/`) |
+| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (`docs/reviews/archive/rev17_validation/`) |
 
 ### Wichtige Bauteile
 
@@ -80,23 +80,33 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 - **Vias in SMD-Pads:** an R24.2 (BTN1) und R5.1 (LED_HB) sowie an einigen Masse-Pads von Abblockkondensatoren liegt das Via im Pad. Diese Vias ebenfalls verschliessen (Tenting/Plugging, IPC-4761), damit kein Lot abfliesst; alternativ mit dem Bestuecker abstimmen.
 - L1: Saettigungsstrom > 1,4 A (siehe 5-V-Budget).
 
+### Prototypenstand und Repository
+
+Rev 0.17 ist als Ausgangsstand fuer einen Prototypen vorgesehen (Entscheidung vom 30.11.2026), nicht als Serienfreigabe. Die offenen Regler- und Fertigungspunkte stehen im [Prototypenplan](docs/design/PROTOTYPE_REV17.md). Es wurde noch keine Bestellung durch dieses Repository ausgefuehrt.
+
+Aktueller [Abschlussreview](docs/reviews/REVIEW_REV17_2026-11-30.md), [Review-Index](docs/reviews/README.md) und [Bereinigungsprotokoll](docs/REPOSITORY_CLEANUP_2026-11-30.md).
+
+Neue DRC-/ERC-Ausgaben entstehen mit `python tools/validate.py` unter dem ignorierten `build/validation/`. Aktive Fertigungsdaten immer aus den KiCad-Dateien im Projektstamm erzeugen; historische PDFs und Bilder unter `docs/reviews/archive/` sind keine Bestelldaten.
+
 ### Inhalt
 
 | Datei / Ordner | Inhalt |
 |---|---|
 | can_relay_card.kicad_sch / .kicad_pcb / .kicad_pro / .kicad_dru | Schaltplan, Layout, Projekt- und Zusatzregeln |
 | can_relay_card.kicad_sym / .pretty / 3dmodels | Projektbibliotheken |
-| LAYOUT_REVIEW_REV09_2026-11-29.md, layout_review_2026-11-29/ | Review zu Rev 0.9 |
-| REGULATOR_REV04.md, rev04_validation/ | Reglerauslegung mit Nachweisen |
-| revNN_validation/ | DRC/ERC/Netzlisten der jeweiligen Staende |
-| docs/reviews/ | Fruehere Reviews |
+| docs/reviews/LAYOUT_REVIEW_REV09_2026-11-29.md, docs/reviews/archive/layout_review_2026-11-29/ | Review zu Rev 0.9 |
+| docs/design/REGULATOR_REV04.md, docs/reviews/archive/rev04_validation/ | Reglerauslegung mit Nachweisen |
+| docs/reviews/archive/ | Historische Pruefnachweise; vollstaendige alte Projekte und Netzlisten bleiben in Git nachvollziehbar |
+| docs/reviews/ | Aktueller Abschlussreview, Index und fruehere Reviews |
+| tools/ | Aktuelle Validierung sowie ausdruecklich historische Rev-0.4-Migrationsskripte |
+| build/ (ignoriert) | Neue generierte Pruef- und Fertigungsausgaben |
 
 ## Rev 0.17 – GND-Flaechen mit 0,2 mm Freiraum (30.11.2026)
 
 - Freiraum der Zonen GND_F und GND_B von 0,3 auf 0,2 mm gesenkt (Mindestbreite 0,25 mm unveraendert, GND_BUCK hatte bereits 0,2 mm). Vorher blieben z. B. die Ecken von U3 zwischen Pin 12/13 und Pin 24/25 leer: diagonal nur ca. 0,77 mm zwischen den Pads, abzueglich 2 x 0,3 mm blieben 0,17 mm < 0,25 mm. Jetzt ist die Masse unter dem Chip auch dort mit der umgebenden Flaeche verbunden; insgesamt weniger zerschnittene Masseflaechen.
 - Fertigung: 0,2 mm Kupferabstand liegt innerhalb der ueblichen Standardklasse (z. B. JLCPCB/PCBWay 2 Lagen: 0,1-0,127 mm).
 - Enthaelt die Layoutaenderungen des Nutzers (C9 nach 143/103,85, neue GND-Anbindung U3/35 und Vias). Bestueckungsdruck C7/C9 neu platziert. Rev-Text 0.17.
-- DRC mit gefuellten Zonen: 0 Verstoesse, 0 offene Verbindungen, 0 Footprint-/Paritaetsfehler (`rev17_validation/drc.txt`).
+- DRC mit gefuellten Zonen: 0 Verstoesse, 0 offene Verbindungen, 0 Footprint-/Paritaetsfehler (`docs/reviews/archive/rev17_validation/drc.txt`).
 
 # Historie (fruehere Staende, nicht mehr gueltig)
 
@@ -109,11 +119,11 @@ Grundlage ist der Editorstand des Nutzers (u. a. F1/D1 verschoben, C21/R27, Tast
 - Relaisausgaenge K1-K3 neu gefuehrt (2,5 mm, F.Cu und B.Cu parallel wie bisher, 45-Grad-Versatz zur neuen Klemmenposition, Regel "Relais Abstand" 0,5 mm eingehalten); K4/J5 unveraendert. VIN_RAW von J1.1 neu zu F1 (1 mm). 11 GND-Stitching-Vias im Bereich von Bohrung und Kontaktbahnen entfernt.
 - **Bestueckungsdruck oben:** Pinfunktionen im freien Streifen vor den Klemmengehaeusen (J1 "V+ GND", J2-J5 "NC NO COM" je unter dem Pin), "OUT1"-"OUT4" senkrecht neben den Klemmen, "12V IN" ueber H3. Die Rueckseitenbeschriftung (Pinfunktionen, OUT1-OUT4, +12V/GND) ist an die neuen Pinpositionen verschoben. Rev-Text 0.16.
 - Zusaetzlich behoben: GND-Insel um R2.2 (BOOT0-Pull-down) oberhalb U3 – im Editorstand ohne Verbindung zur Hauptmasse; GND-Via an R2.2 ergaenzt.
-- Pruefung: DRC mit gefuellten Zonen 0 Verstoesse, **0 offene Verbindungen**, 0 Footprint-/Paritaetsfehler (`rev16_validation/drc.txt`); Masseflaechen zusaetzlich per Skript auf Inseln geprueft. Schaltplan unveraendert.
+- Pruefung: DRC mit gefuellten Zonen 0 Verstoesse, **0 offene Verbindungen**, 0 Footprint-/Paritaetsfehler (`docs/reviews/archive/rev16_validation/drc.txt`); Masseflaechen zusaetzlich per Skript auf Inseln geprueft. Schaltplan unveraendert.
 
 ## Rev 0.15 – Umsetzung Layoutreview Rev 0.14 (30.11.2026)
 
-Grundlage: `LAYOUT_REVIEW_REV14_2026-11-30.md` (inkl. der Layoutaenderungen aus Commit "layouting" und dem ungespeicherten Stand bis 17:21, auf dem das Review beruht).
+Grundlage: `docs/reviews/LAYOUT_REVIEW_REV14_2026-11-30.md` (inkl. der Layoutaenderungen aus Commit "layouting" und dem ungespeicherten Stand bis 17:21, auf dem das Review beruht).
 
 - **R14-01 GND-Insel (P1):** U3/35, C7/2 und C9/2 lagen auf einer Kupferinsel ohne Verbindung zum Haupt-GND (Rev 0.14 hatte das uebersehen: der DRC-Bericht meldete eine offene Zonenverbindung). Zusaetzliches GND-Via bei (145,5/103,8) verbindet die rueckseitige Teilflaeche unter C7 mit der Hauptmasse auf F.Cu (im Review getestet). Zusaetzlich ist der +3V3-Ring bei R6/C9 entfernt. DRC jetzt **0 Verstoesse, 0 offene Verbindungen, 0 Footprint-/Paritaetsfehler**.
 - **R14-02 C5:** U2.OUT ist wieder direkt auf F.Cu (0,4 mm) mit C5.1 verbunden, die Verbindung ueber zwei Vias und B.Cu ist entfernt. Der Verteilungspunkt ist das Via direkt an C5.1; ohne das Pad C5.1 ist U2.OUT von allen Verbrauchern getrennt (Skriptpruefung).
@@ -135,7 +145,7 @@ U2.OUT -> C5.1 -> Via -> B.Cu-Stamm -> Via an C11
   - **Nicht umgesetzt: U3/24 aus dem Peripheriezweig loesen.** Eine eigene Zuleitung vom MCU-Knoten zu C8 ist auf beiden Lagen nicht routbar (B.Cu durch SWD/I2C/Taster-Vertikalen unter der MCU gesperrt, F.Cu durch die breite +5V-Leitung zu U4 und C12/VCAP; Labyrinthsuche ohne Ergebnis). Eine lange Umwegleitung waere laut Review kontraproduktiv. U3/24 bleibt ueber den Peripherieverteiler versorgt, dessen Strom nicht durch ein MCU-Kondensatorpad fliesst; C8 sitzt weiterhin im Pfad vor dem Pin. Ebenso fliesst der Verteilerstrom durch das Pad C21.1 (EEPROM-Kondensator), funktional unkritisch.
 - **R14-04 Buck-Kapazitaet:** Neues Ziel fuer den Spannungsschritt eines Energiepakets: **<= 125 mV (2,5 % von 5 V)**. Rechnung nach TI LM5166 Gl. 31 mit 26,4 uH, I_LIM 1,375 A (max. der 500-mA-Stufe), 80 ns, 4,85 V: Ipk = 1,406 A (15 V Eingang) bzw. 1,451 A (30 V). Erforderlich 43,0 uF bzw. 45,9 uF; vorhanden 46,4 uF wirksam (Abschaetzung REGULATOR_REV04). Erwarteter Schritt ca. 116 mV bzw. 124 mV. Das bisherige 1-%-Ziel (48,5 mV) wuerde ca. 111-118 uF wirksam erfordern und wird bewusst nicht mehr verfolgt: Die 5-V-Verbraucher (Relaisspulen, TLT9251 VCC 4,5-5,5 V, LDO-Eingang mit PSRR) tolerieren den Schritt. C3/C20 bleiben unveraendert; Messung am Muster (Ripple an C3/C20 bei 10,5/15/30 V und Last 0-0,5 A, Lastsprung alle Relais) bleibt Pflicht.
 - **R14-05:** Leiterbahnstummel an R22 entfernt (R22/R23 sauber verbunden), drei Winkelabweichungen korrigiert (0 Abweichungen), Feld Description von C22-C25 und R24-R27 im PCB aus dem Schaltplan uebernommen.
-- Nachweise in `rev15_validation/` (DRC-Bericht `drc.txt` inklusive offener Verbindungen und Paritaet, Netzliste, Schaltplan-PDF). Netzliste gegenueber Rev 0.14 unveraendert.
+- Nachweise in `docs/reviews/archive/rev15_validation/` (DRC-Bericht `drc.txt` inklusive offener Verbindungen und Paritaet sowie Schaltplan-PDF; Netzliste im damaligen Git-Stand). Netzliste gegenueber Rev 0.14 unveraendert.
 
 ## Rev 0.14 – Entkopplung STM32 (30.11.2026)
 
@@ -155,7 +165,7 @@ Zuordnung (Schaltplan und Layout identisch):
   - C8: +3V3-Strang endet am Pad C8.1, getrennt von der Leitung zum Pin.
   - C11 (1 uF) an den Eingang der MCU-Versorgung neben C10 (129,2/116,4): Die B.Cu-Zuleitung vom LDO endet an C11.1, erst danach verzweigt die Versorgung zu C10/Pin 9, C6/Pin 48, C7/Pin 36 und C8/Pin 24.
   - +5V-Strang auf B.Cu endet jetzt am Via an C3 (Anpassung an die Aenderung aus Commit "layouting").
-- Bestueckungsdruck fuer C6, C7, C10, C11, C13, C15 neu platziert. DRC 0 (gefuellte Zonen), Nachweise in `rev14_validation/`.
+- Bestueckungsdruck fuer C6, C7, C10, C11, C13, C15 neu platziert. DRC 0 (gefuellte Zonen), Nachweise in `docs/reviews/archive/rev14_validation/`.
 
 ## Rev 0.13 – Schaltplan mit Linien, Reglerabgriff, OSC_IN, Bestueckungsdruck (30.11.2026)
 
@@ -163,11 +173,11 @@ Zuordnung (Schaltplan und Layout identisch):
 - **Schaltregler 5 V:** Der Abgriff liegt nicht mehr zwischen Spule und Ausgangskondensatoren. Reihenfolge jetzt L1.2 -> C20 -> C3 -> Verbraucher; die Zuleitung zu U2/C4 (3,3 V) und zu Relais/CAN beginnt erst am Via an C20. Die Rueckfuehrung an Pin 8 (VOUT-Sense) des LM5166 geht ueber ein eigenes Via direkt am Pad L1.2. C5 (3,3 V) neu angebunden.
 - **OSC_IN** von Y1 zum STM32 diagonal unter dem Quarz gefuehrt (12,0 mm statt 16,7 mm). Y1_keepout_F laesst dafuer Leiterbahnen zu; eine DRC-Regel erlaubt dort nur OSC_IN/OSC_OUT.
 - **Bestueckungsdruck:** Alle Referenzen kleiner Bauteile neu platziert und waagerecht/senkrecht lesbar; wo neben dem Bauteil kein Platz ist, steht die Referenz versetzt mit Hinweislinie. Erweiterte Beschriftung: D5-D8 "CH1"-"CH4", Relais K1-K4 "CH1"-"CH4", D4 "HB", D13 "ERR", JP1 "TERM", J6 "SWD". Einzige Ausnahme: R26 (zwischen R25 und R27, eingeschlossen von C18 und Q2) nur auf F.Fab. Rueckseiten-Text auf Rev 0.13.
-- DRC 0 (mit gefuellten Zonen), ERC 0, Nachweise in `rev13_validation/`.
+- DRC 0 (mit gefuellten Zonen), ERC 0, Nachweise in `docs/reviews/archive/rev13_validation/`.
 
 ## Rev 0.12 – Umsetzung Layoutreview Rev 0.11 (30.11.2026)
 
-Vorheriger Stand: Rev 0.11 (Commit `ddd6784`). Pruefprotokoll und Netzliste: `rev12_validation/`. Grundlage: `LAYOUT_REVIEW_REV11_2026-11-30.md`.
+Vorheriger Stand: Rev 0.11 (Commit `ddd6784`). Historisches Pruefprotokoll (Netzliste im damaligen Git-Stand): `docs/reviews/archive/rev12_validation/`. Grundlage: `docs/reviews/LAYOUT_REVIEW_REV11_2026-11-30.md`.
 
 - **R11-01 Eingangsschutz:** Die falsche Aussage, eine 1-2-A-Flachsicherung begrenze den Fehlerstrom unter 20 A, ist entfernt. Die Schutzkoordination ist jetzt als offene Anwendervoraussetzung beschrieben; "D1 leitend" ist als zu pruefender Fehlerfall gekennzeichnet.
 - **R11-02 5-V-Budget:** Auslegungstemperatur -20 C festgelegt, Worst-Case-Budget erstellt (ca. 307 mA). **R1 von 56,2 kOhm auf 24,9 kOhm** (LM5166 500-mA-Stufe mit moduliertem Spitzenstrom). Anforderung an L1 (Isat > 1,4 A) in die Fertigungsanforderungen aufgenommen. Layout des Reglers unveraendert.
@@ -179,7 +189,7 @@ Vorheriger Stand: Rev 0.11 (Commit `ddd6784`). Pruefprotokoll und Netzliste: `re
 
 ## Rev 0.11 – Relais mit 5-V-Spule, vier Taster (30.11.2026)
 
-Vorheriger Stand: Rev 0.10 (Commit `fd235ad`). Pruefprotokoll und Netzliste: `rev11_validation/`.
+Vorheriger Stand: Rev 0.10 (Commit `fd235ad`). Historisches Pruefprotokoll (Netzliste im damaligen Git-Stand): `docs/reviews/archive/rev11_validation/`.
 
 - **Relais K1-K4: TE/Schrack PE014005 statt Omron G5Q-1 DC12.** Eine G5Q mit 5-V-Spule gibt es als SPDT nur mit 400 mW (G5Q-1 DC5, 80 mA); die sparsamen 200-mW-Varianten der G5Q gibt es nur als Schliesser (ohne NC). Die PE014005 ist SPDT mit 200 mW (40 mA bei 5 V) und nur 10 mm hoch.
   - Footprint `Relay_SPDT_TE_PE014005` nach Datenblatt (Raster 2,54 mm, Bohrung 1,3 mm). Spule, COM und NO liegen wie beim G5Q, nur NC sitzt 2,54 mm weiter aussen direkt unter NO. Relaisposition und Raster bleiben gleich.
@@ -194,7 +204,7 @@ Vorheriger Stand: Rev 0.10 (Commit `fd235ad`). Pruefprotokoll und Netzliste: `re
 
 ## Rev 0.10 – Umsetzung Layoutreview Rev 0.9 (30.11.2026)
 
-Vorheriger Stand: Rev 0.9 (Commit `0c78b80`). Pruefprotokoll: `rev10_validation/`.
+Vorheriger Stand: Rev 0.9 (Commit `0c78b80`). Pruefprotokoll: `docs/reviews/archive/rev10_validation/`.
 
 - **Quarz Y1:** 270 Grad gedreht und naeher an U3. OSC_OUT laeuft direkt (ca. 4 mm) von Y1.3 auf PH1, OSC_IN um die Oberseite des Quarzes zu PH0; beide nur auf F.Cu, ohne Vias. C14 direkt neben Y1.1, C15 direkt unter Y1.3, beide mit eigenem GND-Via. Gesamte Oszillatorkupferlaenge 22,4 mm (vorher 44 mm, mit 2 Vias).
 - Unter Y1 keine fremden Bahnen mehr (I2C_SCL und +5V entfernt); Sperrflaechen auf beiden Lagen verhindern erneutes Umrouten. C10 (VREF+) und C13 (NRST) neu platziert, U3-Massepin 8 mit Via unter dem Gehaeuse. HB/ERR-LEDs (D4/D13, R5/R21) in den freien Bereich unter den Quarz verlegt.
@@ -207,7 +217,7 @@ Vorheriger Stand: Rev 0.9 (Commit `0c78b80`). Pruefprotokoll: `rev10_validation/
 
 ## Rev 0.9 – Polyfuse, Breite 100 mm, Konfigurations-EEPROM (29.11.2026)
 
-Vorheriger Stand: Rev 0.8 (Commit `afa67bc`). Pruefprotokoll und Netzliste: `rev09_validation/`.
+Vorheriger Stand: Rev 0.8 (Commit `afa67bc`). Historisches Pruefprotokoll (Netzliste im damaligen Git-Stand): `docs/reviews/archive/rev09_validation/`.
 
 - **F1: SMD-Polyfuse statt MINI-Sicherungshalter.** Littelfuse 1812L075/33DR (1812, I_hold 0,75 A, I_trip 1,5 A, 33 V DC, I_max 20 A). Bei 85 C haelt sie laut Datenblatt noch ca. 0,36 A; die Last liegt bei ca. 0,25 A. Footprint `Fuse_1812_4532Metric` neu im Projekt.
 - **Platine 99,75 x 60 mm** (vorher 108 x 60 mm):
@@ -226,7 +236,7 @@ Vorheriger Stand: Rev 0.8 (Commit `afa67bc`). Pruefprotokoll und Netzliste: `rev
 
 ## Rev 0.8 – WAGO-Hebelklemmen, 3D-Modelle (29.11.2026)
 
-Vorheriger Stand: Rev 0.7 (Arbeitsstand, nicht separat committet). Pruefprotokoll und Netzliste: `rev08_validation/`.
+Vorheriger Stand: Rev 0.7 (Arbeitsstand, nicht separat committet). Historisches Pruefprotokoll (Netzliste im damaligen Git-Stand): `docs/reviews/archive/rev08_validation/`.
 
 | Bauteil | Rev 0.7 | Rev 0.8 |
 |---|---|---|
@@ -244,7 +254,7 @@ Vorheriger Stand: Rev 0.7 (Arbeitsstand, nicht separat committet). Pruefprotokol
 
 ## Rev 0.7 – Federklemmen, 45-Grad-Knicke, mittige Padanbindung (29.11.2026)
 
-Vorheriger Stand: Rev 0.6 (Arbeitsstand vom 29.11.2026 00:40, nicht separat committet). Pruefprotokoll und Netzliste: `rev07_validation/`.
+Vorheriger Stand: Rev 0.6 (Arbeitsstand vom 29.11.2026 00:40, nicht separat committet). Historisches Pruefprotokoll (Netzliste im damaligen Git-Stand): `docs/reviews/archive/rev07_validation/`.
 
 | Bauteil | Rev 0.6 | Rev 0.7 |
 |---|---|---|
@@ -263,7 +273,7 @@ Vorheriger Stand: Rev 0.6 (Arbeitsstand vom 29.11.2026 00:40, nicht separat comm
 
 ## Rev 0.6 – kompakte Relais und Klemmen, Leiterbahnregeln (29.11.2026)
 
-Vorheriger Stand (Rev 0.5): Git-Commit `45002d1`. Pruefprotokoll und Netzliste: `rev06_validation/`.
+Vorheriger Stand (Rev 0.5): Git-Commit `45002d1`. Historisches Pruefprotokoll (Netzliste im damaligen Git-Stand): `docs/reviews/archive/rev06_validation/`.
 
 | Bauteil | Vorher | Rev 0.6 |
 |---|---|---|
@@ -281,7 +291,7 @@ Vorheriger Stand (Rev 0.5): Git-Commit `45002d1`. Pruefprotokoll und Netzliste: 
 
 ## Schaltreglerlayout Rev 0.5 (Abgleich mit LM5166-Datenblatt, Abschnitt 10 / Abb. 90)
 
-Sicherung des vorherigen Stands: `backups/before_rev05/`. Pruefprotokoll: `rev05_validation/drc.txt`.
+Sicherung des vorherigen Stands: `backups/before_rev05/`. Pruefprotokoll: `docs/reviews/archive/rev05_validation/drc.txt`.
 
 - L1 waagerecht ueber U1 (0 Grad, Mitte 112,6/107,4): SW-Pad ueber Pin 1, Ausgangspad rechts – wie im TI-Beispiel.
 - C20 und C3 (je 100 uF) direkt unter dem L1-Ausgang, um 180 Grad gedreht: Massepads zeigen zu U1, Pluspads nach aussen.
@@ -367,10 +377,10 @@ Weiterhin enthaltene Aenderungen aus Review 2:
 ## Stand der Pruefungen
 
 - ERC: 0 Fehler, 0 Warnungen.
-- DRC Rev 0.4 mit gefuellten Zonen und Schaltplan-Paritaet: 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (`rev04_validation/drc.txt`).
+- DRC Rev 0.4 mit gefuellten Zonen und Schaltplan-Paritaet: 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (`docs/reviews/archive/rev04_validation/drc.txt`).
 - Winkelpruefung: 0 von 750 Segmenten ausserhalb der 45-Grad-Richtungen.
-- Alle 284 vorhandenen Pin-Netz-Zuordnungen erhalten; neu nur C20 zwischen +5V und GND (`rev04_validation/verification.json`).
-- Aktuelle Ansichten und Kennlinien liegen in `rev04_validation/`. Die Reviews unter `docs/reviews/` beschreiben historische Staende und sind keine aktuellen Fertigungsdaten.
+- Alle 284 vorhandenen Pin-Netz-Zuordnungen erhalten; neu nur C20 zwischen +5V und GND (`docs/reviews/archive/rev04_validation/verification.json`).
+- Aktuelle Ansichten und Kennlinien liegen in `docs/reviews/archive/rev04_validation/`. Die Reviews unter `docs/reviews/` beschreiben historische Staende und sind keine aktuellen Fertigungsdaten.
 
 ## Offene Punkte vor Fertigung
 

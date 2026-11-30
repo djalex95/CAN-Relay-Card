@@ -25,7 +25,7 @@ P1 bedeutet hier: vor Fertigungsfreigabe korrigieren beziehungsweise belastbar n
 - Winkelprüfung: **0 Abweichungen bei 751 geraden Leiterbahnsegmenten**, geometrische Toleranz 2 µm. Erlaubt sind Vielfache von 45°, einschließlich 135° usw.
 - Die Projektkonfiguration deaktiviert einzelne DRC-/ERC-Kategorien; die Ergebnisse gelten für diese Konfiguration. Unter anderem werden fehlende Courtyards und Footprint-Filter nicht vollständig geprüft. Ein sauberer DRC ersetzt keine Prüfung der Reglerstromschleifen.
 
-Nachweise: [DRC](review3_drc.txt), [ERC](review3_erc.txt), [Geometrie](review3_geometry.json), [Netzliste](review3_netlist.net), [Analyseprogramm](review3_analyze.py). Die Datei `review3_filled.kicad_pcb` ist ausschließlich die für dieses Review gefüllte Prüfkopie.
+Nachweise: [DRC](review3_drc.txt), [ERC](review3_erc.txt), [Geometrie](review3_geometry.json), [Netzliste] (historische Datei im Git-Stand vor der Bereinigung), [Analyseprogramm](review3_analyze.py). Die Datei `review3_filled.kicad_pcb` ist ausschließlich die für dieses Review gefüllte Prüfkopie.
 
 ## 2. Herstellerunterlagen und Auswahl des passenden Referenzdesigns
 
