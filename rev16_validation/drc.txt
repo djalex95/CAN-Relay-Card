@@ -1,5 +1,5 @@
 ** Drc report for can_relay_card.kicad_pcb **
-** Created on 2026-11-30T21:39:30 **
+** Created on 2026-11-30T21:46:53 **
 ** Report includes: Errors, Warnings **
 
 ** Found 0 DRC violations **
