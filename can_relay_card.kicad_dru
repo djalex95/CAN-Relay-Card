@@ -33,3 +33,9 @@
   (condition "A.Type == 'Track' && (A.insideCourtyard('U3') || A.insideCourtyard('U1'))")
   (constraint track_width (min 0.15mm))
 )
+
+# Unter dem Quarz Y1 nur OSC_IN/OSC_OUT auf F.Cu
+(rule "Y1 nur Oszillator"
+  (condition "A.Type == 'Track' && A.intersectsArea('Y1_keepout_F') && A.NetName != '/OSC_IN' && A.NetName != '/OSC_OUT'")
+  (constraint disallow track)
+)

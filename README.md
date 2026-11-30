@@ -1,10 +1,10 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-KiCad-10-Projekt, **Arbeitsstand Rev 0.12 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Umsetzung `LAYOUT_REVIEW_REV11_2026-11-30.md` (U1 auf 500-mA-Stufe, Taster-Pull-ups/-Filter, Dokumentation Schutz und NC-Kontakt). Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
+KiCad-10-Projekt, **Arbeitsstand Rev 0.13 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Schaltplan blockweise mit Verbindungslinien neu gezeichnet, 5-V-Abgriff am Schaltregler (L1 -> C20 -> C3 -> Verbraucher), OSC_IN unter dem Quarz, Bestueckungsdruck ueberarbeitet. Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
 
 Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gueltige Spezifikation. Gueltig sind dieser Abschnitt, Schaltplan und Layout.
 
-## Aktuelle Spezifikation (Rev 0.12)
+## Aktuelle Spezifikation (Rev 0.13)
 
 ### Platine
 
@@ -76,7 +76,7 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 
 - **J6 (Tag-Connect TC2030):** Vias in den Pads 1-4 gefuellt und metallisch verschlossen (VIPPO, IPC-4761 Typ VII). Ohne ebene Pads keine sichere Pogo-Kontaktierung.
 - **U1 (LM5166, Thermalpad):** 6 Vias 0,3 mm im Pad; mit dem Bestuecker Lotabfluss/Pastenfenster klaeren, bevorzugt gefuellt/verschlossen (Typ VII) oder Tenting auf der Unterseite.
-- Unter Y1 sind Leiterbahnen und Vias per Sperrflaechen (Y1_keepout_F/B) ausgeschlossen; Massefuellung ist erlaubt.
+- Unter Y1 sind Vias (F/B) und B.Cu-Leiterbahnen per Sperrflaechen (Y1_keepout_F/B) ausgeschlossen; auf F.Cu ist dort nur OSC_IN/OSC_OUT erlaubt (Regel "Y1 nur Oszillator" in der .kicad_dru). Massefuellung ist erlaubt.
 - **Vias in SMD-Pads:** an R24.2 (BTN1) und R5.1 (LED_HB) sowie an einigen Masse-Pads von Abblockkondensatoren liegt das Via im Pad. Diese Vias ebenfalls verschliessen (Tenting/Plugging, IPC-4761), damit kein Lot abfliesst; alternativ mit dem Bestuecker abstimmen.
 - L1: Saettigungsstrom > 1,4 A (siehe 5-V-Budget).
 
@@ -91,6 +91,16 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 | revNN_validation/ | DRC/ERC/Netzlisten der jeweiligen Staende |
 | docs/reviews/ | Fruehere Reviews |
 
+## Rev 0.13 – Schaltplan mit Linien, Reglerabgriff, OSC_IN, Bestueckungsdruck (30.11.2026)
+
+- **Schaltplan** blockweise neu gezeichnet: Versorgung, MCU, CAN, Taster/EEPROM/SWD und die vier Relaiskanaele sind innerhalb der Bloecke mit Leitungen verbunden; Netznamen nur noch an den Blockgrenzen (MCU-Pins, Steuersignale). Texte ueberlappen nicht mehr (v. a. Taster SW1-SW4). Netzliste unveraendert gegenueber Rev 0.12 (Netze und Bauteile identisch geprueft), ERC 0.
+- **Schaltregler 5 V:** Der Abgriff liegt nicht mehr zwischen Spule und Ausgangskondensatoren. Reihenfolge jetzt L1.2 -> C20 -> C3 -> Verbraucher; die Zuleitung zu U2/C4 (3,3 V) und zu Relais/CAN beginnt erst am Via an C20. Die Rueckfuehrung an Pin 8 (VOUT-Sense) des LM5166 geht ueber ein eigenes Via direkt am Pad L1.2. C5 (3,3 V) neu angebunden.
+- **OSC_IN** von Y1 zum STM32 diagonal unter dem Quarz gefuehrt (12,0 mm statt 16,7 mm). Y1_keepout_F laesst dafuer Leiterbahnen zu; eine DRC-Regel erlaubt dort nur OSC_IN/OSC_OUT.
+- **Bestueckungsdruck:** Alle Referenzen kleiner Bauteile neu platziert und waagerecht/senkrecht lesbar; wo neben dem Bauteil kein Platz ist, steht die Referenz versetzt mit Hinweislinie. Erweiterte Beschriftung: D5-D8 "CH1"-"CH4", Relais K1-K4 "CH1"-"CH4", D4 "HB", D13 "ERR", JP1 "TERM", J6 "SWD". Einzige Ausnahme: R26 (zwischen R25 und R27, eingeschlossen von C18 und Q2) nur auf F.Fab. Rueckseiten-Text auf Rev 0.13.
+- DRC 0 (mit gefuellten Zonen), ERC 0, Nachweise in `rev13_validation/`.
+
+# Historie (fruehere Staende, nicht mehr gueltig)
+
 ## Rev 0.12 – Umsetzung Layoutreview Rev 0.11 (30.11.2026)
 
 Vorheriger Stand: Rev 0.11 (Commit `ddd6784`). Pruefprotokoll und Netzliste: `rev12_validation/`. Grundlage: `LAYOUT_REVIEW_REV11_2026-11-30.md`.
@@ -102,8 +112,6 @@ Vorheriger Stand: Rev 0.11 (Commit `ddd6784`). Pruefprotokoll und Netzliste: `re
 - **Footprint PE014005:** Pinlage aus der Unteransicht des Datenblatts (gespiegelt auf Draufsicht). Vor der Bestellung 1:1-Ausdruck mit echtem Relais abgleichen (bei falscher Spiegelung waeren NO/NC vertauscht).
 - R11-05 (OSC_IN) bewusst nicht umgesetzt.
 - ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen. Leiterbahnregeln erfuellt (0 Knicke ungleich 45 Grad, 0 Breitenspruenge, 0 spitze Winkel).
-
-# Historie (fruehere Staende, nicht mehr gueltig)
 
 ## Rev 0.11 – Relais mit 5-V-Spule, vier Taster (30.11.2026)
 
