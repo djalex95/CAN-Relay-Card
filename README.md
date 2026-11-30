@@ -1,10 +1,10 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-KiCad-10-Projekt, **Arbeitsstand Rev 0.10 (30.11.2026)** – keine Fertigungsfreigabe. Grundlage der letzten Aenderungen: `LAYOUT_REVIEW_REV09_2026-11-29.md` (thermische Punkte bewusst noch offen).
+KiCad-10-Projekt, **Arbeitsstand Rev 0.11 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Relais mit 5-V-Spule (TE PE014005) und vier Taster an der MCU. Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
 
 Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gueltige Spezifikation. Gueltig sind dieser Abschnitt, Schaltplan und Layout.
 
-## Aktuelle Spezifikation (Rev 0.10)
+## Aktuelle Spezifikation (Rev 0.11)
 
 ### Platine
 
@@ -13,24 +13,25 @@ Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gu
 | Abmessung | 99,75 x 60 mm, 2 Lagen, GND-Flaechen auf F.Cu und B.Cu |
 | Befestigung | 4x M3: H1 (103,6/103,6), H2 (196,2/120,6), H3 (103,75/129,5), H4 (194,5/151) |
 | Leiterbahnregeln | nur 0/45/90 Grad, keine Breitenspruenge ausser an Abzweig/Via, keine spitzen Winkel, Bahnenden mittig im Pad |
-| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen (`rev10_validation/`) |
+| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen (`rev11_validation/`) |
 
 ### Wichtige Bauteile
 
 | Ref | Bauteil | Bemerkung |
 |---|---|---|
 | U3 | STM32C552CET6 (LQFP48) | HSE 8 MHz (Y1), SWD ueber J6 |
-| U1 / U2 | LM5166X (5 V) / NCP730 (3,3 V) | Reglerlayout seit Rev 0.5 unveraendert |
+| U1 / U2 | LM5166X (5 V) / NCP730 (3,3 V) | Reglerlayout seit Rev 0.5 unveraendert; U1 versorgt ab Rev 0.11 auch die Relaisspulen (5-V-Budget siehe unten) |
 | U4 | TLT9251VLE | CAN-FD-Transceiver, VIO 3,3 V |
 | U5 | M24C04-FMC6TG | I2C-EEPROM (Adresse 0x50, /WC = GND), I2C1 PB6/PB7, Pull-ups R22/R23 4,7 kOhm |
-| K1-K4 | Omron G5Q-1 DC12 | SPDT; Kontakt NO 5 A / NC 3 A bei 30 V DC (Herstellerangabe, kein Kartennachweis) |
+| K1-K4 | TE/Schrack PE014005 | SPDT, Spule 5 V / 40 mA / 125 Ohm (200 mW), 5 A, 20 x 10 x 10 mm. Gleiche Pinlage wie G5Q bis auf NC (liegt unter NO). Datenblatt nennt 5 A bei 30 V DC fuer NO; DC-Wert fuer NC dort nicht angegeben, am Muster pruefen |
+| SW1-SW4 | C&K KMR221NGLFS | SMD-Taster 4,2 x 2,8 mm, 200 gf, gegen GND; interne Pull-ups, Entprellung in Firmware |
 | F1 | Littelfuse 1812L075/33DR | PPTC 0,75 A hold / 1,5 A trip, 33 V, max. Fehlerstrom 20 A |
 | D1 | SM6T27CA | TVS am Eingang hinter F1 |
 | D2 | PMEG10020AELP | Verpolschutz |
 | D3 | PESD2CANFD24V-T | CAN-ESD |
 | L2 | ACT45B-510-2P | CAN-Gleichtaktdrossel |
 | J1 | WAGO 2601-1102 | Versorgung: 1 = +12 V, 2 = GND |
-| J2-J5 | WAGO 2601-1103 | je Kanal: 1 = NO, 2 = NC, 3 = COM |
+| J2-J5 | WAGO 2601-1103 | je Kanal: **1 = NC, 2 = NO, 3 = COM** (ab Rev 0.11 getauscht, folgt der PE-Pinlage) |
 | J7/J8 | Amphenol RJHSE5380 | VE.Can: Pin 7 = CAN-H, Pin 8 = CAN-L, Pin 3 = GND |
 | JP1 + R7 | Loetbruecke + 120 Ohm | CAN-Terminierung, Werkseinstellung offen |
 
@@ -40,9 +41,31 @@ Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gu
 - Spannungen ueber 33 V an F1 (z. B. Load-Dump ohne zentrale Begrenzung) sind nicht abgedeckt; D1 begrenzt nur kurze Transienten.
 - Dauerfehler "D1 leitend": F1 loest aus und begrenzt; das Verhalten bei hoher Umgebungstemperatur ist am Muster zu pruefen.
 
+### 5-V-Budget (U1, 300-mA-Stufe)
+
+| Verbraucher | Strom (Abschaetzung) |
+|---|---|
+| 4 Relaisspulen PE014005 | 4 x 40 mA = 160 mA |
+| 4 Kanal-LEDs (1,5 kOhm an 5 V) | 4 x ca. 2 mA = 8 mA |
+| CAN-Transceiver U4 (dominant) | bis ca. 60 mA |
+| LDO U2 (MCU, EEPROM, HB/ERR-LED) | ca. 25 mA |
+| **Summe** | **ca. 255 mA** |
+
+Das liegt innerhalb der gewaehlten 300-mA-Stufe, die Reserve ist aber klein (ca. 15 %). Ein Test mit allen Relais an und CAN-Dauerbetrieb steht in der Pruefliste. Die alte G5Q-1 DC5 (80 mA je Spule, 320 mA fuer vier) haette die Stufe ueberschritten.
+
 ### Pinbelegung MCU
 
-Die Tabelle "Pinbelegung MCU" in der Historie ist weiterhin gueltig (inkl. I2C1 PB6/PB7 fuer U5).
+| Funktion | Pin |
+|---|---|
+| REL1..REL4 | PB12, PB13, PB14, PB15 |
+| FDCAN1 RX / TX | PA11 / PA12 |
+| CAN STB (High = Standby, Pull-Up) | PA10 |
+| Bordspannung (100k/10k, Faktor 11) | PA0 |
+| Heartbeat-LED / Error-LED | **PA7 / PA6** (bis Rev 0.10: PA8 / PA9) |
+| Taster SW1 / SW2 / SW3 / SW4 (aktiv low, interner Pull-up) | PA8 / PA9 / PB2 / PB10 |
+| SWDIO / SWCLK / NRST | PA13 / PA14 / NRST |
+| HSE 8 MHz | PH0 / PH1 |
+| I2C1 SCL / SDA (EEPROM U5) | PB6 / PB7 |
 
 ### Fertigungsanforderungen (in die Bestellung uebernehmen)
 
@@ -61,6 +84,23 @@ Die Tabelle "Pinbelegung MCU" in der Historie ist weiterhin gueltig (inkl. I2C1 
 | revNN_validation/ | DRC/ERC/Netzlisten der jeweiligen Staende |
 | docs/reviews/ | Fruehere Reviews |
 
+## Rev 0.11 – Relais mit 5-V-Spule, vier Taster (30.11.2026)
+
+Vorheriger Stand: Rev 0.10 (Commit `fd235ad`). Pruefprotokoll und Netzliste: `rev11_validation/`.
+
+- **Relais K1-K4: TE/Schrack PE014005 statt Omron G5Q-1 DC12.** Eine G5Q mit 5-V-Spule gibt es als SPDT nur mit 400 mW (G5Q-1 DC5, 80 mA); die sparsamen 200-mW-Varianten der G5Q gibt es nur als Schliesser (ohne NC). Die PE014005 ist SPDT mit 200 mW (40 mA bei 5 V) und nur 10 mm hoch.
+  - Footprint `Relay_SPDT_TE_PE014005` nach Datenblatt (Raster 2,54 mm, Bohrung 1,3 mm). Spule, COM und NO liegen wie beim G5Q, nur NC sitzt 2,54 mm weiter aussen direkt unter NO. Relaisposition und Raster bleiben gleich.
+  - Eigenes vereinfachtes 3D-Modell `3dmodels/Relay_TE_PE014005.step` (Gehaeuse 20 x 10 x 10 mm, Pins).
+- **Spulenversorgung +12 V -> +5 V:** K-Pin 1, Freilaufdioden D9-D12 und Kanal-LEDs D5-D8 haengen an +5 V. Die bisherige Relais-Versorgungsbahn ist von +12 V getrennt und ueber eine 0,8-mm-Bahn auf B.Cu direkt am Ausgangskondensator C20 angebunden. LED-Vorwiderstaende R17-R20 von 4,7 kOhm auf 1,5 kOhm (ca. 2 mA an 5 V).
+- **Klemmenbelegung J2-J5: 1 = NC, 2 = NO, 3 = COM** (bisher NO/NC getauscht). Damit kreuzen sich die 2,5-mm-Kontaktbahnen nicht: NC laeuft gerade nach unten, NO an NC vorbei (0,6 mm Abstand zum NC-Pad, Regel "Relais Abstand" 0,5 mm). Bestueckungsdruck NC/NO an den Klemmen angepasst.
+- **Vier Taster SW1-SW4** (C&K KMR2, SMD 4,2 x 2,8 mm) in einer Reihe oberhalb der Relaistreiber (y = 122,7 mm, Abstand 7 mm). Schliesser gegen GND, interne Pull-ups im STM32, Entprellung in Software. Pins PA8/PA9/PB2/PB10. Dafuer sind die Status-LEDs HB/ERR auf PA7/PA6 umgezogen, sie liegen naeher an D4/D13.
+  - Eigenes vereinfachtes 3D-Modell `3dmodels/SW_Push_1P1T_NO_CK_KMR2.step`.
+- Neu geroutet (Freerouting, Rest gesperrt): BTN1-4, LED_HB/ERR, REL1-4, I2C, CAN_STB, BOOT0; anschliessend 45-Grad-Nachbearbeitung. Leiterbahnregeln erfuellt (0 Knicke ungleich 45 Grad, 0 Breitenspruenge, 0 spitze Winkel). BTN3/BTN4 laufen mangels Platz an der MCU in einem Bogen unter den Relaistreibern (ca. 65-77 mm); fuer Taster unkritisch.
+- ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen. Referenz R8 nur auf F.Fab (Randabstand).
+- Firmware: Relais-Ausgaenge unveraendert; LED-Pins und Taster-Pins neu (siehe Pinbelegung).
+
+# Historie (fruehere Staende, nicht mehr gueltig)
+
 ## Rev 0.10 – Umsetzung Layoutreview Rev 0.9 (30.11.2026)
 
 Vorheriger Stand: Rev 0.9 (Commit `0c78b80`). Pruefprotokoll: `rev10_validation/`.
@@ -73,8 +113,6 @@ Vorheriger Stand: Rev 0.9 (Commit `0c78b80`). Pruefprotokoll: `rev10_validation/
 - Schaltplan/PCB-Felder synchronisiert (F1 Datasheet, U5 Description).
 - Unveraendert: Reglerblock, Relais, Kontaktbahnen, Klemmen.
 - Offen (bewusst nicht umgesetzt): thermische Punkte aus dem Review; F1-Abstimmung auf die reale Versorgung (siehe oben).
-
-# Historie (fruehere Staende, nicht mehr gueltig)
 
 ## Rev 0.9 – Polyfuse, Breite 100 mm, Konfigurations-EEPROM (29.11.2026)
 
