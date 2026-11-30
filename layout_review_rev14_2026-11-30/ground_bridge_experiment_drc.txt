@@ -1,0 +1,21 @@
+** Drc report for ground_bridge_experiment.kicad_pcb **
+** Created on 2026-11-30T17:29:00 **
+** Report includes: Errors, Warnings **
+
+** Found 1 DRC violations **
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(134.7004 mm, 120.6000 mm): Track [+3V3] on F.Cu, length 0.6166 mm
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

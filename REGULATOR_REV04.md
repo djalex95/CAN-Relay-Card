@@ -2,6 +2,8 @@
 
 Stand: 26.11.2026. Umsetzung des dritten Reviews direkt in `can_relay_card.kicad_sch` und `can_relay_card.kicad_pcb`. Sicherung des vorherigen Stands: `backups/before_rev04/`.
 
+> Hinweis (Rev 0.15): Seit Rev 0.12 arbeitet U1 in der 500-mA-Stufe (R1 = 24,9 kOhm). Das Energiepaket-Kriterium unten (41,1 uF bei 0,825 A, Ziel 1 %) gilt nicht mehr; aktualisierte Rechnung und neues Ripple-Ziel (<= 125 mV) im README, Abschnitt Rev 0.15 (R14-04).
+
 > Hinweis: Die Platzierung von L1, C3, C20, C4 und C1 sowie die Masseanbindung wurden in Rev 0.5 nach dem TI-Layoutbeispiel ueberarbeitet (siehe README, Abschnitt "Schaltreglerlayout Rev 0.5"). Positionsangaben in diesem Dokument beziehen sich auf Rev 0.4.
 
 

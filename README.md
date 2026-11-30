@@ -1,10 +1,10 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-KiCad-10-Projekt, **Arbeitsstand Rev 0.14 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Entkopplung des STM32 neu (Zuordnung Kondensator -> Pin im Schaltplan, Fuehrung +3V3 -> Kondensatorpad -> MCU-Pin im Layout). Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
+KiCad-10-Projekt, **Arbeitsstand Rev 0.15 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Umsetzung `LAYOUT_REVIEW_REV14_2026-11-30.md` (GND-Insel an U3/35-C7-C9 behoben, U2 direkt an C5, 3,3-V-Verteilung als Baum, Buck-Kapazitaetsnachweis fuer die 500-mA-Stufe). Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
 
 Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gueltige Spezifikation. Gueltig sind dieser Abschnitt, Schaltplan und Layout.
 
-## Aktuelle Spezifikation (Rev 0.14)
+## Aktuelle Spezifikation (Rev 0.15)
 
 ### Platine
 
@@ -55,7 +55,7 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 | **Summe** | **ca. 241 mA** | **ca. 307 mA** |
 
 - Mit der bisherigen 300-mA-Stufe (R1 = 56,2 kOhm) waere bei Kaelte keine Reserve vorhanden. Deshalb **R1 = 24,9 kOhm**: laut TI LM5166, Tabelle 3, PFM-Spitzenstrom 1250 mA typ. (1125-1375 mA) mit moduliertem Spitzenstrom in den ersten drei Takten, maximaler Ausgangsstrom 500 mA. Reserve bei -20 C damit ca. 39 %.
-- Folge: hoeherer Spitzenstrom in L1 und etwas mehr Ausgangsripple. **Der Saettigungsstrom der tatsaechlich beschafften Spule L1 muss ueber 1,4 A liegen** (SMMS0630-220M laut Haendler 3,5 A; Herstellerdatenblatt der bestellten Charge pruefen). C3/C20 (2 x 100 uF) bleiben.
+- Folge: hoeherer Spitzenstrom in L1 und etwas mehr Ausgangsripple. **Der Saettigungsstrom der tatsaechlich beschafften Spule L1 muss ueber 1,4 A liegen** (SMMS0630-220M laut Haendler 3,5 A; Herstellerdatenblatt der bestellten Charge pruefen). C3/C20 (2 x 100 uF) bleiben; Ripple-Ziel und Nachweis siehe Rev 0.15 (R14-04): Einzelschritt durch ein Energiepaket <= 125 mV (2,5 %), rechnerisch ca. 116 mV bei 15 V bzw. 124 mV bei 30 V Eingang mit 46,4 uF wirksamer Kapazitaet.
 - Der MCU-/Peripherieverbrauch von 25 mA ist eine Annahme. Messung am Muster: Kaltstart sowie alle Relais gleichzeitig ein bei CAN-Verkehr und hoher MCU-Last; +5V an C20, am entferntesten Relais und an U4 messen, +3V3 und Reset mitbeobachten.
 
 ### Pinbelegung MCU
@@ -91,6 +91,34 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 | revNN_validation/ | DRC/ERC/Netzlisten der jeweiligen Staende |
 | docs/reviews/ | Fruehere Reviews |
 
+## Rev 0.15 – Umsetzung Layoutreview Rev 0.14 (30.11.2026)
+
+Grundlage: `LAYOUT_REVIEW_REV14_2026-11-30.md` (inkl. der Layoutaenderungen aus Commit "layouting" und dem ungespeicherten Stand bis 17:21, auf dem das Review beruht).
+
+- **R14-01 GND-Insel (P1):** U3/35, C7/2 und C9/2 lagen auf einer Kupferinsel ohne Verbindung zum Haupt-GND (Rev 0.14 hatte das uebersehen: der DRC-Bericht meldete eine offene Zonenverbindung). Zusaetzliches GND-Via bei (145,5/103,8) verbindet die rueckseitige Teilflaeche unter C7 mit der Hauptmasse auf F.Cu (im Review getestet). Zusaetzlich ist der +3V3-Ring bei R6/C9 entfernt. DRC jetzt **0 Verstoesse, 0 offene Verbindungen, 0 Footprint-/Paritaetsfehler**.
+- **R14-02 C5:** U2.OUT ist wieder direkt auf F.Cu (0,4 mm) mit C5.1 verbunden, die Verbindung ueber zwei Vias und B.Cu ist entfernt. Der Verteilungspunkt ist das Via direkt an C5.1; ohne das Pad C5.1 ist U2.OUT von allen Verbrauchern getrennt (Skriptpruefung).
+- **R14-03 Struktur 3,3 V (jetzt Baum, keine Ringe):**
+
+```text
+U2.OUT -> C5.1 -> Via -> B.Cu-Stamm -> Via an C11
+   |- C11.1 (1 uF, Stuetze MCU-Einspeisung) -> Via -> B.Cu-Knoten
+   |     |- Via -> C10.1 -> U3/9 (VREF+)
+   |     |- Einspeisepunkt oben links -> C6.1 -> U3/48
+   |                                 \-> oberer Strang -> C7.1 -> U3/36
+   |                                                    \-> Via -> J6.1 (SWD-Referenz)
+   |                                                    \-> C9.1 (4,7 uF) / R6.1 (CAN_STB)
+   \- Peripherie: R22/R23 -> C21.1 -> U5/8 (EEPROM)
+                                    \-> Verteiler -> C18.1 -> U4/5, R24-R27, C8.1 -> U3/24
+```
+  - Der obere Strang beginnt jetzt am Einspeisepunkt und laeuft nicht mehr durch das Pad C6.1.
+  - Rolle C11 festgelegt: Stuetzkondensator am Einspeisepunkt der MCU-Versorgung (Schaltplan: eigenes Symbol mit Beschriftung, Feld Description angepasst). VREF+ wird lokal von C10 entkoppelt. C9 = 4,7-uF-Stuetze am oberen VDD-Zweig, Masse jetzt angebunden.
+  - **Nicht umgesetzt: U3/24 aus dem Peripheriezweig loesen.** Eine eigene Zuleitung vom MCU-Knoten zu C8 ist auf beiden Lagen nicht routbar (B.Cu durch SWD/I2C/Taster-Vertikalen unter der MCU gesperrt, F.Cu durch die breite +5V-Leitung zu U4 und C12/VCAP; Labyrinthsuche ohne Ergebnis). Eine lange Umwegleitung waere laut Review kontraproduktiv. U3/24 bleibt ueber den Peripherieverteiler versorgt, dessen Strom nicht durch ein MCU-Kondensatorpad fliesst; C8 sitzt weiterhin im Pfad vor dem Pin. Ebenso fliesst der Verteilerstrom durch das Pad C21.1 (EEPROM-Kondensator), funktional unkritisch.
+- **R14-04 Buck-Kapazitaet:** Neues Ziel fuer den Spannungsschritt eines Energiepakets: **<= 125 mV (2,5 % von 5 V)**. Rechnung nach TI LM5166 Gl. 31 mit 26,4 uH, I_LIM 1,375 A (max. der 500-mA-Stufe), 80 ns, 4,85 V: Ipk = 1,406 A (15 V Eingang) bzw. 1,451 A (30 V). Erforderlich 43,0 uF bzw. 45,9 uF; vorhanden 46,4 uF wirksam (Abschaetzung REGULATOR_REV04). Erwarteter Schritt ca. 116 mV bzw. 124 mV. Das bisherige 1-%-Ziel (48,5 mV) wuerde ca. 111-118 uF wirksam erfordern und wird bewusst nicht mehr verfolgt: Die 5-V-Verbraucher (Relaisspulen, TLT9251 VCC 4,5-5,5 V, LDO-Eingang mit PSRR) tolerieren den Schritt. C3/C20 bleiben unveraendert; Messung am Muster (Ripple an C3/C20 bei 10,5/15/30 V und Last 0-0,5 A, Lastsprung alle Relais) bleibt Pflicht.
+- **R14-05:** Leiterbahnstummel an R22 entfernt (R22/R23 sauber verbunden), drei Winkelabweichungen korrigiert (0 Abweichungen), Feld Description von C22-C25 und R24-R27 im PCB aus dem Schaltplan uebernommen.
+- Nachweise in `rev15_validation/` (DRC-Bericht `drc.txt` inklusive offener Verbindungen und Paritaet, Netzliste, Schaltplan-PDF). Netzliste gegenueber Rev 0.14 unveraendert.
+
+# Historie (fruehere Staende, nicht mehr gueltig)
+
 ## Rev 0.14 – Entkopplung STM32 (30.11.2026)
 
 Zuordnung (Schaltplan und Layout identisch):
@@ -110,8 +138,6 @@ Zuordnung (Schaltplan und Layout identisch):
   - C11 (1 uF) an den Eingang der MCU-Versorgung neben C10 (129,2/116,4): Die B.Cu-Zuleitung vom LDO endet an C11.1, erst danach verzweigt die Versorgung zu C10/Pin 9, C6/Pin 48, C7/Pin 36 und C8/Pin 24.
   - +5V-Strang auf B.Cu endet jetzt am Via an C3 (Anpassung an die Aenderung aus Commit "layouting").
 - Bestueckungsdruck fuer C6, C7, C10, C11, C13, C15 neu platziert. DRC 0 (gefuellte Zonen), Nachweise in `rev14_validation/`.
-
-# Historie (fruehere Staende, nicht mehr gueltig)
 
 ## Rev 0.13 – Schaltplan mit Linien, Reglerabgriff, OSC_IN, Bestueckungsdruck (30.11.2026)
 
