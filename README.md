@@ -1,10 +1,10 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-KiCad-10-Projekt, **Arbeitsstand Rev 0.11 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Relais mit 5-V-Spule (TE PE014005) und vier Taster an der MCU. Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
+KiCad-10-Projekt, **Arbeitsstand Rev 0.12 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Umsetzung `LAYOUT_REVIEW_REV11_2026-11-30.md` (U1 auf 500-mA-Stufe, Taster-Pull-ups/-Filter, Dokumentation Schutz und NC-Kontakt). Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
 
 Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gueltige Spezifikation. Gueltig sind dieser Abschnitt, Schaltplan und Layout.
 
-## Aktuelle Spezifikation (Rev 0.11)
+## Aktuelle Spezifikation (Rev 0.12)
 
 ### Platine
 
@@ -13,18 +13,19 @@ Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gu
 | Abmessung | 99,75 x 60 mm, 2 Lagen, GND-Flaechen auf F.Cu und B.Cu |
 | Befestigung | 4x M3: H1 (103,6/103,6), H2 (196,2/120,6), H3 (103,75/129,5), H4 (194,5/151) |
 | Leiterbahnregeln | nur 0/45/90 Grad, keine Breitenspruenge ausser an Abzweig/Via, keine spitzen Winkel, Bahnenden mittig im Pad |
-| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen (`rev11_validation/`) |
+| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen (`rev12_validation/`) |
 
 ### Wichtige Bauteile
 
 | Ref | Bauteil | Bemerkung |
 |---|---|---|
 | U3 | STM32C552CET6 (LQFP48) | HSE 8 MHz (Y1), SWD ueber J6 |
-| U1 / U2 | LM5166X (5 V) / NCP730 (3,3 V) | Reglerlayout seit Rev 0.5 unveraendert; U1 versorgt ab Rev 0.11 auch die Relaisspulen (5-V-Budget siehe unten) |
+| U1 / U2 | LM5166X (5 V) / NCP730 (3,3 V) | Reglerlayout seit Rev 0.5 unveraendert. U1 versorgt seit Rev 0.11 auch die Relaisspulen; seit Rev 0.12 R1 = 24,9 kOhm (500-mA-Stufe, siehe 5-V-Budget) |
 | U4 | TLT9251VLE | CAN-FD-Transceiver, VIO 3,3 V |
 | U5 | M24C04-FMC6TG | I2C-EEPROM (Adresse 0x50, /WC = GND), I2C1 PB6/PB7, Pull-ups R22/R23 4,7 kOhm |
-| K1-K4 | TE/Schrack PE014005 | SPDT, Spule 5 V / 40 mA / 125 Ohm (200 mW), 5 A, 20 x 10 x 10 mm. Gleiche Pinlage wie G5Q bis auf NC (liegt unter NO). Datenblatt nennt 5 A bei 30 V DC fuer NO; DC-Wert fuer NC dort nicht angegeben, am Muster pruefen |
-| SW1-SW4 | C&K KMR221NGLFS | SMD-Taster 4,2 x 2,8 mm, 200 gf, gegen GND; interne Pull-ups, Entprellung in Firmware |
+| K1-K4 | TE/Schrack PE014005 | SPDT, Spule 5 V / 40 mA / 125 Ohm (200 mW), 5 A, 20 x 10 x 10 mm. Gleiche Pinlage wie G5Q bis auf NC (liegt unter NO). Das Datenblatt nennt 5 A bei 30 V DC nur fuer NO. **DC-Lasten an NO anschliessen; NC nur fuer kleine Lasten (Signale) verwenden**, solange keine Herstellerfreigabe fuer NC vorliegt. Ein Schaltversuch am Muster ersetzt diese Freigabe nicht |
+| SW1-SW4 | C&K KMR221NGLFS | SMD-Taster 4,2 x 2,8 mm, 200 gf, gegen GND; Entprellung in Firmware |
+| R24-R27 / C22-C25 | 10 kOhm / 100 nF (0603) | Externe Pull-ups an +3,3 V nahe der MCU; Filterkondensatoren direkt an den Tastern (10 kOhm x 100 nF = 1 ms). C22-C25 koennen unbestueckt bleiben |
 | F1 | Littelfuse 1812L075/33DR | PPTC 0,75 A hold / 1,5 A trip, 33 V, max. Fehlerstrom 20 A |
 | D1 | SM6T27CA | TVS am Eingang hinter F1 |
 | D2 | PMEG10020AELP | Verpolschutz |
@@ -37,21 +38,25 @@ Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gu
 
 ### Voraussetzungen an die Versorgung (offen, vom Anwender festzulegen)
 
-- F1 ist fuer hoechstens 33 V und 20 A Fehlerstrom spezifiziert. Eine niederohmige Batterie kann im Kurzschluss deutlich mehr liefern. **Die Karte muss deshalb extern abgesichert oder strombegrenzt versorgt werden** (z. B. Flachsicherung 1-2 A in der Zuleitung), sodass der Fehlerstrom an F1 unter 20 A bleibt.
+- F1 ist fuer hoechstens 33 V und 20 A Fehlerstrom spezifiziert. Eine niederohmige Batterie kann im Kurzschluss deutlich mehr liefern. **Der Fehlerstrom an F1 muss deshalb nachweislich unter 20 A bleiben.** Eine vorgeschaltete Schmelzsicherung allein ist dafuer kein Nachweis: Sie oeffnet nach ihrer Zeit-Strom-Kennlinie, bis dahin kann ein Vielfaches ihres Nennstroms fliessen. Noetig ist eine nachgewiesene Kombination aus Quelle, Leitung und Sicherung (Durchlassverhalten) oder eine Quelle mit spezifizierter Strombegrenzung. Offen, vom Anwender festzulegen.
 - Spannungen ueber 33 V an F1 (z. B. Load-Dump ohne zentrale Begrenzung) sind nicht abgedeckt; D1 begrenzt nur kurze Transienten.
-- Dauerfehler "D1 leitend": F1 loest aus und begrenzt; das Verhalten bei hoher Umgebungstemperatur ist am Muster zu pruefen.
+- Dauerfehler "D1 leitend": **zu pruefender Fehlerfall**, keine gesicherte Schutzwirkung. Ob F1 dabei zuverlaessig ausloest und begrenzt, haengt von der Quelle ab und ist am Muster (auch bei hoher Umgebungstemperatur) nachzuweisen.
 
-### 5-V-Budget (U1, 300-mA-Stufe)
+### 5-V-Budget (U1, 500-mA-Stufe ab Rev 0.12)
 
-| Verbraucher | Strom (Abschaetzung) |
-|---|---|
-| 4 Relaisspulen PE014005 | 4 x 40 mA = 160 mA |
-| 4 Kanal-LEDs (1,5 kOhm an 5 V) | 4 x ca. 2 mA = 8 mA |
-| CAN-Transceiver U4 (dominant) | bis ca. 60 mA |
-| LDO U2 (MCU, EEPROM, HB/ERR-LED) | ca. 25 mA |
-| **Summe** | **ca. 255 mA** |
+Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 Ohm -10 % Toleranz, Kupfer-TK ca. 0,393 %/K.
 
-Das liegt innerhalb der gewaehlten 300-mA-Stufe, die Reserve ist aber klein (ca. 15 %). Ein Test mit allen Relais an und CAN-Dauerbetrieb steht in der Pruefliste. Die alte G5Q-1 DC5 (80 mA je Spule, 320 mA fuer vier) haette die Stufe ueberschritten.
+| Verbraucher | Nennwert (23 C) | Worst Case -20 C |
+|---|---|---|
+| 4 Relaisspulen PE014005 | 160 mA | ca. 214 mA |
+| 4 Kanal-LEDs (1,5 kOhm an 5 V) | ca. 8 mA | ca. 8 mA |
+| CAN-Transceiver U4 dominant (TLT9251VLE, 60 Ohm) | 48 mA | ca. 60 mA (Annahme mit Reserve) |
+| LDO U2 (MCU, EEPROM, HB/ERR-LED, Taster-Pull-ups) | ca. 25 mA (Annahme, nicht gemessen) | ca. 25 mA |
+| **Summe** | **ca. 241 mA** | **ca. 307 mA** |
+
+- Mit der bisherigen 300-mA-Stufe (R1 = 56,2 kOhm) waere bei Kaelte keine Reserve vorhanden. Deshalb **R1 = 24,9 kOhm**: laut TI LM5166, Tabelle 3, PFM-Spitzenstrom 1250 mA typ. (1125-1375 mA) mit moduliertem Spitzenstrom in den ersten drei Takten, maximaler Ausgangsstrom 500 mA. Reserve bei -20 C damit ca. 39 %.
+- Folge: hoeherer Spitzenstrom in L1 und etwas mehr Ausgangsripple. **Der Saettigungsstrom der tatsaechlich beschafften Spule L1 muss ueber 1,4 A liegen** (SMMS0630-220M laut Haendler 3,5 A; Herstellerdatenblatt der bestellten Charge pruefen). C3/C20 (2 x 100 uF) bleiben.
+- Der MCU-/Peripherieverbrauch von 25 mA ist eine Annahme. Messung am Muster: Kaltstart sowie alle Relais gleichzeitig ein bei CAN-Verkehr und hoher MCU-Last; +5V an C20, am entferntesten Relais und an U4 messen, +3V3 und Reset mitbeobachten.
 
 ### Pinbelegung MCU
 
@@ -62,7 +67,7 @@ Das liegt innerhalb der gewaehlten 300-mA-Stufe, die Reserve ist aber klein (ca.
 | CAN STB (High = Standby, Pull-Up) | PA10 |
 | Bordspannung (100k/10k, Faktor 11) | PA0 |
 | Heartbeat-LED / Error-LED | **PA7 / PA6** (bis Rev 0.10: PA8 / PA9) |
-| Taster SW1 / SW2 / SW3 / SW4 (aktiv low, interner Pull-up) | PA8 / PA9 / PB2 / PB10 |
+| Taster SW1 / SW2 / SW3 / SW4 (aktiv low, externer Pull-up 10 kOhm) | PA8 / PA9 / PB2 / PB10 |
 | SWDIO / SWCLK / NRST | PA13 / PA14 / NRST |
 | HSE 8 MHz | PH0 / PH1 |
 | I2C1 SCL / SDA (EEPROM U5) | PB6 / PB7 |
@@ -72,6 +77,8 @@ Das liegt innerhalb der gewaehlten 300-mA-Stufe, die Reserve ist aber klein (ca.
 - **J6 (Tag-Connect TC2030):** Vias in den Pads 1-4 gefuellt und metallisch verschlossen (VIPPO, IPC-4761 Typ VII). Ohne ebene Pads keine sichere Pogo-Kontaktierung.
 - **U1 (LM5166, Thermalpad):** 6 Vias 0,3 mm im Pad; mit dem Bestuecker Lotabfluss/Pastenfenster klaeren, bevorzugt gefuellt/verschlossen (Typ VII) oder Tenting auf der Unterseite.
 - Unter Y1 sind Leiterbahnen und Vias per Sperrflaechen (Y1_keepout_F/B) ausgeschlossen; Massefuellung ist erlaubt.
+- **Vias in SMD-Pads:** an R24.2 (BTN1) und R5.1 (LED_HB) sowie an einigen Masse-Pads von Abblockkondensatoren liegt das Via im Pad. Diese Vias ebenfalls verschliessen (Tenting/Plugging, IPC-4761), damit kein Lot abfliesst; alternativ mit dem Bestuecker abstimmen.
+- L1: Saettigungsstrom > 1,4 A (siehe 5-V-Budget).
 
 ### Inhalt
 
@@ -83,6 +90,20 @@ Das liegt innerhalb der gewaehlten 300-mA-Stufe, die Reserve ist aber klein (ca.
 | REGULATOR_REV04.md, rev04_validation/ | Reglerauslegung mit Nachweisen |
 | revNN_validation/ | DRC/ERC/Netzlisten der jeweiligen Staende |
 | docs/reviews/ | Fruehere Reviews |
+
+## Rev 0.12 – Umsetzung Layoutreview Rev 0.11 (30.11.2026)
+
+Vorheriger Stand: Rev 0.11 (Commit `ddd6784`). Pruefprotokoll und Netzliste: `rev12_validation/`. Grundlage: `LAYOUT_REVIEW_REV11_2026-11-30.md`.
+
+- **R11-01 Eingangsschutz:** Die falsche Aussage, eine 1-2-A-Flachsicherung begrenze den Fehlerstrom unter 20 A, ist entfernt. Die Schutzkoordination ist jetzt als offene Anwendervoraussetzung beschrieben; "D1 leitend" ist als zu pruefender Fehlerfall gekennzeichnet.
+- **R11-02 5-V-Budget:** Auslegungstemperatur -20 C festgelegt, Worst-Case-Budget erstellt (ca. 307 mA). **R1 von 56,2 kOhm auf 24,9 kOhm** (LM5166 500-mA-Stufe mit moduliertem Spitzenstrom). Anforderung an L1 (Isat > 1,4 A) in die Fertigungsanforderungen aufgenommen. Layout des Reglers unveraendert.
+- **R11-03 Taster:** Externe Pull-ups R24-R27 (10 kOhm an +3,3 V) in einer Reihe unterhalb der MCU; Filterkondensatoren C22-C25 (100 nF, optional) direkt an den Tastern. Die Tasterleitungen sind dadurch niederohmig. BTN-Netze neu geroutet: ca. 43 / 57 / 69 / 77 mm (vorher 34 / 47 / 77 / 65 mm); eine deutliche Verkuerzung ist an der dicht belegten MCU ohne Umbau des Quarz-/CAN-Bereichs nicht moeglich. Referenzen R24-R27 nur auf F.Fab (kein Platz fuer Bestueckungsdruck).
+- **R11-04 NC-Kontakt:** README: DC-Lasten an NO, NC nur fuer kleine Lasten ohne Herstellerfreigabe.
+- **Footprint PE014005:** Pinlage aus der Unteransicht des Datenblatts (gespiegelt auf Draufsicht). Vor der Bestellung 1:1-Ausdruck mit echtem Relais abgleichen (bei falscher Spiegelung waeren NO/NC vertauscht).
+- R11-05 (OSC_IN) bewusst nicht umgesetzt.
+- ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen. Leiterbahnregeln erfuellt (0 Knicke ungleich 45 Grad, 0 Breitenspruenge, 0 spitze Winkel).
+
+# Historie (fruehere Staende, nicht mehr gueltig)
 
 ## Rev 0.11 – Relais mit 5-V-Spule, vier Taster (30.11.2026)
 
@@ -98,8 +119,6 @@ Vorheriger Stand: Rev 0.10 (Commit `fd235ad`). Pruefprotokoll und Netzliste: `re
 - Neu geroutet (Freerouting, Rest gesperrt): BTN1-4, LED_HB/ERR, REL1-4, I2C, CAN_STB, BOOT0; anschliessend 45-Grad-Nachbearbeitung. Leiterbahnregeln erfuellt (0 Knicke ungleich 45 Grad, 0 Breitenspruenge, 0 spitze Winkel). BTN3/BTN4 laufen mangels Platz an der MCU in einem Bogen unter den Relaistreibern (ca. 65-77 mm); fuer Taster unkritisch.
 - ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen. Referenz R8 nur auf F.Fab (Randabstand).
 - Firmware: Relais-Ausgaenge unveraendert; LED-Pins und Taster-Pins neu (siehe Pinbelegung).
-
-# Historie (fruehere Staende, nicht mehr gueltig)
 
 ## Rev 0.10 – Umsetzung Layoutreview Rev 0.9 (30.11.2026)
 
