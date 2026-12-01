@@ -1,10 +1,10 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-KiCad-10-Projekt, **Arbeitsstand Rev 0.18 (01.12.2026)** – keine Fertigungsfreigabe. Letzte Aenderung: 3-poliger UART-Debug-Header J9 (USART2 an PA2/PA3) am linken Platinenrand. Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
+KiCad-10-Projekt, **Arbeitsstand Rev 0.19 (01.12.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Layoutoptimierungen des Nutzers (C10, C13, C16, R4, mehrere Leitungen), Bestueckungsdruck angepasst; seit Rev 0.18 UART-Debug-Header J9 (USART2 an PA2/PA3). Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
 
 Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gueltige Spezifikation. Gueltig sind dieser Abschnitt, Schaltplan und Layout.
 
-## Aktuelle Spezifikation (Rev 0.18)
+## Aktuelle Spezifikation (Rev 0.19)
 
 ### Platine
 
@@ -13,7 +13,7 @@ Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gu
 | Abmessung | 99,75 x 60 mm, 2 Lagen, GND-Flaechen auf F.Cu und B.Cu |
 | Befestigung | 4x M3: H1 (103,6/103,6), H2 (196,2/120,6), H3 (103,75/151) links und H4 (194,5/151) rechts der Klemmleiste |
 | Leiterbahnregeln | nur 0/45/90 Grad, keine Breitenspruenge ausser an Abzweig/Via, keine spitzen Winkel, Bahnenden mittig im Pad |
-| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (`docs/reviews/archive/rev18_validation/`) |
+| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (`docs/reviews/archive/rev19_validation/`) |
 
 ### Wichtige Bauteile
 
@@ -103,6 +103,17 @@ Neue DRC-/ERC-Ausgaben entstehen mit `python tools/validate.py` unter dem ignori
 | tools/ | Aktuelle Validierung sowie ausdruecklich historische Rev-0.4-Migrationsskripte |
 | build/ (ignoriert) | Neue generierte Pruef- und Fertigungsausgaben |
 
+## Rev 0.19 – Layoutoptimierung und Bestueckungsdruck (01.12.2026)
+
+- Grundlage ist der Editorstand des Nutzers: C13 (NRST-Kondensator) von (131/116,2) neben J6/R6 nach (151,65/111,7), C16 nach (120,15/121,6) gedreht, R4 gedreht, C10 leicht verschoben; Leitungen von NRST, UART_TX/RX, VIN_SENSE, OSC_IN/OSC_OUT, +3V3, +5V, +12V, LED_HB, I2C_SCL und GND angepasst (UART_RX jetzt ca. 55 mm mit 2 Vias, UART_TX ca. 47 mm mit 2 Vias, NRST ca. 30 mm).
+- **Bestueckungsdruck:** Referenzen von R4, C16, C13, R6, C12 und U4 neu gesetzt (durch das Drehen standen R4/C16/C13 auf der falschen Seite bzw. ueber Nachbarbauteilen, R6 lag auf C13, U4 ueber dem Pad C13.2). C12 jetzt direkt unter dem Bauteil statt mit Hinweislinie; zwei verwaiste Hinweislinien entfernt. Rev-Text 0.19.
+- Entfernt: GND-Via bei (128,75/108,8) – lag in der Sperrflaeche Y1_keepout_B (keine Vias unter dem Quarz); das NRST-Via im Pad J6.3 – nach dem Umrouten auf F.Cu nur noch einlagig angeschlossen (offenes Via). Keine Masseinseln (Skriptpruefung).
+- Hinweis: C13 (100 nF an NRST) sitzt jetzt am SWD-Stecker, ca. 19 mm Leitung vom MCU-Pin 7 entfernt. Funktional in Ordnung; fuer beste Stoerfestigkeit gehoert der Kondensator nah an den Pin.
+- Leiterbahnregeln per Skript erfuellt (alle Segmente 0/45/90 Grad, keine Breitenspruenge, keine Stummel), Entkopplungstopologie unveraendert. Schaltplan unveraendert.
+- DRC mit gefuellten Zonen: 0 Verstoesse, 0 offene Verbindungen, 0 Footprint-/Paritaetsfehler (`docs/reviews/archive/rev19_validation/drc.txt`).
+
+# Historie (fruehere Staende, nicht mehr gueltig)
+
 ## Rev 0.18 – UART-Debug-Header J9 (01.12.2026)
 
 - **J9: Stiftleiste 1x03, 2,54 mm** (`PinHeader_1x03_P2.54mm_Vertical`) am linken Platinenrand bei (103/126 mm), unterhalb von H1, senkrecht. Belegung **1 = GND, 2 = TX, 3 = RX** (Sicht der MCU, 3,3-V-Pegel). Kein 3,3-V-Pin: Der USB-UART-Adapter muss 3,3-V-Pegel haben und versorgt die Karte nicht.
@@ -115,7 +126,6 @@ Neue DRC-/ERC-Ausgaben entstehen mit `python tools/validate.py` unter dem ignori
 - Pruefung: ERC 0; DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Footprint-/Paritaetsfehler (`docs/reviews/archive/rev18_validation/drc.txt`). Leiterbahnregeln (Winkel, Breiten, Stummel) per Skript erfuellt.
 - Firmware: PA2/PA3 als Alternate Function AF7 (USART2) konfigurieren, PA3 mit Pull-up, damit RX ohne Adapter nicht floatet.
 
-# Historie (fruehere Staende, nicht mehr gueltig)
 
 ## Rev 0.17 – GND-Flaechen mit 0,2 mm Freiraum (30.11.2026)
 
