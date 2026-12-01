@@ -328,17 +328,6 @@
 		(uuid "9777ae8b-5e68-4425-b6eb-10cb044c97c5")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3dmodels/1190298.stp"
-		(offset
-			(xyz -2.809999901 -13.39000014 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 	(fp_rect
 		(start -3.85 -3.9)
 		(end 14.7 15.9)

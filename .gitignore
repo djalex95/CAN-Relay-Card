@@ -18,6 +18,12 @@ can_relay_card_drc_violations.json
 __pycache__/
 *.py[cod]
 
+# Lokale Reviews, historische Validierung und Diagnoseausgaben
+/docs/reviews/
+/rev*_validation/
+/layout_review_*/
+/LAYOUT_REVIEW*.md
+
 # Lokale Arbeitsordner
 _to_delete/
 backups/
