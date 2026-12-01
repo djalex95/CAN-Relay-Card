@@ -76,7 +76,7 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 
 ### Fertigungsanforderungen (in die Bestellung uebernehmen)
 
-- **J6 (Tag-Connect TC2030):** Vias in den Pads 1-4 gefuellt und metallisch verschlossen (VIPPO, IPC-4761 Typ VII). Ohne ebene Pads keine sichere Pogo-Kontaktierung.
+- **J6 (Tag-Connect TC2030):** Fuer den Prototypen sind ungefuellte Kontaktpad-Vias akzeptiert (Nutzerentscheidung). Keine Lotpaste oder Loetstoppmaske auf den Kontaktflaechen; Kontaktzuverlaessigkeit am Muster pruefen. Daraus folgt keine pauschale VIPPO-Anforderung fuer den Gerberexport.
 - **U1 (LM5166, Thermalpad):** 6 Vias 0,3 mm im Pad; mit dem Bestuecker Lotabfluss/Pastenfenster klaeren, bevorzugt gefuellt/verschlossen (Typ VII) oder Tenting auf der Unterseite.
 - Unter Y1 sind Vias (F/B) und B.Cu-Leiterbahnen per Sperrflaechen (Y1_keepout_F/B) ausgeschlossen; auf F.Cu ist dort nur OSC_IN/OSC_OUT erlaubt (Regel "Y1 nur Oszillator" in der .kicad_dru). Massefuellung ist erlaubt.
 - **Vias in SMD-Pads:** an R24.2 (BTN1) und R5.1 (LED_HB) sowie an einigen Masse-Pads von Abblockkondensatoren liegt das Via im Pad. Diese Vias ebenfalls verschliessen (Tenting/Plugging, IPC-4761), damit kein Lot abfliesst; alternativ mit dem Bestuecker abstimmen.
@@ -410,7 +410,7 @@ Weiterhin enthaltene Aenderungen aus Review 2:
 ## Offene Punkte vor Fertigung
 
 1. Nach weiteren Layoutaenderungen Zonen fuellen (B), speichern und DRC mit Paritaet wiederholen. Rev 0.4 ist bereits gefuellt und geprueft.
-2. J6: Via-in-Pad (0,6/0,3 mm) in den Pogo-Kontaktflaechen -> beim Fertiger als gefuellt und metallisch verschlossen (VIPPO, IPC-4761 Typ VII) bestellen. Alternative ohne VIPPO: TC2030-NL (ohne Haltebeine) mit Platz fuer Vias neben den Pads.
+2. J6: Ungefuellte Kontaktpad-Vias sind fuer diesen Prototypen akzeptiert; Kontakt am Muster pruefen. Die Loetprozessanforderungen der uebrigen Via-in-Pad-Stellen bleiben davon getrennt.
 3. Quarz Y1 (0175M4-8.000F18DTNJL): Lastkapazitaet/ESR gegen C14/C15 = 27 pF pruefen.
 4. Kondensatorauslegung ist anhand der TDK-Kennlinien mit Reserve dokumentiert. Typische Kurven sind keine garantierten Grenzwerte; Bestueckungsalternativen gegen die dokumentierten Anforderungen pruefen. Einschaltrampe nach Erhoehung der Ausgangskapazitaet messen.
 5. Versorgungsbudget messen (U1 PFM-Stufe ca. 300 mA, NCP730 150 mA).
