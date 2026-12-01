@@ -1,10 +1,10 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-KiCad-10-Projekt, **Arbeitsstand Rev 0.17 (30.11.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Freiraum der GND-Flaechen 0,3 -> 0,2 mm (Masseflaeche schliesst jetzt auch an den LQFP-Ecken), Layoutoptimierungen des Nutzers an C9/U3-GND. Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
+KiCad-10-Projekt, **Arbeitsstand Rev 0.18 (01.12.2026)** – keine Fertigungsfreigabe. Letzte Aenderung: 3-poliger UART-Debug-Header J9 (USART2 an PA2/PA3) am linken Platinenrand. Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
 
 Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gueltige Spezifikation. Gueltig sind dieser Abschnitt, Schaltplan und Layout.
 
-## Aktuelle Spezifikation (Rev 0.17)
+## Aktuelle Spezifikation (Rev 0.18)
 
 ### Platine
 
@@ -13,7 +13,7 @@ Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gu
 | Abmessung | 99,75 x 60 mm, 2 Lagen, GND-Flaechen auf F.Cu und B.Cu |
 | Befestigung | 4x M3: H1 (103,6/103,6), H2 (196,2/120,6), H3 (103,75/151) links und H4 (194,5/151) rechts der Klemmleiste |
 | Leiterbahnregeln | nur 0/45/90 Grad, keine Breitenspruenge ausser an Abzweig/Via, keine spitzen Winkel, Bahnenden mittig im Pad |
-| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (`docs/reviews/archive/rev17_validation/`) |
+| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (`docs/reviews/archive/rev18_validation/`) |
 
 ### Wichtige Bauteile
 
@@ -35,6 +35,7 @@ Alles unter "Historie" beschreibt fruehere Staende und ist **nicht** mehr die gu
 | J2-J5 | WAGO 2601-1103 | je Kanal: **1 = NC, 2 = NO, 3 = COM** (ab Rev 0.11 getauscht, folgt der PE-Pinlage) |
 | J7/J8 | Amphenol RJHSE5380 | VE.Can: Pin 7 = CAN-H, Pin 8 = CAN-L, Pin 3 = GND |
 | JP1 + R7 | Loetbruecke + 120 Ohm | CAN-Terminierung, Werkseinstellung offen |
+| J9 | Stiftleiste 1x03, 2,54 mm | UART-Debug (USART2), 3,3-V-Pegel: **1 = GND, 2 = TX (PA2), 3 = RX (PA3)**; kein 3,3-V-Pin |
 
 ### Voraussetzungen an die Versorgung (offen, vom Anwender festzulegen)
 
@@ -71,6 +72,7 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 | SWDIO / SWCLK / NRST | PA13 / PA14 / NRST |
 | HSE 8 MHz | PH0 / PH1 |
 | I2C1 SCL / SDA (EEPROM U5) | PB6 / PB7 |
+| UART-Debug TX / RX (J9.2 / J9.3) | PA2 / PA3 (USART2, AF7) |
 
 ### Fertigungsanforderungen (in die Bestellung uebernehmen)
 
@@ -101,6 +103,20 @@ Neue DRC-/ERC-Ausgaben entstehen mit `python tools/validate.py` unter dem ignori
 | tools/ | Aktuelle Validierung sowie ausdruecklich historische Rev-0.4-Migrationsskripte |
 | build/ (ignoriert) | Neue generierte Pruef- und Fertigungsausgaben |
 
+## Rev 0.18 – UART-Debug-Header J9 (01.12.2026)
+
+- **J9: Stiftleiste 1x03, 2,54 mm** (`PinHeader_1x03_P2.54mm_Vertical`) am linken Platinenrand bei (103/126 mm), unterhalb von H1, senkrecht. Belegung **1 = GND, 2 = TX, 3 = RX** (Sicht der MCU, 3,3-V-Pegel). Kein 3,3-V-Pin: Der USB-UART-Adapter muss 3,3-V-Pegel haben und versorgt die Karte nicht.
+- **Pinwahl:** PA2 (U3 Pin 12) = USART2_TX, PA3 (U3 Pin 13) = USART2_RX, jeweils **AF7** laut STM32C552-Datenblatt (Alternativ-Funktionstabelle). Beide Pins waren frei. Alternative ohne Layoutaenderung: LPUART1 auf AF3 (dann PA2 = RX, PA3 = TX, also vertauscht) – fuer den Header gilt USART2. USART3 (PB3/PB4) waere ebenfalls moeglich gewesen, liegt aber auf der Seite der SWD-Pins.
+- Ein 2,54-mm-Header direkt an U3 war nicht moeglich (Streifen ueber U3 nur ca. 2 mm frei: +3V3-Strang, R2, C9, J6, 0,5 mm Randabstand); deshalb am linken Rand (Entscheidung vom 01.12.2026).
+- **Routing:** UART_TX ca. 38 mm mit 3 Vias (Kanal zwischen C13 und C11/C15, dann F.Cu, zuletzt B.Cu zu J9.2). UART_RX ca. 70 mm komplett auf F.Cu ohne Via: unter U3 heraus, entlang Ober- und linker Platinenkante zu J9.3. Die Sperrflaechen unter Y1 und der Bereich unter dem Schaltregler sind frei geblieben. Fuer eine Debug-Schnittstelle (z. B. 115200 Baud) ist die Laenge unkritisch. Keine Serienwiderstaende vorgesehen.
+- Zwei GND-Stitching-Vias im Bereich von J9 entfernt; Masseflaechen per Skript ohne Inseln.
+- **Bestueckungsdruck:** "GND", "TX", "RX" je neben dem Pin, "UART" unter dem Header, Referenz J9 darueber. Rev-Text 0.18.
+- **Schaltplan:** eigener Block "UART-Debug (USART2, 3,3 V)" mit J9, Labels UART_TX/UART_RX an U3 Pin 12/13, Hinweistexte zur AF-Belegung. Netzliste gegenueber Rev 0.17: nur J9 sowie die Netze /UART_TX (J9.2, U3.12) und /UART_RX (J9.3, U3.13) neu, J9.1 an GND.
+- Pruefung: ERC 0; DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Footprint-/Paritaetsfehler (`docs/reviews/archive/rev18_validation/drc.txt`). Leiterbahnregeln (Winkel, Breiten, Stummel) per Skript erfuellt.
+- Firmware: PA2/PA3 als Alternate Function AF7 (USART2) konfigurieren, PA3 mit Pull-up, damit RX ohne Adapter nicht floatet.
+
+# Historie (fruehere Staende, nicht mehr gueltig)
+
 ## Rev 0.17 – GND-Flaechen mit 0,2 mm Freiraum (30.11.2026)
 
 - Freiraum der Zonen GND_F und GND_B von 0,3 auf 0,2 mm gesenkt (Mindestbreite 0,25 mm unveraendert, GND_BUCK hatte bereits 0,2 mm). Vorher blieben z. B. die Ecken von U3 zwischen Pin 12/13 und Pin 24/25 leer: diagonal nur ca. 0,77 mm zwischen den Pads, abzueglich 2 x 0,3 mm blieben 0,17 mm < 0,25 mm. Jetzt ist die Masse unter dem Chip auch dort mit der umgebenden Flaeche verbunden; insgesamt weniger zerschnittene Masseflaechen.
@@ -108,7 +124,6 @@ Neue DRC-/ERC-Ausgaben entstehen mit `python tools/validate.py` unter dem ignori
 - Enthaelt die Layoutaenderungen des Nutzers (C9 nach 143/103,85, neue GND-Anbindung U3/35 und Vias). Bestueckungsdruck C7/C9 neu platziert. Rev-Text 0.17.
 - DRC mit gefuellten Zonen: 0 Verstoesse, 0 offene Verbindungen, 0 Footprint-/Paritaetsfehler (`docs/reviews/archive/rev17_validation/drc.txt`).
 
-# Historie (fruehere Staende, nicht mehr gueltig)
 
 ## Rev 0.16 – Klemmleiste zwischen den Befestigungsbohrungen (30.11.2026)
 
