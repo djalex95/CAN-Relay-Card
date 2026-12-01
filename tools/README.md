@@ -12,3 +12,13 @@ python tools/validate.py --kicad-cli "C:/Program Files/KiCad/10.0/bin/kicad-cli.
 Ergebnisse und Quellhashes: `build/validation/` (ignoriert). Prüfverstöße führen zu einem von null verschiedenen Exitcode. Die aktiven Projektdateien werden vor und nach der Prüfung verglichen.
 
 Historische Rev-0.4-Migrationsskripte wurden in das lokale, ignorierte Reviewarchiv verschoben. Sie gehören nicht zur aktuellen Werkzeugkette.
+# README-Vorschauen aktualisieren
+
+Im Projektstamm mit KiCad 10 ausführen:
+
+```powershell
+& 'C:\Program Files\KiCad\10.0\bin\kicad-cli.exe' pcb render --output docs/design/assets/pcb_render.png --width 1800 --height 1100 --quality high --background opaque --rotate '330,0,20' can_relay_card.kicad_pcb
+& 'C:\Program Files\KiCad\10.0\bin\kicad-cli.exe' sch export svg --output docs/design/assets/schematic/ can_relay_card.kicad_sch
+```
+
+Vorschauen prüfen, Exportdatum im README aktualisieren und die Bilder zusammen mit dem README committen.

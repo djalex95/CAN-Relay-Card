@@ -1,5 +1,15 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
+![VE.Can Relay Card – 3D-Ansicht der Oberseite](docs/design/assets/pcb_render.png)
+
+## Schaltplan
+
+[![Schaltplan der CAN-Relaiskarte](docs/design/assets/schematic/can_relay_card.svg)](docs/design/assets/schematic/can_relay_card.svg)
+
+[Schaltplan als SVG öffnen](docs/design/assets/schematic/can_relay_card.svg) · [KiCad-Schaltplan](can_relay_card.kicad_sch)
+
+Ansichten aus dem aktuellen Projektstand Rev 0.19, exportiert am 01.12.2026. Statische Vorschauen; nach Änderungen am Projekt neu erzeugen. Das 3D-Bild verwendet die hinterlegten Bauteilmodelle.
+
 KiCad-10-Projekt, **Arbeitsstand Rev 0.19 (01.12.2026)** – keine Fertigungsfreigabe. Letzte Aenderungen: Layoutoptimierungen des Nutzers (C10, C13, C16, R4, mehrere Leitungen), Bestueckungsdruck angepasst; seit Rev 0.18 UART-Debug-Header J9 (USART2 an PA2/PA3). Aus dem Layoutreview Rev 0.9 sind die thermischen Punkte weiterhin offen.
 
 Historische Reviews liegen lokal unter `docs/reviews/`. Die aktuelle Spezifikation steht hier sowie in Schaltplan und Layout.

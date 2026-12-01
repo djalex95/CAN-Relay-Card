@@ -1,5 +1,20 @@
 # CubeMX-Pinzuordnung – Rev 0.19, 01.12.2026
 
+## Optionale Hardware-PWM für die Relaistreiber
+
+Alle vier Relais-GPIOs unterstützen Hardware-PWM. Eine Zuordnung mit vier getrennten Compare-Kanälen ohne komplementäre Ausgänge ist:
+
+| Gehäusepin | GPIO | Netz | PWM-Funktion | Alternate Function |
+|---|---|---|---|---|
+| 25 | PB12 | REL1 | TIM8_CH3 | AF2 |
+| 26 | PB13 | REL2 | TIM8_CH2 | AF2 |
+| 27 | PB14 | REL3 | TIM12_CH1 | AF2 |
+| 28 | PB15 | REL4 | TIM12_CH2 | AF2 |
+
+Je Timer teilen sich die beiden Kanäle die PWM-Grundfrequenz; die Tastgrade sind getrennt einstellbar. TIM8_CH2N/CH3N auf PB14/PB15 wären komplementäre Ausgänge der bereits auf PB13/PB12 verwendeten Kanäle, keine zusätzlichen unabhängigen Tastgrade. Deshalb hier TIM12 verwenden. Für normales Ein/Aus bleiben die GPIO-Einstellungen in der Pinliste gültig.
+
+Quelle: [ST DS14928, Tabelle 13, Alternate Functions](https://www.st.com/content/st_com/en/technical-documents/stm32c551cc_asset/chunk-009-topic-stm32c5xx-db-ds-alternate-functions.html), geprüft am 01.12.2026. PWM an den Spulentreibern ist nicht gleichbedeutend mit einem PWM-Lastausgang an den mechanischen Relaiskontakten. Eine Spulen-Haltestromabsenkung müsste gesondert ausgelegt und erprobt werden.
+
 MCU: **STM32C552CET6, LQFP48**. Sortierung nach physischer Gehäuse-Pinnummer. Aus aktueller Schaltplan-Netzliste und PCB ermittelt; alle 48 Zuordnungen gegengeprüft.
 
 Neu gegenüber Rev 0.17: Pin 12/PA2 = UART_TX und Pin 13/PA3 = UART_RX, beide USART2 auf AF7. Sonstige MCU-Netzbelegung unverändert.

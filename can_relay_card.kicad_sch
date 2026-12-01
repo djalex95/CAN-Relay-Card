@@ -7,7 +7,7 @@
 	(title_block
 		(title "CAN-Relaiskarte 4 Kanal")
 		(date "2026-11-26")
-		(rev "0.18")
+		(rev "0.19")
 		(company "Alexander Haeckelmoser")
 		(comment 1 "STM32C552CET6, TLT9251VLE, 4x TE PE014005 5V, VE.Can RJ45")
 		(comment 2 "Entwurf - ERC/DRC und Bauteilwerte vor Fertigung pruefen")
