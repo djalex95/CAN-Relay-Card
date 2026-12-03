@@ -16,9 +16,9 @@ def sha(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output', default='build/jlcpcb_rev20_2026-12-03')
+    parser.add_argument('--output', default='build/jlcpcb_rev21_2026-12-03')
     parser.add_argument('--kicad-cli', default=r'C:\Program Files\KiCad\10.0\bin\kicad-cli.exe')
-    parser.add_argument('--revision', default='0.20')
+    parser.add_argument('--revision', default='0.21')
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     out = (root/args.output).resolve()

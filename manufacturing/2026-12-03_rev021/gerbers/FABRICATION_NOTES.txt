@@ -1,0 +1,10 @@
+CAN RELAY CARD REV 0.20 - PROTOTYPE
+Two copper layers; 99.75 x 60.00 mm; 1.6 mm FR-4.
+No blanket epoxy filling or copper capping is requested.
+Follow supplied soldermask data. Do not mask or paste J6 pogo contacts.
+Unfilled J6 contact-pad vias are accepted for this prototype.
+Do not fill component or mounting holes.
+For other via-in-pad locations, including U1 thermal pad, coordinate
+solder wicking and underside tenting with the assembler.
+Paste layers are supplied for stencil use, not an assembly order.
+RJ45 connector fronts overhang the board outline by 1.0 mm.

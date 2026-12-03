@@ -1,0 +1,9 @@
+{
+  "removed_tracks": 20,
+  "added_tracks": 13,
+  "new_width_mm": 0.8,
+  "new_angles_0_45_90": true,
+  "other_tracks_unchanged": true,
+  "footprints_pads_vias_unchanged": true,
+  "design_rules_unchanged": true
+}

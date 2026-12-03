@@ -8,22 +8,22 @@
 
 [Schaltplan als SVG öffnen](docs/design/assets/schematic/can_relay_card.svg) · [KiCad-Schaltplan](can_relay_card.kicad_sch)
 
-Ansichten aus dem aktuellen Projektstand Rev 0.20, exportiert am 03.12.2026. Statische Vorschauen; nach Änderungen am Projekt neu erzeugen. Das 3D-Bild verwendet die hinterlegten Bauteilmodelle.
+Ansichten aus dem aktuellen Projektstand Rev 0.21, exportiert am 03.12.2026. Statische Vorschauen; nach Änderungen am Projekt neu erzeugen. Das 3D-Bild verwendet die hinterlegten Bauteilmodelle.
 
-KiCad-10-Projekt, **Rev 0.20 (03.12.2026)**. RJ45 J7/J8 stehen 1 mm über die obere Platinenkante; CAN-/Schirmleitungen und Bestückungsdruck sind angepasst. DRC/ERC: 0 Verstöße, 0 offene Verbindungen. Der Export ist für unbestückte Prototypen vorgesehen; die bisherigen thermischen Prüfungen stehen weiterhin aus.
+KiCad-10-Projekt, **Rev 0.21 (03.12.2026)**. Die +5V-Verbindungen zwischen den Relaisspulen sind durchgehend 0,8 mm breit. RJ45 J7/J8 stehen 1 mm über die obere Platinenkante; CAN-/Schirmleitungen und Bestückungsdruck sind angepasst. DRC/ERC: 0 Verstöße, 0 offene Verbindungen. Der Export ist für unbestückte Prototypen vorgesehen; die bisherigen thermischen Prüfungen stehen weiterhin aus.
 
 Historische Reviews liegen lokal unter `docs/reviews/`. Die aktuelle Spezifikation steht hier sowie in Schaltplan und Layout.
 
-[Review Rev 0.20](docs/design/REVIEW_RJ45_REV020_2026-12-03.md) · [Aktuelles Gerber-ZIP](manufacturing/2026-12-03_rev020/CAN_RELAY_Rev020_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev020/README.md)
+[Review Rev 0.21](docs/design/REVIEW_COIL_REV021_2026-12-03.md) · [Aktuelles Gerber-ZIP](manufacturing/2026-12-03_rev021/CAN_RELAY_Rev021_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev021/README.md)
 
 <details>
 <summary>Rendering der Unterseite</summary>
 
-![Unterseite Rev 0.20](docs/design/assets/pcb_bottom.png)
+![Unterseite Rev 0.21](docs/design/assets/pcb_bottom.png)
 
 </details>
 
-## Aktuelle Spezifikation (Rev 0.20)
+## Aktuelle Spezifikation (Rev 0.21)
 
 ### Platine
 
@@ -122,7 +122,7 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 
 ```powershell
 & 'C:\Program Files\KiCad\10.0\bin\python.exe' tools/validate.py
-& 'C:\Program Files\KiCad\10.0\bin\python.exe' tools/export_jlcpcb.py --output build/jlcpcb_new_export --revision 0.20
+& 'C:\Program Files\KiCad\10.0\bin\python.exe' tools/export_jlcpcb.py --output build/jlcpcb_new_export --revision 0.21
 ```
 
 Für jeden Export einen neuen Ausgabeordner verwenden. Die Skripte prüfen DRC/ERC und kontrollieren, dass die aktiven Projektdateien unverändert bleiben. ZIPs werden nicht automatisch veröffentlicht oder bestellt. Gerber immer aus dem aktuellen Projektstamm erzeugen, nicht aus alten Reviews.
