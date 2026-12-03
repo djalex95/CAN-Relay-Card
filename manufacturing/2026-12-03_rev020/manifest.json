@@ -1,0 +1,127 @@
+{
+  "revision": "0.20",
+  "date": "2026-12-03",
+  "tool": "KiCad 10.0.6",
+  "source_sha256": {
+    "can_relay_card.kicad_dru": "2d06dbf8a35f0f0cf16dda0c185f7e08be3ab316579e741d7e3845747259cc49",
+    "can_relay_card.kicad_pcb": "1b391fe3152bc9417775f6dbc22a28dfffd30b034c4ba12e076f25ddb25273dd",
+    "can_relay_card.kicad_pro": "bb9d72a07094009f5a848aad9d54b979b75057eeadcfa7393af669dfc8e47480",
+    "can_relay_card.kicad_sch": "8b606b4e1b1fb0e609a24bb8a9597a0603a4e66dd85f8edc041c8c105a2a0900"
+  },
+  "files_sha256": {
+    "can_relay_card-B_Cu.gbl": "8f446530f758419cf2de300366149d93297609a87fa41ad351ab1fbe97f63309",
+    "can_relay_card-B_Mask.gbs": "10cf501c7f4e27b4fd29a4aa8ae4ff2cfce870146f03b9740504496ff88385f6",
+    "can_relay_card-B_Paste.gbp": "068f0f2a36bceb559da8a84c88939c63e8a71f2ed9b9133cc85c336b2e2c8441",
+    "can_relay_card-B_Silkscreen.gbo": "71411044cbda55302ea51431b490965f84d91055d47aa8550ef8b1fe94a3f3d1",
+    "can_relay_card-Edge_Cuts.gm1": "1cfc9e533ff5a28b02c234be3a6e2d69bab4bab4da4469447fe97af0ee3317d2",
+    "can_relay_card-F_Cu.gtl": "4cb0bcbdcf89b1d64b4e6c52d1cd44119485e86a2dc7198583f8a5b2cae59d2f",
+    "can_relay_card-F_Mask.gts": "b44958a2d8f7be2df06efdae1e9f0e5bd0f1f8e48483754cfe1ede45c2018791",
+    "can_relay_card-F_Paste.gtp": "276540b66e09a7238819f21d0000b23e222eb99f4cc323491022f08c0cc8a870",
+    "can_relay_card-F_Silkscreen.gto": "6e32abb84c65bd1564c873dcb58d0467d53a62b6763f72938a8c8bc6b535aef1",
+    "can_relay_card-job.gbrjob": "94e96c48f95de42186eb43190c697fd31b164a4672e0937da29b46afe65789b8",
+    "can_relay_card-NPTH.drl": "667143f52df70768b6e6bb467f0d9c39e1977fcde891c39e977a063dd22abc65",
+    "can_relay_card-PTH.drl": "639e181e3dcb2953309f398600ca17769b7b2d938a0b5ee305236abc9b5157fa",
+    "FABRICATION_NOTES.txt": "cc15afe5bc9ea0b8af80cef369a36c84febae828901786306ee71437f7bc0532"
+  },
+  "zip_sha256": "8e5601cf029d3b7358965a9ecd50c51bce494e6b0f00d656a6e0792c72367e46",
+  "commands": [
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "export",
+      "gerbers",
+      "--check-zones",
+      "--layers",
+      "F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,B.Paste,Edge.Cuts",
+      "--subtract-soldermask",
+      "--exclude-value",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\rj45_overhang_20261203\\relay\\manufacturing\\2026-12-03_rev020\\gerbers",
+      "can_relay_card.kicad_pcb"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "export",
+      "drill",
+      "--format",
+      "excellon",
+      "--drill-origin",
+      "absolute",
+      "--excellon-units",
+      "mm",
+      "--excellon-separate-th",
+      "--generate-report",
+      "--report-path",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\rj45_overhang_20261203\\relay\\manufacturing\\2026-12-03_rev020\\drill_report.txt",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\rj45_overhang_20261203\\relay\\manufacturing\\2026-12-03_rev020\\gerbers",
+      "can_relay_card.kicad_pcb"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "sch",
+      "export",
+      "svg",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\rj45_overhang_20261203\\relay\\docs\\design\\assets\\schematic",
+      "can_relay_card.kicad_sch"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "render",
+      "--width",
+      "1600",
+      "--height",
+      "1200",
+      "--quality",
+      "high",
+      "--background",
+      "opaque",
+      "--rotate",
+      "335,0,20",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\rj45_overhang_20261203\\relay\\docs\\design\\assets\\pcb_render.png",
+      "can_relay_card.kicad_pcb"
+    ],
+    [
+      "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+      "pcb",
+      "render",
+      "--width",
+      "1500",
+      "--height",
+      "1100",
+      "--quality",
+      "basic",
+      "--background",
+      "opaque",
+      "--side",
+      "bottom",
+      "-o",
+      "C:\\Users\\a_hae\\Documents\\CAN_LEDDIMMER\\outputs\\rj45_overhang_20261203\\relay\\docs\\design\\assets\\pcb_bottom.png",
+      "can_relay_card.kicad_pcb"
+    ]
+  ],
+  "checked": {
+    "outline_unchanged": true,
+    "pad_numbers_nets_sizes_drills_unchanged": true,
+    "all_other_footprints_unchanged": true,
+    "track_widths_and_vias_unchanged": true,
+    "modified_tracks_45_degree": true,
+    "changed_track_count": 20,
+    "new_track_count": 1,
+    "connectors": {
+      "J7": {
+        "front_coordinate_mm": 99.0,
+        "overhang_mm": 1.0
+      },
+      "J8": {
+        "front_coordinate_mm": 99.0,
+        "overhang_mm": 1.0
+      }
+    },
+    "design_rules_unchanged": true
+  }
+}
