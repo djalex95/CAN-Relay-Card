@@ -704,7 +704,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "CL10A475KO8NNNC" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "e29ed446-4ba3-428e-99ec-5b905d2d6171") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "4.7u"
 			(at 0 2.54 90)
 			(unlocked yes)
@@ -743,7 +743,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "TDK"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -756,7 +756,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A475KO8NNNC"
+		(property "MPN" "C1608X5R1C475K080AC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1118,7 +1118,7 @@
 				)
 				(justify top)
 			)
-		)
+		) (property "MPN2" "KT-0603R" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "6551c6f7-eef8-4c3b-b4fb-234846e07d64") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "rot ERR"
 			(at 0 2.54 0)
 			(unlocked yes)
@@ -1157,7 +1157,7 @@
 				)
 			)
 		)
-		(property "MPN" "KP-1608SURCK"
+		(property "MPN" "LTST-C190KRKT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1170,7 +1170,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Kingbright"
+		(property "Manufacturer" "Lite-On"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2032,7 +2032,7 @@
 				)
 			)
 		)
-		(property "Value" "DMN62D0U"
+		(property "Value" "2V7002K"
 			(at 0 2.2013 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2070,7 +2070,7 @@
 				)
 			)
 		)
-		(property "MPN" "DMN62D0U-7"
+		(property "MPN" "2V7002KT1G"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2083,7 +2083,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Inc."
+		(property "Manufacturer" "onsemi"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2760,7 +2760,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148W-7-F"
+		(property "MPN" "1N4148W-E3-08"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2773,7 +2773,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Inc."
+		(property "Manufacturer" "Vishay"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4019,7 +4019,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "RC0603FR-07100RL" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "508e1a48-6450-4425-a68b-0f6ac30f5405") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "100"
 			(at 0 1.4359 270)
 			(unlocked yes)
@@ -4058,7 +4058,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "0603WAF1000T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4071,7 +4071,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5471,7 +5471,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "KT-0603G" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "599c5600-284b-4e04-8440-e1cf8517dad5") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "gruen"
 			(at 0 2.54 0)
 			(unlocked yes)
@@ -5510,7 +5510,7 @@
 				)
 			)
 		)
-		(property "MPN" "KP-1608SGC"
+		(property "MPN" "LTST-C190GKT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5523,7 +5523,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Kingbright"
+		(property "Manufacturer" "Lite-On"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5962,7 +5962,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148W-7-F"
+		(property "MPN" "1N4148W-E3-08"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5975,7 +5975,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Inc."
+		(property "Manufacturer" "Vishay"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6798,7 +6798,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "RC0603FR-07100RL" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "4dcb4e95-c502-47fa-b50f-6ce8365a4e91") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "100"
 			(at 0 1.4359 270)
 			(unlocked yes)
@@ -6837,7 +6837,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "0603WAF1000T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6850,7 +6850,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7195,7 +7195,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "KT-0603G" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "8aa8b6a8-cb67-4e16-9e9d-ce84d8bb79b3") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "gruen"
 			(at 0 2.54 0)
 			(unlocked yes)
@@ -7234,7 +7234,7 @@
 				)
 			)
 		)
-		(property "MPN" "KP-1608SGC"
+		(property "MPN" "LTST-C190GKT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7247,7 +7247,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Kingbright"
+		(property "Manufacturer" "Lite-On"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8263,7 +8263,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148W-7-F"
+		(property "MPN" "1N4148W-E3-08"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8276,7 +8276,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Inc."
+		(property "Manufacturer" "Vishay"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10069,7 +10069,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "RC0603FR-07100KL" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "143dbf9c-e4f7-4306-9f09-18d7482e10f9") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "100k"
 			(at 0 1.4359 180)
 			(unlocked yes)
@@ -10108,7 +10108,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10121,7 +10121,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10975,7 +10975,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "CL10B472KC8NNNC" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "96e554fa-3d04-4ae4-bfc0-513fdcce03f3") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "4.7n/100V"
 			(at 0 2.54 90)
 			(unlocked yes)
@@ -11014,7 +11014,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B472KC8NNNC"
+		(property "MPN" "CGA3E2X7R2A472K080AA"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11027,7 +11027,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "TDK"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11869,7 +11869,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "C3225X5R1A107M250AC" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "2e83ae15-f940-4c3c-bd63-7d741dd65103") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "100u/10V"
 			(at 0 2.3 180)
 			(layer "F.Fab")
@@ -11916,7 +11916,7 @@
 				)
 			)
 		)
-		(property "MPN" "C3225X5R1A107M250AC"
+		(property "MPN" "GRM32ER61A107ME20L"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -11928,7 +11928,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TDK"
+		(property "Manufacturer" "Murata"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -12044,7 +12044,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "RC0603FR-07100KL" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "6b3a2594-accb-4e81-8ba7-0ff69b017fc5") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "100k"
 			(at 0 1.4359 270)
 			(unlocked yes)
@@ -12083,7 +12083,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12096,7 +12096,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12456,7 +12456,7 @@
 				)
 			)
 		)
-		(property "Value" "SM6T27CA"
+		(property "Value" "SM6T30CA"
 			(at 0 1.524 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12494,7 +12494,7 @@
 				)
 			)
 		)
-		(property "MPN" "SM6T27CA"
+		(property "MPN" "SM6T30CA"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12907,7 +12907,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "RC0603FR-074K7L" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "680bfc02-0ae7-47de-a2fb-964a186612fb") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "4.7k"
 			(at 0 1.4359 180)
 			(unlocked yes)
@@ -12946,7 +12946,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "0603WAF4701T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12959,7 +12959,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13114,7 +13114,7 @@
 				)
 			)
 		)
-		(property "Value" "DMN62D0U"
+		(property "Value" "2V7002K"
 			(at 0 2.2013 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13152,7 +13152,7 @@
 				)
 			)
 		)
-		(property "MPN" "DMN62D0U-7"
+		(property "MPN" "2V7002KT1G"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13165,7 +13165,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Inc."
+		(property "Manufacturer" "onsemi"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13430,7 +13430,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07120RL"
+		(property "MPN" "AC0603FR-07120RL"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13443,7 +13443,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15075,7 +15075,7 @@
 				)
 			)
 		)
-		(property "Value" "PESD2CANFD24V-T"
+		(property "Value" "AQ24CANFD-02HTG"
 			(at 0 2.2013 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15113,7 +15113,7 @@
 				)
 			)
 		)
-		(property "MPN" "PESD2CANFD24V-T"
+		(property "MPN" "AQ24CANFD-02HTG"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15126,7 +15126,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Nexperia"
+		(property "Manufacturer" "Littelfuse"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15558,7 +15558,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "C3225X5R1A107M250AC" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "c0880c81-e098-4822-9cc3-8a405c29375b") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "100u/10V"
 			(at 0 2.3 180)
 			(layer "F.Fab")
@@ -15605,7 +15605,7 @@
 				)
 			)
 		)
-		(property "MPN" "C3225X5R1A107M250AC"
+		(property "MPN" "GRM32ER61A107ME20L"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -15617,7 +15617,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TDK"
+		(property "Manufacturer" "Murata"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -15772,7 +15772,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148W-7-F"
+		(property "MPN" "1N4148W-E3-08"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15785,7 +15785,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Inc."
+		(property "Manufacturer" "Vishay"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16272,7 +16272,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "RC0603FR-074K7L" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "0af39aa2-8807-46f1-8d3c-0a11a8a0da71") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "4.7k"
 			(at 0 1.4359 180)
 			(unlocked yes)
@@ -16311,7 +16311,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "0603WAF4701T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16324,7 +16324,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16478,7 +16478,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "KT-0603G" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "1a5fcf51-1080-4555-93c5-1a538c3d3574") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "gruen"
 			(at 0 2.54 0)
 			(unlocked yes)
@@ -16517,7 +16517,7 @@
 				)
 			)
 		)
-		(property "MPN" "KP-1608SGC"
+		(property "MPN" "LTST-C190GKT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16530,7 +16530,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Kingbright"
+		(property "Manufacturer" "Lite-On"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16920,7 +16920,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "RC0603FR-07100KL" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "49ace98c-b5a6-48d9-af78-c37c957c1368") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "100k"
 			(at 0 1.4359 270)
 			(unlocked yes)
@@ -16959,7 +16959,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16972,7 +16972,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17824,7 +17824,7 @@
 				)
 				(justify top)
 			)
-		)
+		) (property "MPN2" "KT-0603G" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "feaeb978-0b4b-43db-b68b-e2a28cf7cf79") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "gruen HB"
 			(at 0 2.54 0)
 			(unlocked yes)
@@ -17863,7 +17863,7 @@
 				)
 			)
 		)
-		(property "MPN" "KP-1608SGC"
+		(property "MPN" "LTST-C190GKT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17876,7 +17876,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Kingbright"
+		(property "Manufacturer" "Lite-On"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18246,7 +18246,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "RC0603FR-07100KL" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "b3393a7a-4f62-4a36-ab47-dc7ea23512e2") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "100k"
 			(at 0 1.4359 270)
 			(unlocked yes)
@@ -18285,7 +18285,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18298,7 +18298,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18452,7 +18452,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "CL10A225KO8NNNC" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "141d28fa-cfbb-4e04-a48e-0a16870f8479") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "2.2u/16V"
 			(at 0 2.54 0)
 			(unlocked yes)
@@ -18491,7 +18491,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A225KO8NNNC"
+		(property "MPN" "C0603C225K4PACTU"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18504,7 +18504,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "KEMET"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19561,7 +19561,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "KT-0603G" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "263da124-2d09-4fb1-94a1-8dd812d89c52") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "gruen"
 			(at 0 2.54 0)
 			(unlocked yes)
@@ -19600,7 +19600,7 @@
 				)
 			)
 		)
-		(property "MPN" "KP-1608SGC"
+		(property "MPN" "LTST-C190GKT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19613,7 +19613,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Kingbright"
+		(property "Manufacturer" "Lite-On"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21122,7 +21122,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "RC0603FR-07100RL" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "40fd50d8-1c53-440c-96a0-a5baf1f1ebf3") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "100"
 			(at 0 1.4359 270)
 			(unlocked yes)
@@ -21161,7 +21161,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "0603WAF1000T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21174,7 +21174,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21328,7 +21328,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "RC0603FR-07100KL" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "a07bc8e2-e7b1-4bc8-a571-5d0f354daf3c") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "100k"
 			(at 0 1.4359 270)
 			(unlocked yes)
@@ -21367,7 +21367,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21380,7 +21380,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23344,7 +23344,7 @@
 				)
 			)
 		)
-		(property "Value" "DMN62D0U"
+		(property "Value" "2V7002K"
 			(at 0 2.2013 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23382,7 +23382,7 @@
 				)
 			)
 		)
-		(property "MPN" "DMN62D0U-7"
+		(property "MPN" "2V7002KT1G"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23395,7 +23395,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Inc."
+		(property "Manufacturer" "onsemi"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23622,7 +23622,7 @@
 				)
 			)
 		)
-		(property "Value" "DMN62D0U"
+		(property "Value" "2V7002K"
 			(at 0 2.2013 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23660,7 +23660,7 @@
 				)
 			)
 		)
-		(property "MPN" "DMN62D0U-7"
+		(property "MPN" "2V7002KT1G"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23673,7 +23673,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Inc."
+		(property "Manufacturer" "onsemi"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24143,7 +24143,7 @@
 					(thickness 0.12)
 				)
 			)
-		)
+		) (property "MPN2" "RC0603FR-07100RL" (at 0 0 0) (unlocked yes) (layer "F.Fab") (hide yes) (uuid "83fdf5f8-b6a7-4687-a373-995e365b2902") (effects (font (size 1 1) (thickness 0.15))))
 		(property "Value" "100"
 			(at 0 1.4359 270)
 			(unlocked yes)
@@ -24182,7 +24182,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "0603WAF1000T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24195,7 +24195,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

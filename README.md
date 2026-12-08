@@ -12,6 +12,8 @@ Ansichten aus dem aktuellen Projektstand Rev 0.21, exportiert am 03.12.2026. Sta
 
 KiCad-10-Projekt, **Rev 0.21 (03.12.2026)**. Die +5V-Verbindungen zwischen den Relaisspulen sind durchgehend 0,8 mm breit. RJ45 J7/J8 stehen 1 mm über die obere Platinenkante; CAN-/Schirmleitungen und Bestückungsdruck sind angepasst. DRC/ERC: 0 Verstöße, 0 offene Verbindungen. Der Export ist für unbestückte Prototypen vorgesehen; die bisherigen thermischen Prüfungen stehen weiterhin aus.
 
+**Bauteilangaben 08.12.2026:** MPN und Hersteller auf die vorhandenen Lagerteile umgestellt (Part-DB, Lagerort „Projekt CAN-Bus“), ursprüngliche Typen als MPN2. Typwechsel: D1 SM6T30CA, D3 AQ24CANFD-02HTG, Q1–Q4 onsemi 2V7002KT1G (statt DMN62D0U), D9–D12 1N4148W-E3-08, LEDs Lite-On LTST-C190KRKT/LTST-C190GKT (MPN2 KT-0603); C3/C20, C9, C12, C19 sowie R3, R9–R16, R22/R23 auf Lagerteile gleicher Werte und Bauform. Kupfer und Bestückungsdruck unverändert, die Gerber von Rev 0.20 bleiben gültig. ERC 0, DRC 0.
+
 Historische Reviews liegen lokal unter `docs/reviews/`. Die aktuelle Spezifikation steht hier sowie in Schaltplan und Layout.
 
 [Review Rev 0.21](docs/design/REVIEW_COIL_REV021_2026-12-03.md) · [Aktuelles Gerber-ZIP](manufacturing/2026-12-03_rev021/CAN_RELAY_Rev021_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev021/README.md)
@@ -46,9 +48,9 @@ Historische Reviews liegen lokal unter `docs/reviews/`. Die aktuelle Spezifikati
 | SW1-SW4 | C&K KMR221NGLFS | SMD-Taster 4,2 x 2,8 mm, 200 gf, gegen GND; Entprellung in Firmware |
 | R24-R27 / C22-C25 | 10 kOhm / 100 nF (0603) | Externe Pull-ups an +3,3 V nahe der MCU; Filterkondensatoren direkt an den Tastern (10 kOhm x 100 nF = 1 ms). C22-C25 koennen unbestueckt bleiben |
 | F1 | Littelfuse 1812L075/33DR | PPTC 0,75 A hold / 1,5 A trip, 33 V, max. Fehlerstrom 20 A |
-| D1 | SM6T27CA | TVS am Eingang hinter F1 |
+| D1 | SM6T30CA | TVS am Eingang hinter F1 (bis 08.12.2026: SM6T27CA) |
 | D2 | PMEG10020AELP | Verpolschutz |
-| D3 | PESD2CANFD24V-T | CAN-ESD |
+| D3 | Littelfuse AQ24CANFD-02HTG | CAN-ESD, SOT-23 (bis 08.12.2026: PESD2CANFD24V-T) |
 | L2 | ACT45B-510-2P | CAN-Gleichtaktdrossel |
 | J1 | WAGO 2601-1102 | Versorgung: 1 = +12 V, 2 = GND |
 | J2-J5 | WAGO 2601-1103 | je Kanal: **1 = NC, 2 = NO, 3 = COM** (ab Rev 0.11 getauscht, folgt der PE-Pinlage) |
