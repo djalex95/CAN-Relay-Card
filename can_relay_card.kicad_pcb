@@ -770,6 +770,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.875 -0.7991)
 			(end -0.875 -0.7991)
@@ -977,6 +978,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 0.8469)
 			(end -0.85 0.8469)
@@ -1184,6 +1186,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -1.4099 -0.7699)
 			(end -1.4099 0.7699)
@@ -2097,6 +2100,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -0.7 -1.5663)
 			(end 0.7 -1.5663)
@@ -2375,6 +2379,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -2581,6 +2586,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -3120,6 +3126,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -3326,6 +3333,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.875 -0.7991)
 			(end -0.875 -0.7991)
@@ -3532,6 +3540,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -3737,6 +3746,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -2.15 1.65)
 			(end -2.15 -1.65)
@@ -4085,6 +4095,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -4278,6 +4289,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -4484,6 +4496,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -3.5 -3.5)
 			(end -3.5 -3.2034)
@@ -5537,6 +5550,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -1.4099 -0.7699)
 			(end -1.4099 0.7699)
@@ -6864,6 +6878,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -7261,6 +7276,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -1.4099 -0.7699)
 			(end -1.4099 0.7699)
@@ -7477,6 +7493,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -7683,6 +7700,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -8084,6 +8102,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 0.8469)
 			(end -0.85 0.8469)
@@ -8623,6 +8642,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -8829,6 +8849,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -9411,6 +9432,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -9617,6 +9639,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -10135,6 +10158,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -10651,6 +10675,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -2.05 1.65)
 			(end -2.05 -1.65)
@@ -11041,6 +11066,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.875 -0.7991)
 			(end -0.875 -0.7991)
@@ -11247,6 +11273,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -11536,6 +11563,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -11729,6 +11757,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.875 -0.7991)
 			(end -0.875 -0.7991)
@@ -12110,6 +12139,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -12316,6 +12346,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -12521,6 +12552,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -2.675 1.812)
 			(end 2.675 1.812)
@@ -12767,6 +12799,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -12973,6 +13006,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -13179,6 +13213,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -0.7 -1.5663)
 			(end 0.7 -1.5663)
@@ -13457,6 +13492,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 0.8469)
 			(end -0.85 0.8469)
@@ -13663,6 +13699,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -14180,6 +14217,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.875 -0.7991)
 			(end -0.875 -0.7991)
@@ -15140,6 +15178,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -0.7 -1.5663)
 			(end 0.7 -1.5663)
@@ -15418,6 +15457,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.875 -0.7991)
 			(end -0.875 -0.7991)
@@ -16132,6 +16172,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 0.8469)
 			(end -0.85 0.8469)
@@ -16338,6 +16379,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -16544,6 +16586,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -1.4099 -0.7699)
 			(end -1.4099 0.7699)
@@ -16760,6 +16803,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -3.0196 1.35)
 			(end 2 1.35)
@@ -16986,6 +17030,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -17192,6 +17237,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 0.8469)
 			(end -0.85 0.8469)
@@ -17468,6 +17514,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -3.75 -3.425)
 			(end 3.75 -3.425)
@@ -17673,6 +17720,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -1.005972 1.2217)
 			(end -1.7 1.2217)
@@ -17890,6 +17938,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -1.4099 -0.7699)
 			(end -1.4099 0.7699)
@@ -18106,6 +18155,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -18312,6 +18362,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -18518,6 +18569,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -18969,6 +19021,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -19627,6 +19680,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -1.4099 -0.7699)
 			(end -1.4099 0.7699)
@@ -19843,6 +19897,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -20501,6 +20556,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -20694,6 +20750,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 2.03597 2.9683)
 			(end -2.03597 2.9683)
@@ -20982,6 +21039,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.875 -0.7991)
 			(end -0.875 -0.7991)
@@ -21188,6 +21246,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -21394,6 +21453,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -21600,6 +21660,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.875 -0.7991)
 			(end -0.875 -0.7991)
@@ -21806,6 +21867,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -22011,6 +22073,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 1.65 -1.15)
 			(end 1.65 -0.047313)
@@ -22339,6 +22402,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.235645 0.7991)
 			(end -0.875 0.7991)
@@ -22545,6 +22609,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
@@ -22751,6 +22816,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 0.8469)
 			(end -0.85 0.8469)
@@ -23409,6 +23475,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -0.7 -1.5663)
 			(end 0.7 -1.5663)
@@ -23687,6 +23754,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start -0.7 -1.5663)
 			(end 0.7 -1.5663)
@@ -24209,6 +24277,7 @@
 			)
 		)
 		(duplicate_pad_numbers_are_jumpers no)
+		(attr smd)
 		(fp_line
 			(start 0.85 -0.8469)
 			(end -0.85 -0.8469)
