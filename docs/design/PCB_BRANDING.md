@@ -18,7 +18,7 @@ Wiederverwendbare Dateien:
 
 - [Vektorlogo, maßhaltig 9 mm breit](assets/camper_pcb_logo_9mm.svg)
 - [Bestätigter Bildentwurf](assets/camper_pcb_logo_source.png)
-- [KiCad-Logo-Footprint](../../can_relay_card.pretty/Camper_PCB_Logo_9mm.kicad_mod)
+- KiCad-Logo-Footprint: `AH_Bauteile:Camper_PCB_Logo_9mm` (gemeinsame Bibliothek AH_Bauteile)
 
 Im aktuellen Board sind die Logoformen als Grafikpolygone eingefügt, ohne zusätzliche elektrische Bauteilinstanz. Innenaussparungen wurden beim Export erhalten.
 

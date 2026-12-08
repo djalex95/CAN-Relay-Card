@@ -107,8 +107,8 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 
 | Pfad | Inhalt |
 |---|---|
-| `can_relay_card.kicad_*` | Aktives KiCad-Projekt einschließlich Symbolbibliothek und Zusatzregeln |
-| `can_relay_card.pretty/`, `3dmodels/` | Projekt-Footprints und Modelle, einschließlich wiederverwendbarem Logo |
+| `can_relay_card.kicad_*` | Aktives KiCad-Projekt einschließlich Zusatzregeln |
+| Bibliothek `AH_Bauteile` | Symbole, Footprints (inkl. Logo) und 3D-Modelle liegen seit 08.12.2026 in der gemeinsamen Bibliothek `HW_Projects/_lib/AH_Bauteile` (eigenes Repo). In KiCad global einbinden, Pfadvariable `AH_LIB` setzen (siehe README der Bibliothek). |
 | `docs/design/` | Aktuelle CubeMX-Pinliste, Fertigungsinformationen, Logo und Regler-Auslegungsgrundlagen |
 | `tools/` | Reproduzierbare Validierung und Gerberexport |
 | `build/` (ignoriert) | Gerber-ZIPs, Prüfausgaben und temporäre Arbeitsdateien |
