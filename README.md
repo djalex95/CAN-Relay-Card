@@ -1,5 +1,7 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
+**Boardcode 2002 · CAN-Relaiskarte.** Die Revision bleibt ein eigenes Feld (aktuell 0.21). Der Arbeitsstand trägt 2002 auf B.SilkS. Vorhandene Fertigungsdaten und Platinen bleiben unverändert. Die Produktionsstation bietet das Typenschild mit Revision und Seriennummer an. Das Flashen ist für dieses Profil gesperrt.
+
 ![VE.Can Relay Card – 3D-Ansicht der Oberseite](docs/design/assets/pcb_render.png)
 
 ## Schaltplan

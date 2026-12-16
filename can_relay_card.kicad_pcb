@@ -25514,7 +25514,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "CAN-Relaiskarte 4CH  Rev 0.21"
+	(gr_text "2002  CAN-Relaiskarte 4CH  Rev 0.21"
 		(at 150 122.6 0)
 		(layer "B.SilkS")
 		(uuid "3d23812a-997d-47ce-b529-9b8292988927")
