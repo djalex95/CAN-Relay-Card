@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "0.22"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -756,13 +756,18 @@
       {
         "filename": "can_relay_card.kicad_sch",
         "name": "can_relay_card",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "9515daaf-02c6-42ff-a975-b4cb5fb909f0"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "9515daaf-02c6-42ff-a975-b4cb5fb909f0",
+      "can_relay_card"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

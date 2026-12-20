@@ -16,10 +16,12 @@ KiCad-10-Projekt, **Rev 0.22 (20.12.2026)**, Branch `feature/rev022`. Änderunge
 
 - **RJ45 J7/J8 vollständig 1:1 durchgeschleift.** Bisher waren nur CAN-H (7), CAN-L (8) und GND (3) verbunden. Jetzt laufen auch Pin 1, 2, 4, 5 und 6 von J7 zu J8 (Netze `VECAN_PIN1/2/4/5/6`). Pin 1/2/6 (V−/V+ des VE.Can-Busses) und `VE_CAN_GND` gehören zur Netzklasse Power12V (0,8 mm, 0,25 mm Abstand). Pin 4/5 sind mit 0,25 mm geführt. Pin 1 (V−) wird nur durchgeschleift und ist **nicht** mit der Platinenmasse verbunden.
 - **JP2 (VE.Can-GND-Brücke):** Pin 3 beider Buchsen (`VE_CAN_GND`) ist über JP2 mit GND verbunden. JP2 liegt auf B.Cu zwischen J7 und J8 und ist werkseitig durch einen Kupfersteg geschlossen, wie beim LED-Dimmer. Wer die Masse trennen will, schneidet den Steg auf. JP2 ist nicht in BOM und Bestückungsdaten.
+- **Kein CAN-Busabschluss mehr auf der Karte:** R7 (120 Ohm) und Lötbrücke JP1 entfallen. Der Bus wird extern abgeschlossen, z. B. mit VE.Can-Terminatoren an den Busenden.
 - **Taster wie LED-Dimmer:** SW1–SW4 sind jetzt C&K RS-282G05A3-SM RT (6 x 3,5 mm, 2,5 mm hoch, 250 gf). Sie stehen hochkant (90° gedreht), die Tastermitten bleiben unverändert bei x 163,5/170,5/177,5/184,5 und y 122,7. Die Deckelbohrungen passen deshalb weiter.
 - **Folgeänderungen im Tasterbereich:**
   - Der CAN-Bus läuft jetzt auf F.Cu oberhalb der Taster: CANH bei y 116,8, CANL bei y 117,6.
-  - D3, R7 und JP1 sitzen rechts neben SW4, C22–C24 direkt neben ihrem Taster, C25 unter R7.
+  - D3 sitzt rechts neben SW4. C22–C25 sitzen direkt an ihrem Taster.
+  - Alle neuen Leitungen knicken mit 45°, auch die Zuleitungen zu den Tastern und die VE_CAN_GND-Leitung auf B.Cu.
   - R11, Q3 und R15 (Kanal 3) sind neu platziert.
   - Die Schirmleitungen von J7/J8 haben 0,25 mm Abstand zu den Power12V-Pins.
 - **LEDs:** D7 sitzt jetzt bei x 160,1 (−0,8 mm), D8 bei x 181,0 (−1,1 mm), beide weiter bei y 126,3. D5/D6 sind unverändert. **Die Lichtleiter für CH3/CH4 im Deckel müssen angepasst werden.**
@@ -75,7 +77,7 @@ Historische Reviews liegen lokal unter `docs/reviews/`. Die aktuelle Spezifikati
 | J2-J5 | WAGO 2601-1103 | je Kanal: **1 = NC, 2 = NO, 3 = COM** (ab Rev 0.11 getauscht, folgt der PE-Pinlage) |
 | J7/J8 | Amphenol RJHSE5380 | VE.Can: Pin 7 = CAN-H, Pin 8 = CAN-L, Pin 3 = VE_CAN_GND (über JP2 an GND); Pin 1/2/4/5/6 1:1 zur zweiten Buchse durchgeschleift (1 = V−, 2/6 = V+, nicht auf der Karte verwendet) |
 | JP2 | Lötbrücke auf B.Cu, werkseitig geschlossen | Verbindet VE_CAN_GND mit GND; zum Trennen den Kupfersteg auftrennen |
-| JP1 + R7 | Loetbruecke + 120 Ohm | CAN-Terminierung, Werkseinstellung offen |
+| – | CAN-Busabschluss | Nicht auf der Karte (bis Rev 0.21: R7 120 Ohm + JP1). Bus extern abschließen, z. B. VE.Can-Terminator am Busende |
 | J9 | Stiftleiste 1x03, 2,54 mm | UART-Debug (USART2), 3,3-V-Pegel: **1 = GND, 2 = TX (PA2), 3 = RX (PA3)**; kein 3,3-V-Pin |
 
 ### Voraussetzungen an die Versorgung (offen, vom Anwender festzulegen)

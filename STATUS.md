@@ -5,7 +5,7 @@ Stand: 20.12.2026. Laufender Arbeitsstand; Spezifikation und Revisionshistorie s
 ## Git
 
 - `main` = `f05033a` („Mark relay board code 2002 on back silkscreen“).
-- Branch `feature/rev022` (nicht gepusht): Rev 0.22 mit RJ45 1:1, VE.Can-GND-Brücke JP2, Tastern wie beim LED-Dimmer und Wärmefallen; dazu der Inbetriebnahmeplan für Prototyp 1.
+- Branch `feature/rev022` (nicht gepusht): Rev 0.22 mit RJ45 1:1, VE.Can-GND-Brücke JP2, Tastern wie beim LED-Dimmer und Wärmefallen; CAN-Abschluss (R7, JP1) entfernt, Leitungen im Tasterbereich mit 45°-Knicken; dazu der Inbetriebnahmeplan für Prototyp 1.
 - Bibliothek AH_Bauteile, Branch `feature/relay-rev022` (nicht gepusht): Taster RS-282G05A3 und Footprint `VE_CAN_GND_Bridge_NC` aus dem LED-Dimmer übernommen. Rev 0.22 braucht diesen Stand der Bibliothek.
 - Bibliotheken: alles aus AH_Bauteile bis auf ein `Connector_Generic:Conn_01x03`.
 
@@ -17,12 +17,13 @@ Stand: 20.12.2026. Laufender Arbeitsstand; Spezifikation und Revisionshistorie s
   - PE014005: 0
   - WAGO 2601-1102: 1
   - AQ24CANFD, LM5166, NCP730, TLT9251 und ACT45B: je 3
+- R7 (120 Ohm) ist auf Prototyp 1 noch bestückt. JP1 offen lassen, dann wirkt R7 nicht; ab Rev 0.22 entfallen beide.
 - Inbetriebnahme abschnittsweise nach [Inbetriebnahme.md](Inbetriebnahme.md), noch nichts abgehakt.
 
 ## Letzte Prüfung (20.12.2026, Rev 0.22)
 
 - ERC 0. DRC mit Zonenfüllung und Schaltplanparität: 0 Verstöße, 0 offene Verbindungen, 0 Footprint-Fehler. `tools/validate.py` bestanden.
-- Netzliste mit Rev 0.21 verglichen: nur die gewollten Änderungen (JP2, neue RJ45-Netze, Typwechsel SW1–SW4).
+- Netzliste mit Rev 0.21 verglichen: nur die gewollten Änderungen (JP2 neu, R7/JP1 entfernt, neue RJ45-Netze, Typwechsel SW1–SW4).
 
 ## Offene Punkte
 
