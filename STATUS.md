@@ -1,20 +1,36 @@
 # Arbeitsstand CAN-Relaiskarte
 
-Stand: 09.12.2026. Laufender Arbeitsstand; Spezifikation und Revisionshistorie stehen in der `README.md`.
+Stand: 20.12.2026. Laufender Arbeitsstand; Spezifikation und Revisionshistorie stehen in der `README.md`.
 
 ## Git
 
-- `main` = `e06b4da` („minor Optimization“), gepusht; keine offenen Branches.
-- Zuletzt: `6074717` Umstellung auf AH_Bauteile, `edc74d5` Footprint-Attribut SMD gesetzt.
-
-## Letzte Prüfung (08./09.12.2026)
-
-- ERC 0, DRC 0 Meldungen, 0 offene Verbindungen, 0 Footprint-Fehler (vor Commit `e06b4da`; danach nicht erneut geprüft).
+- `main` = `f05033a` („Mark relay board code 2002 on back silkscreen“).
+- Branch `feature/rev022` (nicht gepusht): Rev 0.22 mit RJ45 1:1, VE.Can-GND-Brücke JP2, Tastern wie beim LED-Dimmer und Wärmefallen; dazu der Inbetriebnahmeplan für Prototyp 1.
+- Bibliothek AH_Bauteile, Branch `feature/relay-rev022` (nicht gepusht): Taster RS-282G05A3 und Footprint `VE_CAN_GND_Bridge_NC` aus dem LED-Dimmer übernommen. Rev 0.22 braucht diesen Stand der Bibliothek.
 - Bibliotheken: alles aus AH_Bauteile bis auf ein `Connector_Generic:Conn_01x03`.
+
+## Prototyp 1 (Rev 0.21)
+
+- Am 20.12.2026 komplett aufgebaut. Teile in Part-DB ausgebucht: 38 Positionen, 89 Teile, Kommentar „Relaiskarte 2002 Rev 0.21, Prototyp 1“.
+- Nicht ausgebucht wurden SW1–SW4 und J9, weil sie nicht in Part-DB stehen. J6 und JP1 sind unbestückt.
+- Knapper Bestand nach dem Ausbuchen:
+  - PE014005: 0
+  - WAGO 2601-1102: 1
+  - AQ24CANFD, LM5166, NCP730, TLT9251 und ACT45B: je 3
+- Inbetriebnahme abschnittsweise nach [Inbetriebnahme.md](Inbetriebnahme.md), noch nichts abgehakt.
+
+## Letzte Prüfung (20.12.2026, Rev 0.22)
+
+- ERC 0. DRC mit Zonenfüllung und Schaltplanparität: 0 Verstöße, 0 offene Verbindungen, 0 Footprint-Fehler. `tools/validate.py` bestanden.
+- Netzliste mit Rev 0.21 verglichen: nur die gewollten Änderungen (JP2, neue RJ45-Netze, Typwechsel SW1–SW4).
 
 ## Offene Punkte
 
-1. DRC/ERC nach `e06b4da` erneut laufen lassen.
-2. Part-DB-Projekt für die Relaiskarte anlegen (wie beim Dimmer, BOM-Import per CSV).
-3. Thermische Prüfungen am Prototyp stehen aus (siehe README).
-4. Gerber von Rev 0.20/0.21 sind aktuell; nach weiteren Layoutänderungen neu erzeugen.
+1. Deckel: Lichtleiter CH3/CH4 an die neue LED-Lage anpassen. Die Tasterbohrungen bleiben.
+   - D7: x 160,1 statt 160,9
+   - D8: x 181,0 statt 182,1
+   - y bleibt bei beiden 126,3
+2. Gerber für Rev 0.22 erst nach Freigabe exportieren (`tools/export_jlcpcb.py --revision 0.22`).
+3. Part-DB-Projekt für die Relaiskarte anlegen (wie beim Dimmer, BOM-Import per CSV). Taster RS-282G05A3 und Stiftleiste J9 in Part-DB aufnehmen.
+4. Nachbestellen: PE014005 (Bestand 0), WAGO 2601-1102 (Bestand 1).
+5. Thermische Prüfungen am Prototyp stehen aus (siehe README).

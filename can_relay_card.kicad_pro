@@ -599,6 +599,22 @@
       {
         "netclass": "Supply",
         "pattern": "*K?_COIL"
+      },
+      {
+        "netclass": "Power12V",
+        "pattern": "*VECAN_PIN1"
+      },
+      {
+        "netclass": "Power12V",
+        "pattern": "*VECAN_PIN2"
+      },
+      {
+        "netclass": "Power12V",
+        "pattern": "*VECAN_PIN6"
+      },
+      {
+        "netclass": "Power12V",
+        "pattern": "*VE_CAN_GND"
       }
     ]
   },

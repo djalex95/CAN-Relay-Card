@@ -1,6 +1,6 @@
 # CAN-Relaiskarte 4 Kanal (can_relay_card)
 
-**Boardcode 2002 · CAN-Relaiskarte.** Die Revision bleibt ein eigenes Feld (aktuell 0.21). Der Arbeitsstand trägt 2002 auf B.SilkS. Vorhandene Fertigungsdaten und Platinen bleiben unverändert. Die Produktionsstation bietet das Typenschild mit Revision und Seriennummer an. Das Flashen ist für dieses Profil gesperrt.
+**Boardcode 2002 · CAN-Relaiskarte.** Die Revision bleibt ein eigenes Feld (aktuell 0.22). Der Arbeitsstand trägt 2002 auf B.SilkS. Vorhandene Fertigungsdaten und Platinen bleiben unverändert. Die Produktionsstation bietet das Typenschild mit Revision und Seriennummer an. Das Flashen ist für dieses Profil gesperrt.
 
 ![VE.Can Relay Card – 3D-Ansicht der Oberseite](docs/design/assets/pcb_render.png)
 
@@ -10,24 +10,40 @@
 
 [Schaltplan als SVG öffnen](docs/design/assets/schematic/can_relay_card.svg) · [KiCad-Schaltplan](can_relay_card.kicad_sch)
 
-Ansichten aus dem aktuellen Projektstand Rev 0.21, exportiert am 03.12.2026. Statische Vorschauen; nach Änderungen am Projekt neu erzeugen. Das 3D-Bild verwendet die hinterlegten Bauteilmodelle.
+Ansichten aus dem aktuellen Projektstand Rev 0.22, exportiert am 20.12.2026. Statische Vorschauen; nach Änderungen am Projekt neu erzeugen. Das 3D-Bild verwendet die hinterlegten Bauteilmodelle.
 
-KiCad-10-Projekt, **Rev 0.21 (03.12.2026)**. Die +5V-Verbindungen zwischen den Relaisspulen sind durchgehend 0,8 mm breit. RJ45 J7/J8 stehen 1 mm über die obere Platinenkante; CAN-/Schirmleitungen und Bestückungsdruck sind angepasst. DRC/ERC: 0 Verstöße, 0 offene Verbindungen. Der Export ist für unbestückte Prototypen vorgesehen; die bisherigen thermischen Prüfungen stehen weiterhin aus.
+KiCad-10-Projekt, **Rev 0.22 (20.12.2026)**, Branch `feature/rev022`. Änderungen gegenüber Rev 0.21 (Prototyp 1 ist mit Rev 0.21 aufgebaut):
+
+- **RJ45 J7/J8 vollständig 1:1 durchgeschleift.** Bisher waren nur CAN-H (7), CAN-L (8) und GND (3) verbunden. Jetzt laufen auch Pin 1, 2, 4, 5 und 6 von J7 zu J8 (Netze `VECAN_PIN1/2/4/5/6`). Pin 1/2/6 (V−/V+ des VE.Can-Busses) und `VE_CAN_GND` gehören zur Netzklasse Power12V (0,8 mm, 0,25 mm Abstand). Pin 4/5 sind mit 0,25 mm geführt. Pin 1 (V−) wird nur durchgeschleift und ist **nicht** mit der Platinenmasse verbunden.
+- **JP2 (VE.Can-GND-Brücke):** Pin 3 beider Buchsen (`VE_CAN_GND`) ist über JP2 mit GND verbunden. JP2 liegt auf B.Cu zwischen J7 und J8 und ist werkseitig durch einen Kupfersteg geschlossen, wie beim LED-Dimmer. Wer die Masse trennen will, schneidet den Steg auf. JP2 ist nicht in BOM und Bestückungsdaten.
+- **Taster wie LED-Dimmer:** SW1–SW4 sind jetzt C&K RS-282G05A3-SM RT (6 x 3,5 mm, 2,5 mm hoch, 250 gf). Sie stehen hochkant (90° gedreht), die Tastermitten bleiben unverändert bei x 163,5/170,5/177,5/184,5 und y 122,7. Die Deckelbohrungen passen deshalb weiter.
+- **Folgeänderungen im Tasterbereich:**
+  - Der CAN-Bus läuft jetzt auf F.Cu oberhalb der Taster: CANH bei y 116,8, CANL bei y 117,6.
+  - D3, R7 und JP1 sitzen rechts neben SW4, C22–C24 direkt neben ihrem Taster, C25 unter R7.
+  - R11, Q3 und R15 (Kanal 3) sind neu platziert.
+  - Die Schirmleitungen von J7/J8 haben 0,25 mm Abstand zu den Power12V-Pins.
+- **LEDs:** D7 sitzt jetzt bei x 160,1 (−0,8 mm), D8 bei x 181,0 (−1,1 mm), beide weiter bei y 126,3. D5/D6 sind unverändert. **Die Lichtleiter für CH3/CH4 im Deckel müssen angepasst werden.**
+- **Wärmefallen:** Die GND-Flächen GND_F und GND_B binden Pads jetzt über Thermal Relief an. Voll angebunden bleiben die Exposed Pads U1, U2, U4 und U5 sowie der Leistungspfad C1, C3, C20 und D1. Ebenfalls voll angebunden sind Pads, an denen keine zwei Stege Platz finden: U1.12, U1.13, U3.47, C8, C17, C19 und R16. Jede verbleibende Teilfläche hat mindestens ein Stitching-Via, zwei zusätzliche GND-Vias füllen die Taschen hinter J7 und zwischen BTN1/BTN2.
+- Bestückungsdruck im Tasterbereich neu geordnet; Rev-Text 0.22.
+- Prüfung: ERC 0. DRC mit gefüllten Zonen und Schaltplanparität: 0 Verstöße, 0 offene Verbindungen, 0 Footprint-Fehler. Der Netzlistenvergleich mit Rev 0.21 zeigt nur die gewollten Änderungen.
+- Nicht umgesetzt: Gerber für Rev 0.22 sind noch nicht exportiert. Der Deckel (Lichtleiter CH3/CH4) ist noch nicht angepasst.
+
+**Rev 0.21 (03.12.2026):** Die +5V-Verbindungen zwischen den Relaisspulen sind durchgehend 0,8 mm breit. RJ45 J7/J8 stehen 1 mm über die obere Platinenkante; CAN-/Schirmleitungen und Bestückungsdruck sind angepasst. DRC/ERC: 0 Verstöße, 0 offene Verbindungen. Der Export ist für unbestückte Prototypen vorgesehen; die bisherigen thermischen Prüfungen stehen weiterhin aus.
 
 **Bauteilangaben 08.12.2026:** MPN und Hersteller auf die vorhandenen Lagerteile umgestellt (Part-DB, Lagerort „Projekt CAN-Bus“), ursprüngliche Typen als MPN2. Typwechsel: D1 SM6T30CA, D3 AQ24CANFD-02HTG, Q1–Q4 onsemi 2V7002KT1G (statt DMN62D0U), D9–D12 1N4148W-E3-08, LEDs Lite-On LTST-C190KRKT/LTST-C190GKT (MPN2 KT-0603); C3/C20, C9, C12, C19 sowie R3, R9–R16, R22/R23 auf Lagerteile gleicher Werte und Bauform. Kupfer und Bestückungsdruck unverändert, die Gerber von Rev 0.20 bleiben gültig. ERC 0, DRC 0.
 
 Historische Reviews liegen lokal unter `docs/reviews/`. Die aktuelle Spezifikation steht hier sowie in Schaltplan und Layout.
 
-[Review Rev 0.21](docs/design/REVIEW_COIL_REV021_2026-12-03.md) · [Aktuelles Gerber-ZIP](manufacturing/2026-12-03_rev021/CAN_RELAY_Rev021_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev021/README.md)
+[Review Rev 0.21](docs/design/REVIEW_COIL_REV021_2026-12-03.md) · [Gerber-ZIP Rev 0.21](manufacturing/2026-12-03_rev021/CAN_RELAY_Rev021_Gerber.zip) · [Fertigungshinweise](manufacturing/2026-12-03_rev021/README.md)
 
 <details>
 <summary>Rendering der Unterseite</summary>
 
-![Unterseite Rev 0.21](docs/design/assets/pcb_bottom.png)
+![Unterseite Rev 0.22](docs/design/assets/pcb_bottom.png)
 
 </details>
 
-## Aktuelle Spezifikation (Rev 0.21)
+## Aktuelle Spezifikation (Rev 0.22)
 
 ### Platine
 
@@ -36,7 +52,8 @@ Historische Reviews liegen lokal unter `docs/reviews/`. Die aktuelle Spezifikati
 | Abmessung | 99,75 x 60 mm, 2 Lagen, GND-Flaechen auf F.Cu und B.Cu |
 | Befestigung | 4x M3: H1 (103,6/103,6), H2 (196,2/120,6), H3 (103,75/151) links und H4 (194,5/151) rechts der Klemmleiste |
 | Leiterbahnregeln | nur 0/45/90 Grad, keine Breitenspruenge ausser an Abzweig/Via, keine spitzen Winkel, Bahnenden mittig im Pad |
-| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (erneut mit aktuellem Export geprüft) |
+| Masseanbindung | Thermal Relief an GND_F/GND_B; voll angebunden: Exposed Pads (U1, U2, U4, U5), Leistungspfad (C1, C3, C20, D1) und Pads ohne Platz für zwei Stege |
+| Pruefung | ERC 0, DRC mit gefuellten Zonen 0 Verstoesse, 0 offene Verbindungen, 0 Paritaetsfehler (Rev 0.22, 20.12.2026) |
 
 ### Wichtige Bauteile
 
@@ -47,7 +64,7 @@ Historische Reviews liegen lokal unter `docs/reviews/`. Die aktuelle Spezifikati
 | U4 | TLT9251VLE | CAN-FD-Transceiver, VIO 3,3 V |
 | U5 | M24C04-FMC6TG | I2C-EEPROM (Adresse 0x50, /WC = GND), I2C1 PB6/PB7, Pull-ups R22/R23 4,7 kOhm |
 | K1-K4 | TE/Schrack PE014005 | SPDT, Spule 5 V / 40 mA / 125 Ohm (200 mW), 5 A, 20 x 10 x 10 mm. Gleiche Pinlage wie G5Q bis auf NC (liegt unter NO). Das Datenblatt nennt 5 A bei 30 V DC nur fuer NO. **DC-Lasten an NO anschliessen; NC nur fuer kleine Lasten (Signale) verwenden**, solange keine Herstellerfreigabe fuer NC vorliegt. Ein Schaltversuch am Muster ersetzt diese Freigabe nicht |
-| SW1-SW4 | C&K KMR221NGLFS | SMD-Taster 4,2 x 2,8 mm, 200 gf, gegen GND; Entprellung in Firmware |
+| SW1-SW4 | C&K RS-282G05A3-SM RT | SMD-Taster 6 x 3,5 mm, 2,5 mm hoch, 250 gf, hochkant wie beim LED-Dimmer, gegen GND; Entprellung in Firmware (bis Rev 0.21: KMR221NGLFS) |
 | R24-R27 / C22-C25 | 10 kOhm / 100 nF (0603) | Externe Pull-ups an +3,3 V nahe der MCU; Filterkondensatoren direkt an den Tastern (10 kOhm x 100 nF = 1 ms). C22-C25 koennen unbestueckt bleiben |
 | F1 | Littelfuse 1812L075/33DR | PPTC 0,75 A hold / 1,5 A trip, 33 V, max. Fehlerstrom 20 A |
 | D1 | SM6T30CA | TVS am Eingang hinter F1 (bis 08.12.2026: SM6T27CA) |
@@ -56,7 +73,8 @@ Historische Reviews liegen lokal unter `docs/reviews/`. Die aktuelle Spezifikati
 | L2 | ACT45B-510-2P | CAN-Gleichtaktdrossel |
 | J1 | WAGO 2601-1102 | Versorgung: 1 = +12 V, 2 = GND |
 | J2-J5 | WAGO 2601-1103 | je Kanal: **1 = NC, 2 = NO, 3 = COM** (ab Rev 0.11 getauscht, folgt der PE-Pinlage) |
-| J7/J8 | Amphenol RJHSE5380 | VE.Can: Pin 7 = CAN-H, Pin 8 = CAN-L, Pin 3 = GND |
+| J7/J8 | Amphenol RJHSE5380 | VE.Can: Pin 7 = CAN-H, Pin 8 = CAN-L, Pin 3 = VE_CAN_GND (über JP2 an GND); Pin 1/2/4/5/6 1:1 zur zweiten Buchse durchgeschleift (1 = V−, 2/6 = V+, nicht auf der Karte verwendet) |
+| JP2 | Lötbrücke auf B.Cu, werkseitig geschlossen | Verbindet VE_CAN_GND mit GND; zum Trennen den Kupfersteg auftrennen |
 | JP1 + R7 | Loetbruecke + 120 Ohm | CAN-Terminierung, Werkseinstellung offen |
 | J9 | Stiftleiste 1x03, 2,54 mm | UART-Debug (USART2), 3,3-V-Pegel: **1 = GND, 2 = TX (PA2), 3 = RX (PA3)**; kein 3,3-V-Pin |
 
@@ -126,7 +144,7 @@ Auslegungstemperatur: **-20 C** (Festlegung 30.11.2026). Spulenstrom kalt: 125 O
 
 ```powershell
 & 'C:\Program Files\KiCad\10.0\bin\python.exe' tools/validate.py
-& 'C:\Program Files\KiCad\10.0\bin\python.exe' tools/export_jlcpcb.py --output build/jlcpcb_new_export --revision 0.21
+& 'C:\Program Files\KiCad\10.0\bin\python.exe' tools/export_jlcpcb.py --output build/jlcpcb_new_export --revision 0.22
 ```
 
 Für jeden Export einen neuen Ausgabeordner verwenden. Die Skripte prüfen DRC/ERC und kontrollieren, dass die aktiven Projektdateien unverändert bleiben. ZIPs werden nicht automatisch veröffentlicht oder bestellt. Gerber immer aus dem aktuellen Projektstamm erzeugen, nicht aus alten Reviews.
