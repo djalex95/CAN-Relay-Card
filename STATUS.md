@@ -4,8 +4,8 @@ Stand: 20.12.2026. Laufender Arbeitsstand; Spezifikation und Revisionshistorie s
 
 ## Git
 
-- `main` = `f05033a` („Mark relay board code 2002 on back silkscreen“).
-- Branch `feature/rev022` (nicht gepusht): Rev 0.22 mit RJ45 1:1, VE.Can-GND-Brücke JP2, Tastern wie beim LED-Dimmer und Wärmefallen; CAN-Abschluss (R7, JP1) entfernt, Leitungen im Tasterbereich mit 45°-Knicken; dazu der Inbetriebnahmeplan für Prototyp 1.
+- `main` enthält Rev 0.22. Die gefertigte Rev 0.21 ist als [Release hw-v0.21](https://github.com/djalex95/CAN-Relay-Card/releases/tag/hw-v0.21) veröffentlicht.
+- Rev 0.22 mit RJ45 1:1, VE.Can-GND-Brücke JP2, Tastern wie beim LED-Dimmer und Wärmefallen; CAN-Abschluss (R7, JP1) entfernt, Leitungen im Tasterbereich mit 45°-Knicken.
 - Bibliothek AH_Bauteile, Branch `feature/relay-rev022` (nicht gepusht): Taster RS-282G05A3 und Footprint `VE_CAN_GND_Bridge_NC` aus dem LED-Dimmer übernommen. Rev 0.22 braucht diesen Stand der Bibliothek.
 - Bibliotheken: alles aus AH_Bauteile bis auf ein `Connector_Generic:Conn_01x03`.
 
@@ -18,7 +18,7 @@ Stand: 20.12.2026. Laufender Arbeitsstand; Spezifikation und Revisionshistorie s
   - WAGO 2601-1102: 1
   - AQ24CANFD, LM5166, NCP730, TLT9251 und ACT45B: je 3
 - R7 (120 Ohm) ist auf Prototyp 1 noch bestückt. JP1 offen lassen, dann wirkt R7 nicht; ab Rev 0.22 entfallen beide.
-- Inbetriebnahme abschnittsweise nach [Inbetriebnahme.md](Inbetriebnahme.md), noch nichts abgehakt.
+- Inbetriebnahme abschnittsweise nach einem Plan, der nur lokal liegt. Lasttests abgeschlossen (gemeldet am 29.12.2026), Messwerte noch nicht dokumentiert.
 
 ## Letzte Prüfung (20.12.2026, Rev 0.22)
 

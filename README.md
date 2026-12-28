@@ -12,7 +12,7 @@
 
 Ansichten aus dem aktuellen Projektstand Rev 0.22, exportiert am 20.12.2026. Statische Vorschauen; nach Änderungen am Projekt neu erzeugen. Das 3D-Bild verwendet die hinterlegten Bauteilmodelle.
 
-KiCad-10-Projekt, **Rev 0.22 (20.12.2026)**, Branch `feature/rev022`. Änderungen gegenüber Rev 0.21 (Prototyp 1 ist mit Rev 0.21 aufgebaut):
+KiCad-10-Projekt, **Rev 0.22 (20.12.2026)**. Änderungen gegenüber Rev 0.21 (Prototyp 1 ist mit Rev 0.21 aufgebaut):
 
 - **RJ45 J7/J8 vollständig 1:1 durchgeschleift.** Bisher waren nur CAN-H (7), CAN-L (8) und GND (3) verbunden. Jetzt laufen auch Pin 1, 2, 4, 5 und 6 von J7 zu J8 (Netze `VECAN_PIN1/2/4/5/6`). Pin 1/2/6 (V−/V+ des VE.Can-Busses) und `VE_CAN_GND` gehören zur Netzklasse Power12V (0,8 mm, 0,25 mm Abstand). Pin 4/5 sind mit 0,25 mm geführt. Pin 1 (V−) wird nur durchgeschleift und ist **nicht** mit der Platinenmasse verbunden.
 - **JP2 (VE.Can-GND-Brücke):** Pin 3 beider Buchsen (`VE_CAN_GND`) ist über JP2 mit GND verbunden. JP2 liegt auf B.Cu zwischen J7 und J8 und ist werkseitig durch einen Kupfersteg geschlossen, wie beim LED-Dimmer. Wer die Masse trennen will, schneidet den Steg auf. JP2 ist nicht in BOM und Bestückungsdaten.
