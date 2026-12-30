@@ -1,6 +1,6 @@
 # Arbeitsstand CAN-Relaiskarte
 
-Stand: 29.12.2026. Laufender Arbeitsstand; Spezifikation und Revisionshistorie stehen in der `README.md`.
+Stand: 30.12.2026. Laufender Arbeitsstand; Spezifikation und Revisionshistorie stehen in der `README.md`.
 
 ## Git
 
@@ -18,7 +18,7 @@ Stand: 29.12.2026. Laufender Arbeitsstand; Spezifikation und Revisionshistorie s
   - WAGO 2601-1102: 1
   - AQ24CANFD, LM5166, NCP730, TLT9251 und ACT45B: je 3
 - R7 (120 Ohm) ist auf Prototyp 1 noch bestückt. JP1 offen lassen, dann wirkt R7 nicht; ab Rev 0.22 entfallen beide.
-- Inbetriebnahme abschnittsweise nach einem Plan, der nur lokal liegt. Lasttests abgeschlossen (gemeldet am 29.12.2026), Messwerte noch nicht dokumentiert.
+- Inbetriebnahme abschnittsweise nach einem Plan, der nur lokal liegt. Lasttest bestanden (Angaben des Anwenders vom 30.12.2026): alle vier Relais gleichzeitig ein, je 5 A, 1 h. Alles bei etwa 33 °C, Umgebung 22 °C, also rund 11 K Erwärmung. Lastspannung und Firmwarestand sind nicht notiert.
 
 ## Letzte Prüfung (20.12.2026, Rev 0.22)
 
@@ -34,4 +34,4 @@ Stand: 29.12.2026. Laufender Arbeitsstand; Spezifikation und Revisionshistorie s
 2. Gerber für Rev 0.22 erst nach Freigabe exportieren (`tools/export_jlcpcb.py --revision 0.22`).
 3. Part-DB-Projekt für die Relaiskarte anlegen (wie beim Dimmer, BOM-Import per CSV). Taster RS-282G05A3 und Stiftleiste J9 in Part-DB aufnehmen.
 4. Nachbestellen: PE014005 (Bestand 0), WAGO 2601-1102 (Bestand 1).
-5. Thermische Prüfungen am Prototyp stehen aus (siehe README).
+5. Erwärmung unter Last bei Raumtemperatur geprüft (siehe Prototyp 1). Offen bleiben Kaltstart bei −20 °C, +5-V-Reserve und Ripple sowie Betrieb bei hoher Umgebungstemperatur (siehe README und `docs/design/REGULATOR_NOTES.md`).
