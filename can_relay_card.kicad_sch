@@ -11,6 +11,7 @@
 		(company "Alexander Haeckelmoser")
 		(comment 1 "STM32C552CET6, TLT9251VLE, 4x TE PE014005 5V, VE.Can RJ45")
 		(comment 2 "Entwurf - ERC/DRC und Bauteilwerte vor Fertigung pruefen")
+		(comment 3 "Boardcode ${BOARD_CODE}")
 	)
 	(lib_symbols
 		(symbol "AH_Bauteile:+12V"

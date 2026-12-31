@@ -768,7 +768,9 @@
       "can_relay_card"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "BOARD_CODE": "2002"
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0
