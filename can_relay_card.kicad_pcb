@@ -6896,7 +6896,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=VE_CAN_GND ueber JP2, 1/2/4/5/6 1:1 zur zweiten Buchse)"
+		(property "Description" "RJ45 ohne Magnetics, VE.Can 1:1 (1/3=V-, 2/6=V+, 4/5=NC, 7=CAN-H, 8=CAN-L; Pin 3 ueber JP2 an GND)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7136,7 +7136,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VECAN_PIN1")
+			(net "/VECAN_V-_P1")
 			(uuid "ddec870d-1ead-40ec-8335-08aebe067491")
 		)
 		(pad "2" thru_hole circle
@@ -7145,7 +7145,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VECAN_PIN2")
+			(net "/VECAN_V+_P2")
 			(uuid "6318c692-70e9-48d4-b41f-7ec519c875ed")
 		)
 		(pad "3" thru_hole circle
@@ -7154,7 +7154,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VE_CAN_GND")
+			(net "/VECAN_V-_P3")
 			(uuid "ea17e22e-9c47-409f-958a-38c697f0e09f")
 		)
 		(pad "4" thru_hole circle
@@ -7163,7 +7163,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VECAN_PIN4")
+			(net "/VECAN_NC_P4")
 			(uuid "4969f08a-e448-4d5c-adf7-266be459b2e7")
 		)
 		(pad "5" thru_hole circle
@@ -7172,7 +7172,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VECAN_PIN5")
+			(net "/VECAN_NC_P5")
 			(uuid "51e2b3a7-0ca3-430a-8d45-08f35b04cdb4")
 		)
 		(pad "6" thru_hole circle
@@ -7181,7 +7181,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VECAN_PIN6")
+			(net "/VECAN_V+_P6")
 			(uuid "86ec25d1-b0b3-4301-8898-0fee3695c2eb")
 		)
 		(pad "7" thru_hole circle
@@ -7190,7 +7190,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/CANH")
+			(net "/VECAN_CAN-H")
 			(uuid "13146066-148d-4abe-bc0d-cb5c0b211bc8")
 		)
 		(pad "8" thru_hole circle
@@ -7199,7 +7199,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/CANL")
+			(net "/VECAN_CAN-L")
 			(uuid "85d02b13-d98d-4023-b784-a66b8be696fc")
 		)
 		(pad "SH" thru_hole circle
@@ -8543,14 +8543,14 @@
 			(at 1.675 1.65)
 			(size 2.55 2.3)
 			(layers "F.Cu" "F.Mask")
-			(net "/CANL")
+			(net "/VECAN_CAN-L")
 			(uuid "772b0a02-0a23-4a3d-b275-52e4aa18a590")
 		)
 		(pad "4" smd rect
 			(at 1.675 -1.65)
 			(size 2.55 2.3)
 			(layers "F.Cu" "F.Mask")
-			(net "/CANH")
+			(net "/VECAN_CAN-H")
 			(uuid "1a569fe8-f816-4b45-8432-50fe28a796e3")
 		)
 		(embedded_fonts no)
@@ -9559,7 +9559,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ45 ohne Magnetics, VE.Can (7=CAN-H, 8=CAN-L, 3=VE_CAN_GND ueber JP2, 1/2/4/5/6 1:1 zur zweiten Buchse)"
+		(property "Description" "RJ45 ohne Magnetics, VE.Can 1:1 (1/3=V-, 2/6=V+, 4/5=NC, 7=CAN-H, 8=CAN-L; Pin 3 ueber JP2 an GND)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9799,7 +9799,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VECAN_PIN1")
+			(net "/VECAN_V-_P1")
 			(uuid "04bef268-b76f-4ec5-9768-09a1f79fabeb")
 		)
 		(pad "2" thru_hole circle
@@ -9808,7 +9808,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VECAN_PIN2")
+			(net "/VECAN_V+_P2")
 			(uuid "442d75b5-da48-4f39-b40f-e64f25ccd7a0")
 		)
 		(pad "3" thru_hole circle
@@ -9817,7 +9817,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VE_CAN_GND")
+			(net "/VECAN_V-_P3")
 			(uuid "23e42203-027c-482c-a890-3b0b3fce6c0a")
 		)
 		(pad "4" thru_hole circle
@@ -9826,7 +9826,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VECAN_PIN4")
+			(net "/VECAN_NC_P4")
 			(uuid "4810a70c-2c29-4edd-a350-384392c8d017")
 		)
 		(pad "5" thru_hole circle
@@ -9835,7 +9835,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VECAN_PIN5")
+			(net "/VECAN_NC_P5")
 			(uuid "d6c74de2-793b-44b2-a400-1f43953cb210")
 		)
 		(pad "6" thru_hole circle
@@ -9844,7 +9844,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/VECAN_PIN6")
+			(net "/VECAN_V+_P6")
 			(uuid "79d0a70a-8539-4636-b6ac-86f5e8cbccfa")
 		)
 		(pad "7" thru_hole circle
@@ -9853,7 +9853,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/CANH")
+			(net "/VECAN_CAN-H")
 			(uuid "cf6d9b51-f560-4b1d-9622-309d5ae2f1a4")
 		)
 		(pad "8" thru_hole circle
@@ -9862,7 +9862,7 @@
 			(drill 0.89)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/CANL")
+			(net "/VECAN_CAN-L")
 			(uuid "6389596f-3431-455b-bc88-6d92a5858432")
 		)
 		(pad "SH" thru_hole circle
@@ -15503,7 +15503,7 @@
 			(at -1.0598 -0.95)
 			(size 1.2328 0.6046)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/CANH")
+			(net "/VECAN_CAN-H")
 			(solder_mask_margin 0.1016)
 			(solder_paste_margin 0)
 			(thermal_bridge_angle 0)
@@ -15513,7 +15513,7 @@
 			(at -1.0598 0.95)
 			(size 1.2328 0.6046)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/CANL")
+			(net "/VECAN_CAN-L")
 			(solder_mask_margin 0.1016)
 			(solder_paste_margin 0)
 			(thermal_bridge_angle 0)
@@ -24794,7 +24794,7 @@
 			(at 0.75 0 90)
 			(size 1 1.5)
 			(layers "B.Cu" "B.Mask")
-			(net "/VE_CAN_GND")
+			(net "/VECAN_V-_P3")
 			(uuid "3d11d28a-7178-4531-a966-7b0bcd9d53cd")
 		)
 		(pad "2" smd rect
@@ -32512,7 +32512,7 @@
 		(end 183 111)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "/VECAN_PIN1")
+		(net "/VECAN_V-_P1")
 		(uuid "063b62d8-7004-4c25-8ffe-4a1f630a1ece")
 	)
 	(via
@@ -32520,7 +32520,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "/VECAN_PIN1")
+		(net "/VECAN_V-_P1")
 		(uuid "11c69cd3-6409-42bc-b3b6-de530c693643")
 	)
 	(via
@@ -32528,7 +32528,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "/VECAN_PIN1")
+		(net "/VECAN_V-_P1")
 		(uuid "3424790b-1b0d-4403-972b-ffe830fc0465")
 	)
 	(segment
@@ -32536,7 +32536,7 @@
 		(end 183 107.5)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VECAN_PIN1")
+		(net "/VECAN_V-_P1")
 		(uuid "00fa2e8b-c812-4ea1-8454-b1de64c37576")
 	)
 	(segment
@@ -32544,7 +32544,7 @@
 		(end 162.5 111)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VECAN_PIN1")
+		(net "/VECAN_V-_P1")
 		(uuid "46fa9c0c-44b8-4207-af47-bbe914264ec0")
 	)
 	(segment
@@ -32552,7 +32552,7 @@
 		(end 183.5 107)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VECAN_PIN1")
+		(net "/VECAN_V-_P1")
 		(uuid "8e114c8b-d7ca-4868-a7c2-72b6a5b51fac")
 	)
 	(segment
@@ -32560,7 +32560,7 @@
 		(end 162.5 107.5)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VECAN_PIN1")
+		(net "/VECAN_V-_P1")
 		(uuid "9b3e244f-2de2-4a66-baf4-1f668ffb934e")
 	)
 	(segment
@@ -32568,7 +32568,7 @@
 		(end 184.516 112.2)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "/VECAN_PIN2")
+		(net "/VECAN_V+_P2")
 		(uuid "d066b7bb-8b01-49cf-8b19-3c8dd6167a8e")
 	)
 	(via
@@ -32576,7 +32576,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "/VECAN_PIN2")
+		(net "/VECAN_V+_P2")
 		(uuid "87e9b7c5-f2a8-4f6b-a1f2-bd56440d352f")
 	)
 	(via
@@ -32584,7 +32584,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "/VECAN_PIN2")
+		(net "/VECAN_V+_P2")
 		(uuid "f6172584-92e3-406e-9f5b-4509f4f91a61")
 	)
 	(segment
@@ -32592,7 +32592,7 @@
 		(end 184.516 108.78)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VECAN_PIN2")
+		(net "/VECAN_V+_P2")
 		(uuid "4c887f57-628f-494f-b87e-406a85c0618c")
 	)
 	(segment
@@ -32600,7 +32600,7 @@
 		(end 164.016 112.2)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VECAN_PIN2")
+		(net "/VECAN_V+_P2")
 		(uuid "69600177-1d45-40cd-8a9e-b28b5684e94e")
 	)
 	(segment
@@ -32608,7 +32608,7 @@
 		(end 165.832 101)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VE_CAN_GND")
+		(net "/VECAN_V-_P3")
 		(uuid "3fcf87b5-d985-4d92-82b9-3873c6d0ade0")
 	)
 	(segment
@@ -32616,7 +32616,7 @@
 		(end 165.032 101.8)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VE_CAN_GND")
+		(net "/VECAN_V-_P3")
 		(uuid "4393a845-0b1b-413a-b849-aebbb66c08b0")
 	)
 	(segment
@@ -32624,7 +32624,7 @@
 		(end 185.532 101.8)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VE_CAN_GND")
+		(net "/VECAN_V-_P3")
 		(uuid "5b148c3a-0e20-4253-949b-c291d87b54e8")
 	)
 	(segment
@@ -32632,7 +32632,7 @@
 		(end 176.81 102.65)
 		(width 0.65)
 		(layer "B.Cu")
-		(net "/VE_CAN_GND")
+		(net "/VECAN_V-_P3")
 		(uuid "6e47ccf5-5b58-4fbf-b6a1-20551ad90440")
 	)
 	(segment
@@ -32640,7 +32640,7 @@
 		(end 184.732 101)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VE_CAN_GND")
+		(net "/VECAN_V-_P3")
 		(uuid "7619380a-8842-434a-a4d2-77900fbb2778")
 	)
 	(segment
@@ -32648,7 +32648,7 @@
 		(end 176.81 101)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VE_CAN_GND")
+		(net "/VECAN_V-_P3")
 		(uuid "7dd412c0-5adc-4a60-b626-ec117ed6786c")
 	)
 	(segment
@@ -32656,7 +32656,7 @@
 		(end 185.532 107)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VE_CAN_GND")
+		(net "/VECAN_V-_P3")
 		(uuid "9c8d39a2-134b-4120-86a7-dc1781ee661c")
 	)
 	(segment
@@ -32664,7 +32664,7 @@
 		(end 186.548 113.3)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/VECAN_PIN4")
+		(net "/VECAN_NC_P4")
 		(uuid "071b776d-9e89-42cf-9df3-e47d1d86d8bc")
 	)
 	(via
@@ -32672,7 +32672,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "/VECAN_PIN4")
+		(net "/VECAN_NC_P4")
 		(uuid "16845a70-f435-478e-b66e-47f3fdbbe044")
 	)
 	(via
@@ -32680,7 +32680,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "/VECAN_PIN4")
+		(net "/VECAN_NC_P4")
 		(uuid "8237b054-ebf8-4a1f-be27-5ade074341f6")
 	)
 	(segment
@@ -32688,7 +32688,7 @@
 		(end 166.048 113.3)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/VECAN_PIN4")
+		(net "/VECAN_NC_P4")
 		(uuid "38a39518-e6db-48c7-9137-fdbd55e55860")
 	)
 	(segment
@@ -32696,7 +32696,7 @@
 		(end 186.548 108.78)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/VECAN_PIN4")
+		(net "/VECAN_NC_P4")
 		(uuid "72522240-9b07-4dbd-bc90-02a6076f77ae")
 	)
 	(segment
@@ -32704,7 +32704,7 @@
 		(end 187.564 102)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/VECAN_PIN5")
+		(net "/VECAN_NC_P5")
 		(uuid "2f04ebe3-c7ce-4d20-851f-12118f05334e")
 	)
 	(via
@@ -32712,7 +32712,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "/VECAN_PIN5")
+		(net "/VECAN_NC_P5")
 		(uuid "85396ec7-565e-47fd-aea3-3870ebf8b41a")
 	)
 	(via
@@ -32720,7 +32720,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "/VECAN_PIN5")
+		(net "/VECAN_NC_P5")
 		(uuid "bc52c475-531b-4088-afa5-e0f1830ecfa8")
 	)
 	(segment
@@ -32728,7 +32728,7 @@
 		(end 167.064 102)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/VECAN_PIN5")
+		(net "/VECAN_NC_P5")
 		(uuid "bda00a53-01d9-41c5-aa0d-01001c1ae722")
 	)
 	(segment
@@ -32736,7 +32736,7 @@
 		(end 187.564 107)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/VECAN_PIN5")
+		(net "/VECAN_NC_P5")
 		(uuid "c16434f3-0ede-4145-a08c-9a4e2f3c2b7d")
 	)
 	(segment
@@ -32744,7 +32744,7 @@
 		(end 188.58 114.4)
 		(width 0.8)
 		(layer "F.Cu")
-		(net "/VECAN_PIN6")
+		(net "/VECAN_V+_P6")
 		(uuid "4726655b-8d62-476e-a570-7309025a16d5")
 	)
 	(via
@@ -32752,7 +32752,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "/VECAN_PIN6")
+		(net "/VECAN_V+_P6")
 		(uuid "2e3f5f8e-3e1b-4708-8063-b6985d4b1fd5")
 	)
 	(via
@@ -32760,7 +32760,7 @@
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
-		(net "/VECAN_PIN6")
+		(net "/VECAN_V+_P6")
 		(uuid "6c3da101-aab9-40d7-8f01-121b98ac02ec")
 	)
 	(segment
@@ -32768,7 +32768,7 @@
 		(end 168.08 114.4)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VECAN_PIN6")
+		(net "/VECAN_V+_P6")
 		(uuid "0cdd0d67-28f5-4cce-be74-0f35c55aa689")
 	)
 	(segment
@@ -32776,7 +32776,7 @@
 		(end 188.58 108.78)
 		(width 0.8)
 		(layer "B.Cu")
-		(net "/VECAN_PIN6")
+		(net "/VECAN_V+_P6")
 		(uuid "7c7734df-8354-4948-a98e-c97a588842c8")
 	)
 	(segment
@@ -32784,7 +32784,7 @@
 		(end 173.1 116.8)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "531f70d8-a736-40a2-987a-8ba7bf59c5da")
 	)
 	(segment
@@ -32792,7 +32792,7 @@
 		(end 188.99 118)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "673eb8d1-8ac9-4456-98a9-8fd8475761d2")
 	)
 	(segment
@@ -32800,7 +32800,7 @@
 		(end 157.675 117.9)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "71d9b395-d642-425d-b827-c1da6b149af2")
 	)
 	(segment
@@ -32808,7 +32808,7 @@
 		(end 188.99 116.8)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "9c3d6c1d-1b24-40a4-a15b-fa9578516586")
 	)
 	(segment
@@ -32816,7 +32816,7 @@
 		(end 158.775 116.8)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "b03d4fcf-893d-42ce-ad32-08fc6bdbc8f1")
 	)
 	(segment
@@ -32824,7 +32824,7 @@
 		(end 192.15 116.8)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "ddfb0484-0998-44b4-ad69-77da603a6631")
 	)
 	(via
@@ -32832,7 +32832,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "859e66cc-ab71-453e-bb78-a2f09766af92")
 	)
 	(via
@@ -32840,7 +32840,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "f55c3d78-bd05-48cf-9689-c462b62bcf01")
 	)
 	(segment
@@ -32848,7 +32848,7 @@
 		(end 173.1 108.5)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "18aac7d5-2490-4ebe-9d8a-c74bb749d45a")
 	)
 	(segment
@@ -32856,7 +32856,7 @@
 		(end 192.15 116.8)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "212c8dca-7de7-466e-b122-83f673c17924")
 	)
 	(segment
@@ -32864,7 +32864,7 @@
 		(end 173.1 116.8)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "565eef85-d536-4063-beee-662c19bf29af")
 	)
 	(segment
@@ -32872,7 +32872,7 @@
 		(end 192.15 108.65)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "60b584d9-d5e6-46bc-86cc-e8e20d27db94")
 	)
 	(segment
@@ -32880,7 +32880,7 @@
 		(end 190.5 107)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "9bc91746-ade7-4611-9e95-455a679e4df7")
 	)
 	(segment
@@ -32888,7 +32888,7 @@
 		(end 171.6 107)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/CANH")
+		(net "/VECAN_CAN-H")
 		(uuid "b87f818c-f16e-4812-84f0-8c5c9c35a04c")
 	)
 	(segment
@@ -32896,7 +32896,7 @@
 		(end 159.775 119.125)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "4aa2b4f5-994e-408e-9262-544558591c9f")
 	)
 	(segment
@@ -32904,7 +32904,7 @@
 		(end 188.3 119.9)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "63d1e005-b244-44f6-9d8d-44f417117b3d")
 	)
 	(segment
@@ -32912,7 +32912,7 @@
 		(end 187.4 118.4)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "7f723c40-417f-4d0e-9f8e-acc9cd5f56b3")
 	)
 	(segment
@@ -32920,7 +32920,7 @@
 		(end 159.775 120.15)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "abd72986-a7fc-444f-a24d-943a5021c102")
 	)
 	(segment
@@ -32928,7 +32928,7 @@
 		(end 188.99 119.9)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "b8beab28-b437-47e7-9a02-827a45267ecd")
 	)
 	(segment
@@ -32936,7 +32936,7 @@
 		(end 187.4 119)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "cc5530f8-98b2-4f63-97ca-9c14317f2974")
 	)
 	(segment
@@ -32944,7 +32944,7 @@
 		(end 172.4 117.6)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "cd36563c-dc5b-4468-8e84-02ccba76f17e")
 	)
 	(segment
@@ -32952,7 +32952,7 @@
 		(end 186.6 117.6)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "d6123b6c-c08c-4ada-880d-7b6fd37ca8ee")
 	)
 	(segment
@@ -32960,7 +32960,7 @@
 		(end 161.3 117.6)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "ee3ca57c-2231-4322-8bda-b9226d36d5fb")
 	)
 	(via
@@ -32968,7 +32968,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "1804c98a-d557-4734-8d34-1c205126e0f0")
 	)
 	(via
@@ -32976,7 +32976,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "bc8ef7d9-3d5b-45c7-8ec7-8335e00b68dd")
 	)
 	(segment
@@ -32984,7 +32984,7 @@
 		(end 190.612 113.588)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "2f75ae08-2a6d-4bca-b1a1-fbdf4eab5031")
 	)
 	(segment
@@ -32992,7 +32992,7 @@
 		(end 170.112 109.7)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "8fbc6f32-3a95-49ef-b073-4752c120e233")
 	)
 	(segment
@@ -33000,7 +33000,7 @@
 		(end 186.6 117.6)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "90616c4f-423b-42b8-b8a0-6e1e38b57479")
 	)
 	(segment
@@ -33008,7 +33008,7 @@
 		(end 172.4 117.6)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "de9cde8c-ccae-4eb0-9229-3f91ad762cf4")
 	)
 	(segment
@@ -33016,7 +33016,7 @@
 		(end 172.4 111.988)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/CANL")
+		(net "/VECAN_CAN-L")
 		(uuid "fbbcbe7a-ee11-4155-a931-cca22475939e")
 	)
 	(segment
